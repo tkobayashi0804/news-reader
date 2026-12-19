@@ -210,16 +210,22 @@ def main():
     except Exception:
         pass
     key = os.environ.get("GEMINI_API_KEY")
+    summary_failed = False
     if key and result:
         try:
             for c, text in summarize(result, key).items():
                 summaries[c] = {"text": text, "at": now.isoformat()}
             print(f"summaries: {len(summaries)}")
         except Exception as ex:  # キーや回数制限などで失敗しても続ける(秘密が出ないよう詳細は出さない)
+            summary_failed = True
             print(f"summary skipped: {type(ex).__name__} {getattr(ex, 'code', '')}", file=sys.stderr)
     with open("news.json", "w", encoding="utf-8") as fh:
         json.dump({"updated": now.isoformat(), "items": result, "summaries": summaries}, fh, ensure_ascii=False, indent=1)
     print(f"{len(result)} items")
+    # 要約に失敗したことを、GitHub Actionsの最後の手順に伝える(記事の保存はそのまま行う)
+    if summary_failed and os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+            fh.write("summary_failed=1\n")
 
 
 if __name__ == "__main__":

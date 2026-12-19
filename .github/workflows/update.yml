@@ -12,7 +12,8 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
-      - run: python fetch_news.py
+      - id: fetch
+        run: python fetch_news.py
         env:
           FEEDS_JSON: ${{ secrets.FEEDS_JSON }}   # 未設定なら feeds.json を使う
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # 未設定なら要約を作らない
@@ -21,3 +22,8 @@ jobs:
           git config user.email "news-bot@users.noreply.github.com"
           git add news.json
           git diff --cached --quiet || (git commit -m "update news" && git push)
+      - name: 要約に失敗していたら、実行を赤くして知らせる
+        if: steps.fetch.outputs.summary_failed == '1'
+        run: |
+          echo "::error::AIの要約に失敗しました。記事は更新済みですが、要約は前回のままです。ログの 'summary skipped' の行を確認してください。"
+          exit 1

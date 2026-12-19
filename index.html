@@ -34,7 +34,7 @@
   .grp { background:var(--chip); font-size:12px; font-weight:bold; color:var(--sub); padding:6px 14px; }
   .sum { margin:10px 14px; padding:10px 12px; border-radius:10px; background:var(--chip); font-size:14px; }
   .sum b { display:block; font-size:12px; color:var(--sub); margin-bottom:2px; }
-  .sum p { margin:0 0 6px; } .sum p:last-child { margin:0; } .sum small { color:var(--sub); }
+  .sum p { margin:0 0 6px; } .sum p:last-child { margin:0; } .sum small { color:var(--sub); } .sum small.stale { color:#c2410c; font-weight:bold; }
   .sum summary { font-size:13px; font-weight:bold; cursor:pointer; }
   .empty { padding:40px 14px; color:var(--sub); text-align:center; }
 </style>
@@ -62,13 +62,14 @@ function render() {
   list.textContent = "";
   const shown = items.filter(i => (cat === "すべて" || i.categories.includes(cat)) && (topic === "すべて" || i.topics.includes(topic)));
   if (!shown.length) { list.innerHTML = '<div class="empty">記事がありません</div>'; return; }
-  const when = a => { const d = new Date(a); return d.toDateString() === new Date().toDateString() ? "" : ` （${d.getMonth() + 1}/${d.getDate()}時点）`; };
+  const isOld = a => new Date(a).toDateString() !== new Date().toDateString();
+  const when = a => { const d = new Date(a); return isOld(a) ? ` ⚠ 要約の更新に失敗？ （${d.getMonth() + 1}/${d.getDate()}時点）` : ""; };
   const note = "AIによる要約（見出しと抜粋から作成。正確さは元記事で確認）";
   if (cat !== "すべて" && summaries[cat]) {
     const box = document.createElement("div"); box.className = "sum";
     const h = document.createElement("b"); h.textContent = `${cat}のまとめ`;
     const p = document.createElement("p"); p.textContent = summaries[cat].text;
-    const sm = document.createElement("small"); sm.textContent = note + when(summaries[cat].at);
+    const sm = document.createElement("small"); sm.textContent = note + when(summaries[cat].at); if (isOld(summaries[cat].at)) sm.className = "stale";
     box.append(h, p, sm); list.append(box);
   } else if (cat === "すべて" && Object.keys(summaries).length) {
     const box = document.createElement("details"); box.className = "sum";
