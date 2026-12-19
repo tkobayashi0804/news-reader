@@ -149,6 +149,10 @@ def gemini(prompt, key):
     req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "x-goog-api-key": key})
     with urllib.request.urlopen(req, timeout=90) as r:
         data = json.load(r)
+    u = data.get("usageMetadata", {})  # 使った量(ログに出す。キーなどの秘密は含まない)
+    print(f"gemini: model={data.get('modelVersion', GEMINI_MODEL)} requests=1 "
+          f"input_tokens={u.get('promptTokenCount')} output_tokens={u.get('candidatesTokenCount')} "
+          f"total_tokens={u.get('totalTokenCount')}")
     return data["candidates"][0]["content"]["parts"][0]["text"]
 
 
