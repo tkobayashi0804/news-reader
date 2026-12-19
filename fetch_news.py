@@ -97,12 +97,15 @@ def merge(items):
 
 
 def main():
-    items = []
-    for f in load_feeds():
+    items, failed, feeds = [], 0, load_feeds()
+    for f in feeds:
         try:
             items += list(parse(f))
         except Exception as ex:  # 1本失敗しても他は続ける
+            failed += 1
             print(f"skip {f.get('name')}: {ex}", file=sys.stderr)
+    if failed == len(feeds):  # 全部失敗したら赤くして気づけるようにする
+        sys.exit("全てのフィードの取得に失敗しました。URLを確認してください")
     try:  # 前回分を引き継ぐ(アラートが過去記事を再送しても残る)
         with open("news.json", encoding="utf-8") as fh:
             items += json.load(fh)["items"]
