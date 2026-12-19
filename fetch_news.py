@@ -20,6 +20,15 @@ def load_feeds():
         return json.load(f)
 
 
+def load_categories():
+    """categories.json: {"アラート名": "カテゴリー"} か {"アラート名": {"category":..,"label":..}}"""
+    try:
+        with open("categories.json", encoding="utf-8") as f:
+            return {" ".join(k.split()): v for k, v in json.load(f).items()}
+    except FileNotFoundError:
+        return {}
+
+
 def read(url):
     if url.startswith(("http://", "https://")):
         req = urllib.request.Request(url, headers={"User-Agent": "news-reader/1.0"})
@@ -49,7 +58,12 @@ def domain(u):
     return urllib.parse.urlparse(u).netloc.lower().removeprefix("www.")
 
 
-def parse(feed):
+def parse(feed, cats):
+    m = cats.get(" ".join(feed.get("name", "").split()), {})
+    if isinstance(m, str):
+        m = {"category": m}
+    feed = {**feed, "category": feed.get("category") or m.get("category", "その他"),
+            "name": m.get("label") or feed["name"]}
     root = ET.fromstring(read(feed["url"]))
     for e in root.findall("a:entry", NS):
         link = e.find("a:link", NS)
@@ -97,10 +111,10 @@ def merge(items):
 
 
 def main():
-    items, failed, feeds = [], 0, load_feeds()
+    items, failed, feeds, cats = [], 0, load_feeds(), load_categories()
     for f in feeds:
         try:
-            items += list(parse(f))
+            items += list(parse(f, cats))
         except Exception as ex:  # 1本失敗しても他は続ける
             failed += 1
             print(f"skip {f.get('name')}: {ex}", file=sys.stderr)
