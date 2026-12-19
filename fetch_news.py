@@ -58,12 +58,15 @@ def domain(u):
     return urllib.parse.urlparse(u).netloc.lower().removeprefix("www.")
 
 
-def parse(feed, cats):
+def resolve(feed, cats):
     m = cats.get(" ".join(feed.get("name", "").split()), {})
     if isinstance(m, str):
         m = {"category": m}
-    feed = {**feed, "category": feed.get("category") or m.get("category", "その他"),
+    return {**feed, "category": feed.get("category") or m.get("category", "その他"),
             "name": m.get("label") or feed["name"]}
+
+
+def parse(feed):
     root = ET.fromstring(read(feed["url"]))
     for e in root.findall("a:entry", NS):
         link = e.find("a:link", NS)
@@ -111,18 +114,23 @@ def merge(items):
 
 
 def main():
-    items, failed, feeds, cats = [], 0, load_feeds(), load_categories()
+    cats = load_categories()
+    feeds = [resolve(f, cats) for f in load_feeds()]
+    items, failed_names = [], []
     for f in feeds:
         try:
-            items += list(parse(f, cats))
+            items += list(parse(f))
         except Exception as ex:  # 1本失敗しても他は続ける
-            failed += 1
+            failed_names.append(f["name"])
             print(f"skip {f.get('name')}: {ex}", file=sys.stderr)
-    if failed == len(feeds):  # 全部失敗したら赤くして気づけるようにする
+    if len(failed_names) == len(feeds):  # 全部失敗したら赤くして気づけるようにする
         sys.exit("全てのフィードの取得に失敗しました。URLを確認してください")
-    try:  # 前回分を引き継ぐ(アラートが過去記事を再送しても残る)
+    # 入れ替え方式: 取得できたフィードは最新分だけにする。
+    # 取得に失敗したフィードの分だけ、前回の記事を残す(その日だけ空になるのを防ぐ)。
+    try:
         with open("news.json", encoding="utf-8") as fh:
-            items += json.load(fh)["items"]
+            old = json.load(fh)["items"]
+        items += [i for i in old if i.get("topics") and all(t in failed_names for t in i["topics"])]
     except Exception:
         pass
     now = datetime.now(timezone.utc)
