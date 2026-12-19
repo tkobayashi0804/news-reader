@@ -15,7 +15,9 @@
          padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
   header { position:sticky; top:0; background:var(--bg); border-bottom:1px solid var(--line); padding:10px 14px 8px; z-index:1; }
   h1 { font-size:20px; margin:0 0 6px; } #upd { font-size:12px; color:var(--sub); font-weight:normal; margin-left:6px; }
-  #chips { display:flex; gap:6px; overflow-x:auto; padding-bottom:2px; }
+  .chips { display:flex; gap:6px; overflow-x:auto; padding-bottom:6px; }
+  #cats .chip { font-weight:bold; }
+  #chips .chip { font-size:13px; padding:4px 10px; }
   .chip { flex:none; border:0; background:var(--chip); color:var(--fg); border-radius:16px; padding:6px 12px; font-size:14px; }
   .chip.on { background:var(--acc); color:#fff; }
   article { border-bottom:1px solid var(--line); padding:12px 14px; }
@@ -31,7 +33,8 @@
 <body>
 <header>
   <h1>ニュース<span id="upd"></span></h1>
-  <div id="chips"></div>
+  <div id="cats" class="chips"></div>
+  <div id="chips" class="chips"></div>
 </header>
 <main id="list"></main>
 <script>
@@ -40,12 +43,12 @@ const store = {
   get() { try { return JSON.parse(localStorage.getItem("read") || "{}"); } catch { return {}; } },
   mark(u) { try { const r = this.get(); r[u] = 1; localStorage.setItem("read", JSON.stringify(r)); } catch {} },
 };
-let items = [], topic = "すべて";
+let items = [], cat = "すべて", topic = "すべて";
 
 function render() {
   const read = store.get(), list = $("#list");
   list.textContent = "";
-  const shown = items.filter(i => topic === "すべて" || i.topics.includes(topic));
+  const shown = items.filter(i => (cat === "すべて" || i.categories.includes(cat)) && (topic === "すべて" || i.topics.includes(topic)));
   if (!shown.length) { list.innerHTML = '<div class="empty">記事がありません</div>'; return; }
   for (const i of shown) {
     const a = document.createElement("article");
@@ -66,14 +69,23 @@ function render() {
   }
 }
 
-function chips() {
-  const all = ["すべて", ...new Set(items.flatMap(i => i.topics))];
-  const box = $("#chips"); box.textContent = "";
-  for (const t of all) {
-    const b = document.createElement("button"); b.className = "chip" + (t === topic ? " on" : ""); b.textContent = t;
-    b.onclick = () => { topic = t; chips(); render(); };
+function drawChips(box, names, current, pick) {
+  box.textContent = "";
+  for (const t of names) {
+    const b = document.createElement("button"); b.className = "chip" + (t === current ? " on" : ""); b.textContent = t;
+    b.onclick = () => pick(t);
     box.append(b);
   }
+}
+
+function chips() {
+  const cats = ["すべて", ...new Set(items.flatMap(i => i.categories))];
+  const inCat = items.filter(i => cat === "すべて" || i.categories.includes(cat));
+  const topics = [...new Set(inCat.flatMap(i => i.topics))];
+  drawChips($("#cats"), cats, cat, t => { cat = t; topic = "すべて"; chips(); render(); });
+  // キーワードが2つ以上あるときだけ、絞り込み用に表示する
+  $("#chips").style.display = topics.length > 1 ? "flex" : "none";
+  drawChips($("#chips"), ["すべて", ...topics], topic, t => { topic = t; chips(); render(); });
 }
 
 fetch("news.json", { cache: "no-cache" }).then(r => r.json()).then(d => {

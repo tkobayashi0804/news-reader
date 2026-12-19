@@ -1,3 +1,5 @@
 [
-  {"name": "日本銀行", "url": "ここにGoogleアラートのRSSのURLを貼る"}
+  {"name": "余市ワイン", "category": "ワイン", "url": "ここにRSSのURL"},
+  {"name": "日本銀行", "category": "金融", "url": "ここにRSSのURL"},
+  {"name": "生成AI", "category": "AI", "url": "ここにRSSのURL"}
 ]

@@ -63,6 +63,7 @@ def parse(feed):
             "published": pub,
             "source": domain(url),
             "topics": [feed["name"]],
+            "categories": [feed.get("category", "その他")],
             "paywall": any(domain(url).endswith(d) for d in PAYWALL),
         }
 
@@ -76,14 +77,17 @@ def merge(items):
             dup = next((o for o in out if o["_nt"] == nt or
                         SequenceMatcher(None, o["_nt"], nt).ratio() > 0.9), None)
         if dup:
-            for t in it["topics"]:
-                if t not in dup["topics"]:
-                    dup["topics"].append(t)
+            for key in ("topics", "categories"):
+                dup.setdefault(key, [])
+                for t in it.get(key, []):
+                    if t not in dup[key]:
+                        dup[key].append(t)
             if dup["paywall"] and not it["paywall"]:  # 無料で読める版があればそちらを主にする
                 for k in ("url", "source", "paywall", "snippet"):
                     dup[k] = it[k]
             dup.setdefault("also", []).append(it["source"])
             continue
+        it.setdefault("categories", ["その他"])  # 前回分に無い場合の既定値
         it["_nt"] = norm_title(it["title"])
         by_url[it["url"]] = it
         out.append(it)
