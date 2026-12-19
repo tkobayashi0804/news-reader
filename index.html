@@ -29,12 +29,16 @@
   .body { display:none; margin-top:8px; } article.open .body { display:block; }
   .body p { margin:0 0 8px; } .body a { color:var(--acc); }
   .day { position:sticky; top:var(--hh,96px); background:var(--bg); font-size:12px; font-weight:bold; color:var(--sub); padding:8px 14px 4px; border-bottom:1px solid var(--line); }
+  #sort { display:flex; gap:6px; padding-bottom:6px; } #sort .chip { font-size:12px; padding:3px 10px; background:transparent; border:1px solid var(--line); }
+  #sort .chip.on { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+  .grp { background:var(--chip); font-size:12px; font-weight:bold; color:var(--sub); padding:6px 14px; }
   .empty { padding:40px 14px; color:var(--sub); text-align:center; }
 </style>
 </head>
 <body>
 <header>
   <h1>ニュース<span id="upd"></span></h1>
+  <div id="sort"></div>
   <div id="cats" class="chips"></div>
   <div id="chips" class="chips"></div>
 </header>
@@ -46,17 +50,31 @@ const store = {
   mark(u) { try { const r = this.get(); r[u] = 1; localStorage.setItem("read", JSON.stringify(r)); } catch {} },
 };
 let items = [], cat = "すべて", topic = "すべて";
+let mode = (() => { try { return localStorage.getItem("mode") || "date"; } catch { return "date"; } })();
 
 function render() {
   const read = store.get(), list = $("#list");
   list.textContent = "";
   const shown = items.filter(i => (cat === "すべて" || i.categories.includes(cat)) && (topic === "すべて" || i.topics.includes(topic)));
   if (!shown.length) { list.innerHTML = '<div class="empty">記事がありません</div>'; return; }
-  let lastDay = "";
+  let lastDay = "", prevKey = null;
+  let seq = shown;
+  if (mode === "topic") {
+    const by = new Map();
+    shown.forEach((i, n) => { const k = i.group ?? ("u" + n); if (!by.has(k)) by.set(k, []); by.get(k).push(i); });
+    const multi = [...by.values()].filter(g => g.length > 1).sort((a, b) => b.length - a.length);
+    const single = [...by.values()].filter(g => g.length === 1).flat();
+    seq = [];
+    multi.forEach(g => g.forEach(i => seq.push({ ...i, _h: `関連 ${g.length}件` , _first: i === g[0] })));
+    single.forEach((i, k) => seq.push({ ...i, _h: "その他の記事", _first: k === 0 }));
+  }
   const today = new Date().toDateString(), yest = new Date(Date.now() - 864e5).toDateString();
-  for (const i of shown) {
+  for (const i of seq) {
+    if (mode === "topic" && i._first) {
+      const gh = document.createElement("div"); gh.className = "grp"; gh.textContent = i._h; list.append(gh);
+    }
     const d = new Date(i.published), ds = d.toDateString();
-    if (ds !== lastDay) {
+    if (mode === "date" && ds !== lastDay) {
       lastDay = ds;
       const hd = document.createElement("div"); hd.className = "day";
       hd.textContent = (ds === today ? "今日 " : ds === yest ? "昨日 " : "") + d.toLocaleDateString("ja-JP", {month:"numeric", day:"numeric", weekday:"short"});
@@ -89,6 +107,14 @@ function drawChips(box, names, current, pick) {
   }
 }
 
+function sortButtons() {
+  drawChips($("#sort"), ["新しい順", "トピック別"], mode === "topic" ? "トピック別" : "新しい順", t => {
+    mode = t === "トピック別" ? "topic" : "date";
+    try { localStorage.setItem("mode", mode); } catch {}
+    sortButtons(); render(); setHH();
+  });
+}
+
 function chips() {
   const cats = ["すべて", ...new Set(items.flatMap(i => i.categories))];
   const inCat = items.filter(i => cat === "すべて" || i.categories.includes(cat));
@@ -106,7 +132,7 @@ addEventListener("resize", setHH);
 fetch("news.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   items = d.items;
   $("#upd").textContent = new Date(d.updated).toLocaleString("ja-JP", {month:"numeric", day:"numeric", hour:"2-digit", minute:"2-digit"}) + " 更新";
-  chips(); render(); setHH();
+  sortButtons(); chips(); render(); setHH();
 }).catch(() => { $("#list").innerHTML = '<div class="empty">読み込めませんでした</div>'; });
 </script>
 </body>

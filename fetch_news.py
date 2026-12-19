@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """GoogleアラートのRSS(Atom)を集めて、重複を除き、news.json を作る。標準ライブラリのみ。"""
-import json, os, re, sys, html, urllib.request, urllib.parse
+import json, os, re, sys, html, unicodedata, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
@@ -52,6 +52,31 @@ def real_url(link):
 def norm_title(t):
     t = re.sub(r"\s[-－|｜]\s[^-－|｜]{1,30}$", "", t)  # 末尾の「 - 媒体名」を除く
     return re.sub(r"[\s　、。,.!！?？「」『』()（）\-－]", "", t).lower()
+
+
+def grams(title):
+    t = unicodedata.normalize("NFKC", title)
+    t = re.sub(r"\s[-|｜]\s[^-|｜]{1,30}$", "", t)   # 末尾の「 - 媒体名」
+    t = re.sub(r"[（(][^）)]{1,12}[）)]", "", t)         # （時事通信）など
+    t = re.sub(r"[\s、。,.．!！?？「」『』()（）\-・：:｜|―]", "", t)
+    return {t[k:k + 2] for k in range(len(t) - 1)}
+
+
+def assign_groups(items, threshold=0.4):
+    """見出しの2文字連続の重なりで、似た話題の記事に同じ group 番号を付ける(新しい順に代表と比較)。"""
+    reps = []
+    for it in items:  # items は新しい順
+        g = grams(it["title"])
+        best, score = None, 0.0
+        for k, r in enumerate(reps):
+            sc = len(g & r) / max(1, min(len(g), len(r)))
+            if sc > score:
+                best, score = k, sc
+        if best is not None and score >= threshold:
+            it["group"] = best
+        else:
+            reps.append(g)
+            it["group"] = len(reps) - 1
 
 
 def domain(u):
@@ -137,6 +162,8 @@ def main():
     items = [i for i in items if i["published"] and
              (now - datetime.fromisoformat(i["published"].replace("Z", "+00:00"))).days <= KEEP_DAYS]
     result = merge(items)
+    result.sort(key=lambda x: x["published"], reverse=True)
+    assign_groups(result)
     with open("news.json", "w", encoding="utf-8") as fh:
         json.dump({"updated": now.isoformat(), "items": result}, fh, ensure_ascii=False, indent=1)
     print(f"{len(result)} items")
