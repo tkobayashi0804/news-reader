@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """GoogleアラートのRSS(Atom)を集めて、重複を除き、news.json を作る。標準ライブラリのみ。"""
-import json, os, re, sys, html, unicodedata, urllib.request, urllib.parse
+import json, os, re, sys, time, html, unicodedata, urllib.error, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
@@ -147,8 +147,21 @@ def gemini(prompt, key):
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
     }).encode()
     req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "x-goog-api-key": key})
-    with urllib.request.urlopen(req, timeout=90) as r:
-        data = json.load(r)
+    # 混み合い(429/5xx)や通信エラーは、待ってから最大4回まで試す
+    for wait in (10, 30, 90, None):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                data = json.load(r)
+            break
+        except urllib.error.HTTPError as ex:
+            if wait is None or ex.code not in (429, 500, 502, 503, 504):
+                raise
+            print(f"gemini: HTTP {ex.code}, retry in {wait}s", file=sys.stderr)
+        except (urllib.error.URLError, TimeoutError) as ex:
+            if wait is None:
+                raise
+            print(f"gemini: {type(ex).__name__}, retry in {wait}s", file=sys.stderr)
+        time.sleep(wait)
     u = data.get("usageMetadata", {})  # 使った量(ログに出す。キーなどの秘密は含まない)
     print(f"gemini: model={data.get('modelVersion', GEMINI_MODEL)} requests=1 "
           f"input_tokens={u.get('promptTokenCount')} output_tokens={u.get('candidatesTokenCount')} "

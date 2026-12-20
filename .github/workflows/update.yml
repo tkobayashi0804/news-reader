@@ -1,7 +1,7 @@
 name: update-news
 on:
   schedule:
-    - cron: "0 21 * * *"   # 毎日 日本時間 6:00
+    - cron: "43 20 * * *"   # 毎日 日本時間 5:43 (混み合う毎時0分を避ける。遅れても朝のうちに終わる)
   workflow_dispatch:        # 手動実行ボタン
 permissions:
   contents: write
