@@ -25,6 +25,7 @@
   article.read h2 { color:var(--sub); font-weight:normal; }
   h2 { font-size:16px; margin:0 0 4px; line-height:1.4; }
   .meta { font-size:12px; color:var(--sub); }
+  .badge.new { background:#dbeafe; color:#1d4ed8; font-weight:bold; }
   .badge { display:inline-block; font-size:11px; border-radius:4px; padding:0 5px; margin-right:6px; background:#fde8d4; color:#a24b00; }
   .body { display:none; margin-top:8px; } article.open .body { display:block; }
   .body p { margin:0 0 8px; } .body a { color:var(--acc); }
@@ -108,6 +109,9 @@ function render() {
     if (read[i.url]) a.className = "read";
     const h = document.createElement("h2"); h.textContent = i.title;
     const m = document.createElement("div"); m.className = "meta";
+    if (i.first_seen && new Date(i.first_seen).toDateString() === new Date().toDateString()) {
+      const nb = document.createElement("span"); nb.className = "badge new"; nb.textContent = "NEW"; m.append(nb);
+    }
     if (i.paywall) { const b = document.createElement("span"); b.className = "badge"; b.textContent = "有料"; m.append(b); }
     m.append(`${i.source} ・ ${i.topics.join("・")} ・ ${new Date(i.published).toLocaleString("ja-JP", {month:"numeric", day:"numeric", hour:"2-digit", minute:"2-digit"})}`);
     const body = document.createElement("div"); body.className = "body";

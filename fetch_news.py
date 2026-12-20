@@ -9,7 +9,7 @@ NS = {"a": "http://www.w3.org/2005/Atom"}
 # 有料(会員限定)になりやすいドメイン。必要に応じて足す。
 PAYWALL = ["nikkei.com", "asahi.com", "mainichi.jp", "yomiuri.co.jp", "toyokeizai.net",
            "diamond.jp", "bloomberg.co.jp", "wsj.com", "ft.com", "nytimes.com", "newspicks.com"]
-KEEP_DAYS = 14
+KEEP_DAYS = 3
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")  # 別のモデルにしたい時はここか環境変数で
 
 
@@ -204,6 +204,17 @@ def main():
     items = [i for i in items if i["published"] and
              (now - datetime.fromisoformat(i["published"].replace("Z", "+00:00"))).days <= KEEP_DAYS]
     result = merge(items)
+    # 各記事が初めて取り込まれた時刻(first_seen)を引き継ぐ。画面の NEW 印に使う。
+    seen = {}
+    try:
+        with open("news.json", encoding="utf-8") as fh:
+            prev = json.load(fh)
+        for i in prev["items"]:
+            seen[i["url"]] = i.get("first_seen") or prev.get("updated")  # 旧データは前回更新時刻を仮に使う
+    except Exception:
+        pass
+    for it in result:
+        it["first_seen"] = seen.get(it["url"]) or now.isoformat()
     result.sort(key=lambda x: x["published"], reverse=True)
     assign_groups(result)
     # カテゴリー別の要約(AI)。失敗しても記事一覧は更新する。失敗時は前回の要約を残す。
