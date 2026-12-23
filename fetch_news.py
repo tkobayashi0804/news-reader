@@ -147,10 +147,10 @@ def gemini(prompt, key):
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
     }).encode()
     req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "x-goog-api-key": key})
-    # 混み合い(429/5xx)や通信エラーは、待ってから最大4回まで試す
-    for wait in (10, 30, 90, None):
+    # 混み合い(429/5xx)・無応答・通信エラーは、待ってから最大3回まで試す(1回の待ちは最長240秒)
+    for wait in (20, 120, None):
         try:
-            with urllib.request.urlopen(req, timeout=90) as r:
+            with urllib.request.urlopen(req, timeout=240) as r:
                 data = json.load(r)
             break
         except urllib.error.HTTPError as ex:
