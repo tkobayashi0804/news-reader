@@ -1,11 +1,1176 @@
 {
- "updated": "2026-12-26T00:35:43.040984+00:00",
+ "updated": "2026-12-27T00:05:29.226911+00:00",
  "items": [
   {
-   "title": "国交省、金利上昇を受け住宅ローン「対策パッケージ」…来年の春以降に順次実施 - 読売新聞",
-   "url": "https://www.yomiuri.co.jp/economy/20261225-GYT1T00380/",
-   "snippet": "金融庁、地域金融機関の担当職員向け「研修資料」作成…「金融検査マニュアル」廃止後に不祥事相次ぎ. 19:30. 金融庁 · 「メルカリモバイル」来年６月で終了 ...",
-   "published": "2026-12-25T23:02:53Z",
+   "title": "深夜2時に「今すぐ来て」…97歳で逝去した草間彌生さん、美術館館長が明かす“孤高の素顔”",
+   "url": "https://news.infoseek.co.jp/article/jprime_45361/",
+   "snippet": "97歳で亡くなった芸術家の草間彌生さん。「数秒でビジョンが見える」天才ぶりと根底にあった孤独と愛「自身が抱える葛藤.",
+   "published": "2026-12-26T23:18:18Z",
+   "source": "news.infoseek.co.jp",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "also": [
+    "topics.smt.docomo.ne.jp",
+    "article.auone.jp"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 0
+  },
+  {
+   "title": "若者支持の50年住宅ローンは合理的？ 膨らむ総返済額に金融庁注視 - 朝日新聞",
+   "url": "https://www.asahi.com/articles/ASVDR1P2TVDRULFA014M.html",
+   "snippet": "2026年は日本銀行が3回利上げするなど、金利が注目された1年でした。住宅ローン金利は上がり、賃上げは物価上昇より鈍く、住宅価格は都市部を中心に高騰。",
+   "published": "2026-12-26T23:17:30Z",
+   "source": "asahi.com",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 1
+  },
+  {
+   "title": "【2026年追悼秘話】草間彌生さんの訃報は「まさに“巨星墜つ”という感覚」美術館館長が語る“孤独 ...",
+   "url": "https://www.jprime.jp/articles/-/45361",
+   "snippet": "【2026年追悼秘話】草間彌生さんの訃報は「まさに“巨星墜つ”という感覚」美術館館長が語る“孤独”と最期まで描いた愛 · 週刊女性PRIME · 芸能 · 文化人 · 小説家 · 【 ...",
+   "published": "2026-12-26T23:10:35Z",
+   "source": "jprime.jp",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 2
+  },
+  {
+   "title": "所ジョージ、「70歳とは思えないショット」にコンペ同組歌手が驚愕「びつくりしました」",
+   "url": "https://article.auone.jp/5a788b72-fdbf-45c3-ad81-2cc33c65ab1e",
+   "snippet": "あわせて読みたい. 深夜2時に「今すぐ来て」…97歳で逝去した草間彌生さん、美術館館長が明かす“孤高の素顔”. 週刊女性PRIME たった今 · NHKが「肉体美にご注目 ...",
+   "published": "2026-12-26T23:03:05Z",
+   "source": "article.auone.jp",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 3
+  },
+  {
+   "title": "クラウドファンディングで開業資金を集める｜購入型と融資型で変わる決まり - ワカチョク",
+   "url": "https://www.wakachoku.com/articles/crowdfunding-kaigyo-shikin",
+   "snippet": "... 庁の連絡会に出された資料にあります。 融資型と株式型は金融商品取引法の登録を受けた仲介者を金融庁の一覧で確かめます。 集めたお金の税は国税庁の収入 ...",
+   "published": "2026-12-26T22:58:22Z",
+   "source": "wakachoku.com",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 4
+  },
+  {
+   "title": "税収の偏在 根本解決へ議論続けたい - 47NEWS",
+   "url": "https://www.47news.jp/15440569.html",
+   "snippet": "・データ照合|アプリ内の情報や入力内容が、入力したとおりに画面へ反映されてい... 詳しく見る · 経済制裁に関する業務/メガバンク/東京都. 株式会社三菱UFJ ...",
+   "published": "2026-12-26T22:43:22Z",
+   "source": "47news.jp",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 5
+  },
+  {
+   "title": "ホーチミンのミシュラン掲載店「バインセオ46A」実食レビュー｜メニュー・値段・食べ方・行き方",
+   "url": "https://singapore.jpdesk.net/ho-chi-minh-banh-xeo-46a/",
+   "snippet": "大きなバインセオはもちろん、オープンキッチンを囲む屋外席や、鶏肉のサラダ、肉や魚介の焼き料理も紹介されています。 ミシュランガイド：Bánh Xèo 46A（公式 ...",
+   "published": "2026-12-26T22:36:01Z",
+   "source": "singapore.jpdesk.net",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 6
+  },
+  {
+   "title": "【大人のご褒美ひとり旅 北海道・小樽】豪華朝食ブッフェに北海道ワインのフリーフロー！ グルメ ...",
+   "url": "https://eclat.hpplus.jp/lifestyle/trip-foods/207298/",
+   "snippet": "小樽運河やレンガ倉庫を見渡せるクラシカルなホテルのバーでの時間。余市のワイナリーやウイスキー蒸留所にも近い北海道・小樽でバータイムを楽しめるグルメ ...",
+   "published": "2026-12-26T22:35:39Z",
+   "source": "eclat.hpplus.jp",
+   "topics": [
+    "余市 ワイン"
+   ],
+   "categories": [
+    "ワイン"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 7
+  },
+  {
+   "title": "【年末年始の手土産】老若男女に喜んでもらえる！「和」のとっておきスイーツ4選 - CLASSY.",
+   "url": "https://classy-online.jp/culture/583601/",
+   "snippet": "銀座 小熊 銀座 お米のかすてら【黒糖】 · 鈴懸 〇すず籠 · 日本橋 うさぎや どらやき · 覚王山フルーツ大福 弁才天 ...",
+   "published": "2026-12-26T22:32:58Z",
+   "source": "classy-online.jp",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 8
+  },
+  {
+   "title": "資産130兆円のイーロン・マスクは｢異次元の拷問｣と語る…日本の調査で判明｢もう幸せが増えない ...",
+   "url": "https://news.infoseek.co.jp/article/president_124829/",
+   "snippet": "... ミシュラン星付きのレストランまで、いろんなお店で美味しいご飯を食べることができるようになったのだ。 そしていま、グローバルな市場経済はとんでもない ...",
+   "published": "2026-12-26T22:32:13Z",
+   "source": "news.infoseek.co.jp",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 9
+  },
+  {
+   "title": "「来年のクリスマスはひとりで過ごしたくない」という人に知ってほしいこと (Diamond Online)",
+   "url": "https://newspicks.com/news/18201043/?ref=pickstream_2004",
+   "snippet": "AIはITサービスの「死」ではない アクセンチュアCEO、企業変革の起爆剤と強調 · 【新序列】ファッション界の「欧州覇権」に異変 · Appleの初売り2027限定Daruma ...",
+   "published": "2026-12-26T22:29:03Z",
+   "source": "newspicks.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 10
+  },
+  {
+   "title": "「もう、やる気のない部下のやる気を引き出すことに疲れた」という人が、ある日からやめたこと",
+   "url": "https://newspicks.com/news/18201018/?ref=pickstream_2004",
+   "snippet": "フォロー. 今日のニュース. AIはITサービスの「死」ではない アクセンチュアCEO、企業変革の起爆剤と強調. Times of India (Japanese). ・. 2時間前. 20. Picks ...",
+   "published": "2026-12-26T22:29:03Z",
+   "source": "newspicks.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 11
+  },
+  {
+   "title": "世界の有名旅行メディアが選んだ、2027年にぜひ訪れたいカナダの名所 - MK",
+   "url": "https://www.mk.co.kr/jp/culture/12243428",
+   "snippet": "旬の地元食材と独創的な調理法を組み合わせたレストランで、2026年のミシュランガイドではケベック州唯一の2つ星レストランとして紹介された。 冬には ...",
+   "published": "2026-12-26T22:27:17Z",
+   "source": "mk.co.kr",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 12
+  },
+  {
+   "title": "イオン系不調、なぜ？ 15兆円市場を巡る「スーパー戦国時代」――南から来たトライアル、北を ...",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news003.html",
+   "snippet": "みずほ銀行産業調査部・流通アナリスト12年間の後、独立。地域流通「愛」を貫き、全国各地への出張の日々を経て、モータリゼーションと業態盛衰の関連性に ...",
+   "published": "2026-12-26T22:26:52Z",
+   "source": "itmedia.co.jp",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 13
+  },
+  {
+   "title": "JR東日本、「JR SKISKI」2026-2027キャンペーンを開始 キャストに池端杏慈さん",
+   "url": "https://www.traicy.com/posts/20261227402040/",
+   "snippet": "JRE MALLチケットでは、リフト券とえきねっとで購入した新幹線・在来線特急のきっぷを同じ日に利用するとJRE POINT 1,000ポイントを進呈するキャンペーン（要 ...",
+   "published": "2026-12-26T22:17:50Z",
+   "source": "traicy.com",
+   "topics": [
+    "JRE POINT"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 14
+  },
+  {
+   "title": "大型粉飾、「じゃあどうすれば良かったんですか」＝2026年を振り返って（2） | TSRデータイン ...",
+   "url": "https://www.tsr-net.co.jp/data/detail/1203678_1527.html",
+   "snippet": "与信の現場からこんな声が上がる。「あのレポート」とは、2025年6月に金融庁が公表した「金融機関における粉飾等予兆管理態勢の高度化に向けたモニタリング ...",
+   "published": "2026-12-26T22:13:48Z",
+   "source": "tsr-net.co.jp",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "also": [
+    "news.yahoo.co.jp"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 15
+  },
+  {
+   "title": "三菱UFJ銀行の普通預金、2月1日から年0.60％に。2025年3月に預けた3年定期300万円は",
+   "url": "https://limo.media/articles/-/154997",
+   "snippet": "三菱UFJ銀行の普通預金は、2027年2月1日から年0.60％に上がります。金利が低いころに預けた定期預金は、普通預金より金利が低くなることがあります。2024年9 ...",
+   "published": "2026-12-26T22:04:50Z",
+   "source": "limo.media",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 16
+  },
+  {
+   "title": "【スクープ】デロイトが若手標的の壮絶な人員整理!?「コンサル業務剥奪」で退職追い込みも",
+   "url": "https://diamond.jp/articles/-/406771",
+   "snippet": "米アクセンチュア1.9万人削減へ、日本法人へのリストラ波及は？ 【独自】デロイトがコンサル採用停止で独り負け!?アクセンチュア＆ビッグ4の最新人員数を公開.",
+   "published": "2026-12-26T21:52:18Z",
+   "source": "diamond.jp",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 17
+  },
+  {
+   "title": "イラクが最高度の警戒態勢、親イラン民兵が米大使館周辺に退避警告 - NewsPicks",
+   "url": "https://newspicks.com/news/18200969/?ref=pickstream_1002",
+   "snippet": "Reuters. フォロー. 今日のニュース. AIはITサービスの「死」ではない アクセンチュアCEO、企業変革の起爆剤と強調. Times of India (Japanese). ・. 1時間前. 7.",
+   "published": "2026-12-26T21:48:43Z",
+   "source": "newspicks.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 18
+  },
+  {
+   "title": "人口減少なのに20代は4年で22万人も増えていた…海外進出を急ぐ日本企業が ... - NewsPicks",
+   "url": "https://newspicks.com/news/18200937/?ref=pickstream_2035",
+   "snippet": "・. 1時間前. 23. Picks. AIはITサービスの「死」ではない アクセンチュアCEO、企業変革の起爆剤と強調. Times of India (Japanese). ・. 1時間前. 7. Picks ...",
+   "published": "2026-12-26T21:44:38Z",
+   "source": "newspicks.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 19
+  },
+  {
+   "title": "【独自】自民１４道県連が政資パーティー ２５年８億円、裏金事件影響薄れ - t.co / X",
+   "url": "https://t.co/NLVhkfwdII",
+   "snippet": "・. 1時間前. 18. Picks. AIはITサービスの「死」ではない アクセンチュアCEO、企業変革の起爆剤と強調. Times of India (Japanese). ・. 1時間前. 7. Picks ...",
+   "published": "2026-12-26T21:43:12Z",
+   "source": "t.co",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 20
+  },
+  {
+   "title": "ベネッセに不正アクセス 全デジタルサービス停止 - NewsPicks",
+   "url": "https://newspicks.com/news/18200569/?ref=news-summary_4212306",
+   "snippet": "毎日新聞. ・. 8時間前. 5. Picks. AIはITサービスの「死」ではない アクセンチュアCEO、企業変革の起爆剤と強調. Times of India (Japanese). ・. 1時間前. 6.",
+   "published": "2026-12-26T21:36:54Z",
+   "source": "newspicks.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 21
+  },
+  {
+   "title": "AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表／MetaがAIエージェント ...",
+   "url": "https://www.itmedia.co.jp/pcuser/articles/2612/27/news007_2.html",
+   "snippet": "AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表／MetaがAIエージェント「Muse」同士が連携する「Muse Network」を提供開始：週末の ...",
+   "published": "2026-12-26T21:33:05Z",
+   "source": "itmedia.co.jp",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "also": [
+    "itmedia.co.jp"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 22
+  },
+  {
+   "title": "にゃるしー on X: \"厳かなミシュランレストランで突然、 夫「アッッやばいPayPay鳴く 」 っ ...",
+   "url": "https://x.com/nyaru1_12/status/2136695868954935681",
+   "snippet": "厳かなミシュランレストランで突然、 夫「アッッやばいPayPay鳴く 」 って焦り出して、爆速でiPhoneを胸筋に挟んで隠してるのwwwww 夫のおっぱい ...",
+   "published": "2026-12-26T21:27:36Z",
+   "source": "x.com",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 23
+  },
+  {
+   "title": "キューバ政権「揺らいでいる」、かつてなく孤立－ウォルツ米国連大使",
+   "url": "https://t.co/wtox7D9loz",
+   "snippet": "ORICON NEWS. ・. 18時間前. 60. Picks. AIはITサービスの「死」ではない アクセンチュアCEO、企業変革の起爆剤と強調. Times of India (Japanese). ・. 54分前.",
+   "published": "2026-12-26T21:20:52Z",
+   "source": "t.co",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": false,
+   "also": [
+    "newspicks.com"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 24
+  },
+  {
+   "title": "「TRYラーメン大賞」はなぜ塩味が濃いラーメンが評価されるのか？ | グルメ - LEON",
+   "url": "https://www.leon.jp/gourmet/376010",
+   "snippet": "長らくB級グルメとして愛されてきたラーメンは、ミシュランも認める一流の料理へと変貌を遂げつつあります。 ... レストランの催事、食品の商品開発の仕事にも ...",
+   "published": "2026-12-26T21:18:27Z",
+   "source": "leon.jp",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 25
+  },
+  {
+   "title": "目黒蓮、Snow Man復帰後初のツアーで喜び実感「腕の限界を超えても振り続けたい」 向井康二 ...",
+   "url": "https://newspicks.com/news/18200740/",
+   "snippet": "ORICON NEWS. ・. 18時間前. 60. Picks. AIはITサービスの「死」ではない アクセンチュアCEO、企業変革の起爆剤と強調. Times of India (Japanese). ・. 51分前.",
+   "published": "2026-12-26T21:17:29Z",
+   "source": "newspicks.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 26
+  },
+  {
+   "title": "資産形成、40代からでも十分 30代から投資する人に追いつける理由 - 日本経済新聞",
+   "url": "https://newspicks.com/news/18200875/?ref=pickstream_101121",
+   "snippet": "ORICON NEWS. ・. 18時間前. 60. Picks. AIはITサービスの「死」ではない アクセンチュアCEO、企業変革の起爆剤と強調. Times of India (Japanese). ・. 44分前.",
+   "published": "2026-12-26T21:10:34Z",
+   "source": "newspicks.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 27
+  },
+  {
+   "title": "AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 - Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/16af06fc915811488fe06aec77f23aeff0f1e143",
+   "snippet": "Claudeアプリでは全ての有料プランで両モデルを使え、無料プランはSonnet 5.6が標準モデルになる。 100万トークンあたりのAPI価格は、Opus 5.6が入力4ドル、出力 ...",
+   "published": "2026-12-26T21:09:33Z",
+   "source": "news.yahoo.co.jp",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 22
+  },
+  {
+   "title": "Jリート情報サイトを全面刷新 ARES、保有物件の地図検索も - ニッキンONLINE",
+   "url": "https://www.nikkinonline.com/article/449803",
+   "snippet": "こども家庭庁、金融機関と連携拡大 子育て支援投融資を促進. 2026年12月26日 04:50 ノンバンク・企業. AIが変える顧客行動、金融商品を自動選択 銀行にも影響 ...",
+   "published": "2026-12-26T21:08:58Z",
+   "source": "nikkinonline.com",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 28
+  },
+  {
+   "title": "仮想空間で集団結婚式まで…世界で進む法規制はどこまで有効か？「人類滅亡」回避へ必要な ...",
+   "url": "https://jbpress.ismedia.jp/articles/gallery/98732?photo=2",
+   "snippet": "三井住友銀行で相次ぐ不正送金、浮上した「古いiPhone」の死角. やさしく解説. 1〜 390 391 392 393. 関連記事. 顔認証も振込限度額も設定していたのに…三井住友 ...",
+   "published": "2026-12-26T21:04:37Z",
+   "source": "jbpress.ismedia.jp",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 29
+  },
+  {
+   "title": "iDeCoや高額療養費はどう変わる？元機関投資家が考える家計の備え - LIMO＆ファイナンス",
+   "url": "https://finance.limo.media/articles/1548",
+   "snippet": "出所：厚生労働省「iDeCoの拠出限度額と加入可能年齢の引き上げ（加入者向け）」・金融庁「令和8年度税制改正について（金融庁関係の主要項目）」p.2をもと ...",
+   "published": "2026-12-26T20:55:55Z",
+   "source": "finance.limo.media",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 30
+  },
+  {
+   "title": "XRPレジャーに浮上した308億XRP（約250億ドル相当）のエスクロー焼却提案",
+   "url": "https://finance.biggo.jp/news/15db75ec-d12c-419c-887d-fefef5c930a7",
+   "snippet": "リップルとSBIは、日本の金融庁の承認を経て、2026年6月にSBI VCトレードの ... 設定すると、Google 検索のトップニュースで BigGo ファイナンスが優先的に表示 ...",
+   "published": "2026-12-26T20:39:37Z",
+   "source": "finance.biggo.jp",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 31
+  },
+  {
+   "title": "AIはITサービスの「死」ではない アクセンチュアCEO、企業変革の起爆剤と強調 - SmartNews",
+   "url": "https://www.smartnews.com/news/article/5027715514995057210-AI%E3%81%AFIT%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E3%80%8C%E6%AD%BB%E3%80%8D%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%80%80%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%81%E3%83%A5%E3%82%A2CEO%E3%80%81%E4%BC%81%E6%A5%AD%E5%A4%89%E9%9D%A9%E3%81%AE%E8%B5%B7%E7%88%86%E5%89%A4%E3%81%A8%E5%BC%B7%E8%AA%BF",
+   "snippet": "アイルランドのダブリンに拠点を置くソフトウエア・サービスソリューション大手アクセンチュアは、ソフトウエア開発やテスト、アプリケーション保守の自動化 ...",
+   "published": "2026-12-26T20:35:11Z",
+   "source": "smartnews.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 32
+  },
+  {
+   "title": "【NISAで次のひつじ年まで積立投資】2027年1月から毎月3万円を年利3％で運用すると12年後に ...",
+   "url": "https://news.yahoo.co.jp/articles/f510f00a4f5f81be630278a7a611a780624e30a0?page=2",
+   "snippet": "金融庁は、2026年6月末時点のNISA口座数を、都道府県別・年齢層別に公表しています。口座数が多い上位5都府県は、次のとおりです。 東京都:454万口座; 神奈川県: ...",
+   "published": "2026-12-26T20:25:50Z",
+   "source": "news.yahoo.co.jp",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 33
+  },
+  {
+   "title": "2027年のLME銅相場予測／みずほ銀行市場営業推進部・野村一智ディレクター",
+   "url": "https://www.nikkinonline.com/article/450657",
+   "snippet": "みずほ銀行市場営業推進部の野村一智ディレクターは2027年のロンドン金属取引所（LME）銅相場について、3カ月先物価格は1万～1万5千ドルで推移すると予測 ...",
+   "published": "2026-12-26T20:20:26Z",
+   "source": "nikkinonline.com",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 34
+  },
+  {
+   "title": "全国展開へ28年度先行実施/新たな教育訓練体系/人材協検討会中間整理骨子 | ニッキンONLINE",
+   "url": "https://www.nikkinonline.com/article/450190",
+   "snippet": "2027年のLME銅相場予測／みずほ銀行市場営業推進部・野村一智ディレクター／3カ月先物1万～1万5000ドルで推移／長期上昇トレンドも調整局面. 2026年12月27日 ...",
+   "published": "2026-12-26T20:16:44Z",
+   "source": "nikkinonline.com",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 35
+  },
+  {
+   "title": "Claudeでお馴染みにのAnthropicのエンジニアが言ったAIに仕事を任せる簡単な方法 #ai ... - YouTube",
+   "url": "https://www.youtube.com/watch?v=HHcfcO3HarQ",
+   "snippet": "This content isn't available. Claudeでお馴染みにのAnthropicの ...",
+   "published": "2026-12-26T20:16:06Z",
+   "source": "youtube.com",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 36
+  },
+  {
+   "title": "フレンチが勢い・高級焼鳥店に個性…注目レストランで見る2026年 - 日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOUD0248J0S6A201C2000000/",
+   "snippet": "シェフのダニエル・カルバートさんが、ミシュラン三つ星に輝いた東京・丸の内のフランス料理店「セザン」を去ったのは3月のこと。わずか半年での復活は ...",
+   "published": "2026-12-26T20:15:29Z",
+   "source": "nikkei.com",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 37
+  },
+  {
+   "title": "東京６大学進路 06〜26年度の上位10社の内訳 １位野村証券、飛躍したのはキーエンス",
+   "url": "https://topics.smt.docomo.ne.jp/article/nikkansports/sports/f-bb-tp5-261227-202612260001128",
+   "snippet": "公開されている情報内ではともに本年度の就職者はゼロだったが、25年度までに毎年のようにコンスタントに採用されていた。 3位は三井住友銀行（60人＝同＋2）、4 ...",
+   "published": "2026-12-26T20:14:54Z",
+   "source": "topics.smt.docomo.ne.jp",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 38
+  },
+  {
+   "title": "高額な詐欺被害防ぐ 三菱ＵＦＪ銀行員に感謝状 大垣署 - 岐阜新聞デジタル",
+   "url": "https://www.gifu-np.co.jp/articles/-/825710",
+   "snippet": "高額な詐欺被害防ぐ 三菱ＵＦＪ銀行員に感謝状 大垣署. 2026年12月27日 05:00. 山下武雄署長（右）から感謝状を受けた平山翠さん（中央）＝大垣署. 大垣署は ...",
+   "published": "2026-12-26T20:14:17Z",
+   "source": "gifu-np.co.jp",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 39
+  },
+  {
+   "title": "横澤夏子 奇跡！？ロケの数日後、105年の歴史に幕を閉じる名店「たぶん、小学生の頃に…」",
+   "url": "https://abc-magazine.asahi.co.jp/post-95775/",
+   "snippet": "スカイツリーを望むアトレ最上階、不動産の契約日に親と訪れたマクドナルド、2階でネタを書いていたミスタードーナツ、今も口座を所有するみずほ銀行亀戸 ...",
+   "published": "2026-12-26T20:05:14Z",
+   "source": "abc-magazine.asahi.co.jp",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 40
+  },
+  {
+   "title": "三菱UFJ銀行の変動金利、11月と2月1日の引き上げで年2回型は7月の返済分から0.5％上昇の ...",
+   "url": "https://limo.media/articles/-/154960",
+   "snippet": "三菱UFJ銀行の変動金利で住宅ローンを返済している人に向けて、2027年2月の短期プライムレート引き上げがいつの返済から響くのかを、銀行の公式の案内をもと ...",
+   "published": "2026-12-26T20:04:43Z",
+   "source": "limo.media",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 41
+  },
+  {
+   "title": "［社説］マイナンバー漏洩 国はデジタル化へ信頼の土台築き直せ - 日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQODK259OI0V21C26A2000000/",
+   "snippet": "としての信頼が大きく揺らぐ事態だ。デジタル庁 ... 金融庁、三菱UFJへの改善命令を解除 24年の銀証の情報共有規制違反 · 25日 20 ...",
+   "published": "2026-12-26T19:56:20Z",
+   "source": "nikkei.com",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 42
+  },
+  {
+   "title": "金融庁の新研修資料に感じる強烈な違和感。「多面的な実態把握」と言う前に - note",
+   "url": "https://note.com/juicy_bee1245/n/n5ccdb858e693",
+   "snippet": "多面的な実態把握」と言う前に、まず届いた声に答えろ金融庁が地域金融機関の監視を担当する職員向けの研修資料「モニタリングの実務上の考え方と視点」をまとめ ...",
+   "published": "2026-12-26T19:51:38Z",
+   "source": "note.com",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 43
+  },
+  {
+   "title": "不正会計のアドバンスクリエイト､新社長に住友生命保険の元執行役員で業界に波紋",
+   "url": "https://toyokeizai.net/articles/-/968491?display=b",
+   "snippet": "【独自】金融庁と関東財務局がタマホームに報告徴求命令､火災保険の不正請求をめぐる問題で実態を調査 · 金融庁は遠藤元長官に引導を渡せるか､数十億円規模 ...",
+   "published": "2026-12-26T19:48:27Z",
+   "source": "toyokeizai.net",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 44
+  },
+  {
+   "title": "京都で最年少ミシュラン星を獲った料理人の1号店。名物は塩とはちみつの焼き胡麻豆腐！ 専門 ...",
+   "url": "https://www.tiktok.com/@aoi_food/video/7723239973167664390",
+   "snippet": "... レストラン50で堂々の1位＆殿堂入り！ コースを「標高」で表現する、ペルーそのものを体現する12品！ 世界中から人が集まる「目的地になるレストラン」！ \\ ...",
+   "published": "2026-12-26T19:38:48Z",
+   "source": "tiktok.com",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 45
+  },
+  {
+   "title": "草間彌生の記事・ニュース・速報 2ページ目 | オリコンニュース（ORICON NEWS）",
+   "url": "https://www.oricon.co.jp/prof/503153/article/p/2/",
+   "snippet": "草間彌生（クサマヤヨイ）の記事をはじめとしてプロフィール・画像・動画・ニュース・特集・ランキング・TV出演情報・CM出演情報・歌詞まで、オリコン芸能人 ...",
+   "published": "2026-12-26T19:38:28Z",
+   "source": "oricon.co.jp",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 46
+  },
+  {
+   "title": "想定表面利回り2.5% 港区新橋六丁目ビル-1棟｜不動産投資の健美家",
+   "url": "https://www.kenbiya.com/pp4/s/tokyo/chuo-ku/re_4927757yp0/",
+   "snippet": "取引先金融機関三井住友銀行／みずほ銀行／三菱UFJ銀行／東京シティ信用金庫／西武信用金庫／SBJ銀行／L&Fアセットファイナンス／セゾンファンデックス 他",
+   "published": "2026-12-26T19:38:05Z",
+   "source": "kenbiya.com",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 47
+  },
+  {
+   "title": "3位福岡銀行、1位は？再編を主導する勝ち組地銀と“小粒優良行”を一挙公開！《再配信》 | 今 ...",
+   "url": "https://diamond.jp/articles/-/406725",
+   "snippet": "こうした“売れ残り地銀”は、金融庁から再編を含む抜本策を迫られるだろう。 そこでダイヤモンド編集部は、地銀の実力と将来性を測る「地銀再編番付2026」を ...",
+   "published": "2026-12-26T19:36:16Z",
+   "source": "diamond.jp",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 48
+  },
+  {
+   "title": "「#金融庁ガイダンス」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
+   "url": "https://search.yahoo.co.jp/realtime/search?p=%23%E9%87%91%E8%9E%8D%E5%BA%81%E3%82%AC%E3%82%A4%E3%83%80%E3%83%B3%E3%82%B9",
+   "snippet": "金融庁ガイダンス」に関するYahoo!リアルタイム検索結果です。X（旧Twitter）上で今発信された情報をリアルタイムに検索できます。",
+   "published": "2026-12-26T19:07:57Z",
+   "source": "search.yahoo.co.jp",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 49
+  },
+  {
+   "title": "「本当は内緒にしたかった」虎ノ門で味わう至福のニューイタリアン！極上ブランチの全貌",
+   "url": "https://news.livedoor.com/article/detail/33163524/",
+   "snippet": "... レストランだ。 ミシュランの星を輝かせるシェフのセルジオ・ハーマン氏の感性が光る料理は、まさにアートのようだと紹介された。心地よい音楽が響く ...",
+   "published": "2026-12-26T19:03:44Z",
+   "source": "news.livedoor.com",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 50
+  },
+  {
+   "title": "半年迷って紹介 虎ノ門の星付きシェフ監修ブランチ - ライブドアニュース - Livedoor",
+   "url": "https://news.livedoor.com/topics/detail/33163524/",
+   "snippet": "東京を紹介した。ミシュラン星獲得シェフ監修のブランチはキャビアの前菜が絶品で軽やかだと絶賛。ハマチのクルードなど旬の食材の料理に加え、豪華な ...",
+   "published": "2026-12-26T18:57:14Z",
+   "source": "news.livedoor.com",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 51
+  },
+  {
+   "title": "SUUMO、賃貸物件の内見・来店で2500円分のポイント 契約すれば合計最大1万5000円分",
+   "url": "https://www.poitan.jp/archives/198562",
+   "snippet": "ポイントサイト「ワラウ」がポイント交換先のドットマネー・PeXの最低 ... JRE POINTで中山道伏見屋邸土蔵の修繕・改修を目的とした寄付の募集を開始.",
+   "published": "2026-12-26T18:30:53Z",
+   "source": "poitan.jp",
+   "topics": [
+    "JRE POINT"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 52
+  },
+  {
+   "title": "イケア・ジャパン、会員約288万人分漏えいのおそれ レビュー委託先で不正アクセス",
+   "url": "https://tokyonewsmedia.com/archives/32240",
+   "snippet": "金融庁がいわき信用組合の元役員らの刑事告発を検討 立ち入り検査で…",
+   "published": "2026-12-26T18:27:40Z",
+   "source": "tokyonewsmedia.com",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 53
+  },
+  {
+   "title": "Claude Codeに「細かく指示」と「おまかせ」で頼んだら、こうなった #Shorts - YouTube",
+   "url": "https://www.youtube.com/watch?v=pln2R7JFhzc",
+   "snippet": "同じ頼み事を、手順9個つきと、おまかせで送りました。出来上がったページは、まるで別物です。Claude Codeを作った本人の使い方12個を全部確かめた結果は、 ...",
+   "published": "2026-12-26T18:21:15Z",
+   "source": "youtube.com",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 54
+  },
+  {
+   "title": "1/1 年始SP*お年玉特典1万ギフト券!G... 空の迎賓館のブライダルフェア - ウェディングニュース",
+   "url": "https://www.weddingnews.jp/halls/5798/fairs/53874547",
+   "snippet": "ミシュラン星獲得シェフ監修の3万円相当コースを無料試食！高級ジュース付き ... 「有料試食会」は原価程度の費用でコース料理がたべられるためお得なケースが多い ...",
+   "published": "2026-12-26T18:11:20Z",
+   "source": "weddingnews.jp",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 55
+  },
+  {
+   "title": "一覧では昨日、詳細では今朝。端末の最終確認はいつ？｜Microsoft Defender - YouTube",
+   "url": "https://www.youtube.com/watch?v=NlYa_rRgxX4",
+   "snippet": "... 埼玉スマホ教室 · 【三井住友銀行アプリ】アプリの更新で不正送金…数百万円の被害も。古いiPhoneの方が今日できること. 埼玉スマホ教室. New. 59K views.",
+   "published": "2026-12-26T17:48:12Z",
+   "source": "youtube.com",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 56
+  },
+  {
+   "title": "【速報】大雪で日航と全日空計117便が欠航 - 47NEWS",
+   "url": "https://www.47news.jp/15439621.html",
+   "snippet": "適... 詳しく見る · 経済制裁に関する業務/メガバンク/東京都. 株式会社三菱UFJ銀行. 正社員. 東京都. 年収～1,200万円. 【仕事内容】<部署概要> 当組織は、本邦 ...",
+   "published": "2026-12-26T17:47:56Z",
+   "source": "47news.jp",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 57
+  },
+  {
+   "title": "タモリ Mステの伝説は「いいとも！」の経験から生まれた？ 一言で重い空気ガラリ - スポニチ",
+   "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/26/kiji/20261226s00041000059000c.html",
+   "snippet": "不動産会社での賃貸契約精算事務. 転職サービス Jobuddy. 東京都; 時給2,000円 · みずほ銀行での受付、案内、誘導 週3程度／東京中央支店. 株式会社みずほ銀行.",
+   "published": "2026-12-26T17:31:42Z",
+   "source": "sponichi.co.jp",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 58
+  },
+  {
+   "title": "セントチヒロ・チッチ あす27日ソロ初のホールライブ 「自分の言葉はBiSHでつくられた」",
+   "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/26/kiji/20261226s00041000025000c.html",
+   "snippet": "時給2,000円 · みずほ銀行での受付、案内、誘導 週3程度／東京中央支店. 株式会社みずほ銀行. アルバイト・パート; 東京都; 時給1,499円 · 「公式」/家族手当/ ...",
+   "published": "2026-12-26T17:31:14Z",
+   "source": "sponichi.co.jp",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 59
+  },
+  {
+   "title": "複数の中国企業がAnthropicの関連資源の取得を制限しています。 - ChainCatcher",
+   "url": "https://www.chaincatcher.com/ja/article/2315598",
+   "snippet": "IT之家の報道によると、最近アメリカの人工知能会社AnthropicのClaudeに関するデータ取得とモデル使用政策を巡って、中国のテクノロジー業界で一連の制限 ...",
+   "published": "2026-12-26T17:28:10Z",
+   "source": "chaincatcher.com",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 60
+  },
+  {
+   "title": "マカオタワーが開業25周年迎える…特別割引入場券発売など記念企画展開",
+   "url": "https://www.macaushimbun.com/archives/62959",
+   "snippet": "また、12月中に館内の回転レストラン「360カフェ」、ポルトガル料理 ... ピックアップ記事. 2026/3/20. 「ミシュランガイド香港マカオ2026」星獲得店発表…",
+   "published": "2026-12-26T17:22:07Z",
+   "source": "macaushimbun.com",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 61
+  },
+  {
+   "title": "「BTC含み益課税」に異議、オランダで集団訴訟の動き｜署名1万人超 - 2026",
+   "url": "https://bittimes.net/news/239958.html",
+   "snippet": "金融庁、暗号資産ETF「NISA成長投資枠から除外」令和9年度税制改正大綱.",
+   "published": "2026-12-26T17:18:58Z",
+   "source": "bittimes.net",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 62
+  },
+  {
+   "title": "「おまえをぶっ潰してやる」…罵声・小競り合い相次ぐトランプ氏側近 - Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/76a9463294c88326cd76c99966a9e30b3c125231",
+   "snippet": "ジョン・ラトクリフ米中央情報局（CIA）長官（61）とビル・プルティ連邦住宅金融庁（FHFA）長官（38）が最近、ドナルド・トランプ大統領のフロリダ州マー・ ...",
+   "published": "2026-12-26T16:53:02Z",
+   "source": "news.yahoo.co.jp",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 63
+  },
+  {
+   "title": "「性の欲望を晴らそうとした」4人の男がたった1人の女性を“共有”する五角関係に…“絶海の孤島”に ...",
+   "url": "https://bunshun.jp/articles/-/94470",
+   "snippet": "... 相続の“何から始めればいいか分からない”を解決 三菱UFJ銀行の「エムットそうぞく」が目指す「話す相続」とは · PR.",
+   "published": "2026-12-26T16:53:01Z",
+   "source": "bunshun.jp",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 64
+  },
+  {
+   "title": "インフォマート、11月に続き不正アクセス 認証機能の悪用か、全サービスを緊急停止 - ビジネス+IT",
+   "url": "https://www.sbbit.jp/article/cont1/189721",
+   "snippet": "情報漏えい対策の関連コンテンツ. 記事. 情報漏えい対策 · 【超入門】金融庁が急かす「TPCRM」とは？「委託先」情報漏えいで“詰む”前に… 5. 記事. 情報漏えい ...",
+   "published": "2026-12-26T16:49:35Z",
+   "source": "sbbit.jp",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 21
+  },
+  {
+   "title": "salt︎ ‍ 秋例大祭 こ04ab on X: \"ミシュラン三つ星レストランに初めて行ってきた。 ふかひれって ...",
+   "url": "https://x.com/saltty__/status/2136674163356242101",
+   "snippet": "ミシュラン三つ星レストランに初めて行ってきた。 ふかひれって唐揚げにできるんだ…（4枚目）。とろっとろ！山椒が合う。 次はお造りですと言われて出てきた ...",
+   "published": "2026-12-26T16:46:41Z",
+   "source": "x.com",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 65
+  },
+  {
+   "title": "今治警察署より交通安全活動への貢献に対する感謝状を授与されました",
+   "url": "https://www.fcimabari.com/news/ovum7w2kmuz",
+   "snippet": "三井物産. エグゼクティブパートナー · ありがとうサービス ... 三井住友銀行（SMBC）. 社会的価値創造パートナー · 株式会社新来島どっく. いい ...",
+   "published": "2026-12-26T16:45:38Z",
+   "source": "fcimabari.com",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 66
+  },
+  {
+   "title": "田口淳之介の妻・リリさん 夫のXなりすまし被害報告「誹謗中傷やめてください」「今すぐ消して ...",
+   "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/26/kiji/20261226s00041000129000c.html",
+   "snippet": "みずほ銀行の窓口事務 週3程度／恵比寿支店. 株式会社みずほ銀行. アルバイト・パート; 東京都; 時給1,499円 · 毎日給料引き落としOK!未経験でも毎日1.5万 ...",
+   "published": "2026-12-26T16:41:53Z",
+   "source": "sponichi.co.jp",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 67
+  },
+  {
+   "title": "【独自】三菱ＵＦＪ銀、改善命令「解除」＝顧客情報の違法共有―銀証「壁」緩和に追い風・金融庁",
+   "url": "https://newsdas.mopita.com/Article/MyNews/NewsDetail/Genre/977562",
+   "snippet": "三菱ＵＦＪフィナンシャル・グループ傘下の三菱ＵＦＪ銀行と証券会社２社が顧客の非公開情報を違法に共有していた問題を巡り、金融庁が３社に対して発出した ...",
+   "published": "2026-12-26T16:36:32Z",
+   "source": "newsdas.mopita.com",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 68
+  },
+  {
+   "title": "草間彌生 パンプキン クリアファイル - メルカリ",
+   "url": "https://jp.mercari.com/item/m13561863836",
+   "snippet": "- アーティスト: 草間彌生- デザイン: パンプキン- メーカー: MARK'S Inc. 即購入OK・コメントなしOK 素人保管のため神経質な方はご遠慮くださいご覧いただき ...",
+   "published": "2026-12-26T16:32:52Z",
+   "source": "jp.mercari.com",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 69
+  },
+  {
+   "title": "競合してきた岩手民放２局、経営統合で「助け合う」関係に…数年後の「１社化」も視野 - 読売新聞",
+   "url": "https://www.yomiuri.co.jp/economy/20261223-GYT1T00393/",
+   "snippet": "「対外情報庁」を外務省から独立させるよう要望. 17:33. 日本維新の会本部 ... 日銀金融政策 · 生成ＡＩ · 記者会見する日銀の植田総裁（１８日、日銀本店で）＝",
+   "published": "2026-12-26T16:25:31Z",
    "source": "yomiuri.co.jp",
    "topics": [
     "金融庁"
@@ -14,1681 +1179,15 @@
     "金融"
    ],
    "paywall": true,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 0
-  },
-  {
-   "title": "JAL Pay、外貨への事前両替で1000円につき7マイル 30万円の両替・決済で最大1万1100マイルも",
-   "url": "https://www.poitan.jp/archives/198826",
-   "snippet": "銀行振込やJAL NEOBANKからの口座振替、インターネットバンキング、マイルチャージなどを利用する必要がある。 キャンペーン期間中の両替額を合算し、1000円未満 ...",
-   "published": "2026-12-25T22:35:53Z",
-   "source": "poitan.jp",
-   "topics": [
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 1
-  },
-  {
-   "title": "JR大阪駅、12月26・27日に1等3000 WESTERポイントの無料抽選会 アプリのクーポン提示で",
-   "url": "https://www.poitan.jp/archives/199305",
-   "snippet": "関連記事 · SMBC日興証券、ダイレクトコース限定で3,000 dポイントが当たるキャンペーンを実施 · ANA、ハワイでマイル提携対象店舗を利用するとマイル3倍 ...",
-   "published": "2026-12-25T22:30:53Z",
-   "source": "poitan.jp",
-   "topics": [
-    "ANA マイル",
-    "JRE POINT"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "also": [
-    "poitan.jp"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 2
-  },
-  {
-   "title": "株式会社アップグレード、「イプロスAI 2026 夏」に出展。Dify・Claude Code・Microsoft Copilot ...",
-   "url": "https://news.infoseek.co.jp/article/prtimes_000000038_000102486/",
-   "snippet": "株式会社アップグレード、「イプロスAI 2026 夏」に出展。Dify・Claude Code・Microsoft Copilotを使い分けるAI活用と、Notionによる業務ナレッジ基盤づくりを ...",
-   "published": "2026-12-25T22:18:13Z",
-   "source": "news.infoseek.co.jp",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "also": [
-    "jiji.com",
-    "sankei.com"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 3
-  },
-  {
-   "title": "マッキンゼー、フィジカルAI支援でアクセンチュア対抗 「国内10社と連携」 - Facebook",
-   "url": "https://www.facebook.com/nikkeibusiness/posts/%E3%83%9E%E3%83%83%E3%82%AD%E3%83%B3%E3%82%BC%E3%83%BC%E3%83%95%E3%82%A3%E3%82%B8%E3%82%AB%E3%83%ABai%E6%94%AF%E6%8F%B4%E3%81%A7%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%81%E3%83%A5%E3%82%A2%E5%AF%BE%E6%8A%97-%E5%9B%BD%E5%86%8510%E7%A4%BE%E3%81%A8%E9%80%A3%E6%90%BA-%E3%83%95%E3%82%A3%E3%82%B8%E3%82%AB%E3%83%ABai%E3%81%A7%E5%85%88%E8%A1%8C%E3%81%99%E3%82%8B%E7%B1%B3%E4%B8%AD%E5%8B%A2%E3%81%AB%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%AF%E3%81%A9%E3%81%86%E6%8C%91%E3%82%80%E3%81%B9%E3%81%8D%E3%81%8B%E7%B1%B3%E3%83%9E%E3%83%83%E3%82%AD%E3%83%B3%E3%82%BC%E3%83%BC%E3%81%AE%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA%E3%81%AF%E5%90%8C%E9%A0%98%E5%9F%9F%E3%81%AE/1660516992786225/",
-   "snippet": "... 参入し、十数社との連携でアクセンチュアなど競合に対抗する。幹部に日本のフィジカルAIの勝ち筋と同社の戦略を聞いた。",
-   "published": "2026-12-25T22:08:35Z",
-   "source": "facebook.com",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 4
-  },
-  {
-   "title": "【1月債のスケジュール】個人向け国債は1月6日に利率公表・7日から募集、みずほ銀など社債3 ...",
-   "url": "https://finance.limo.media/articles/1456?page=1",
-   "snippet": "2027年1月の債券スケジュールを紹介します。個人向け国債プラスは1月6日に利率公表、7日から29日まで募集。共同発行地方債は7日、こうべ市民債やみずほ銀行 ...",
-   "published": "2026-12-25T22:07:11Z",
-   "source": "finance.limo.media",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "also": [
-    "finance.limo.media"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 5
-  },
-  {
-   "title": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテスト ...",
-   "url": "https://japan.zdnet.com/article/35255932/",
-   "snippet": "テストには「Claude」「Gemini」「ChatGPT」「Grok」が使われた。これら4つのAIはいずれも、その分野の専門家が「大部分が成功していただろう」と確認できる ...",
-   "published": "2026-12-25T22:03:47Z",
-   "source": "japan.zdnet.com",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 6
-  },
-  {
-   "title": "鉄道会社のポイントをクレカやキャッシュカードでしっかりためよう - au Webポータル",
-   "url": "https://article.auone.jp/333a6c51-25de-4d39-ba30-617e97f1eaf6",
-   "snippet": "JRE BANKが狙い目（Ｃ）日刊ゲンダイ【鳥海高太朗が教えるお得な旅】 航空会社のマイルをためる人が多いなか、今注目されているのが鉄道会社のポイントと、 ...",
-   "published": "2026-12-25T22:02:37Z",
-   "source": "article.auone.jp",
-   "topics": [
-    "JRE POINT",
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "also": [
-    "article.auone.jp"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 7
-  },
-  {
-   "title": "ASCII.jp：来年にはMacBook Proで「Claude Fable 5」レベルのAIモデルが動いている可能性",
-   "url": "https://ascii.jp/elem/000/004/464/4464224/",
-   "snippet": "",
-   "published": "2026-12-25T21:55:17Z",
-   "source": "ascii.jp",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 8
-  },
-  {
-   "title": "【人気特集】【スクープ】アクセンチュア対抗策の不発、営業力低下、“社員ファースト”の弊害 ...",
-   "url": "https://diamond.jp/articles/-/406770",
-   "snippet": "... アクセンチュア対抗策の不発や営業力低下、人事戦略の失敗…。デロイトの業績悪化には多くの要因が複合的に絡んでいる。長期連載『コンサル大解剖』内の特集 ...",
-   "published": "2026-12-25T21:54:57Z",
-   "source": "diamond.jp",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": true,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 9
-  },
-  {
-   "title": "国内線対象運賃「フレックス・ANAカード優待割引・Biz」でのご搭乗でボーナスマイルプレゼント ...",
-   "url": "https://www.ana.co.jp/ja/jp/mycampaign/bonus-miles-2026-12/",
-   "snippet": "... キャンペーン。あなたの旅や暮らしを豊かに彩る「ANAマイレージクラブ」。特典航空券や、キャンペーンなどANAのマイルを貯めて使えるサービス満載。",
-   "published": "2026-12-25T21:43:38Z",
-   "source": "ana.co.jp",
-   "topics": [
-    "ANA マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 10
-  },
-  {
-   "title": "｢ロンドン行きビジネスが4万円台｣Xを騒がせた\"カンタス祭り\"の顛末 ｢エラー運賃｣が今なお発生 ...",
-   "url": "https://newspicks.com/news/18196846/",
-   "snippet": "カンタスグループ、アクセンチュアと戦略的提携 約850人の業務に影響. TRAICY. ・. 2026/11/10. 4. Picks · 豪カンタス、ジェットスター・ジャパンから撤退 82億 ...",
-   "published": "2026-12-25T21:36:21Z",
-   "source": "newspicks.com",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": true,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 11
-  },
-  {
-   "title": "ポケットサイン、みずほ銀行・北國銀行から資金調達を実施。累計調達額は24.2億円に - Infoseek",
-   "url": "https://news.infoseek.co.jp/article/prtimes_000000108_000110743/",
-   "snippet": "ポケットサイン、みずほ銀行・北國銀行から資金調達を実施。累計調達額は24.2億円に. PR TIMES 2026年12月26日 6時10分. 新ブランド「AIzuchi（アイヅチ）」を ...",
-   "published": "2026-12-25T21:30:11Z",
-   "source": "news.infoseek.co.jp",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "also": [
-    "excite.co.jp"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 12
-  },
-  {
-   "title": "大津市の銀行で親子連れが「お金」の使い方学ぶ 「時には我慢も大切」呼びかけに？ - 京都新聞",
-   "url": "https://www.kyoto-np.co.jp/articles/biz/1850896",
-   "snippet": "関連記事. 京都は「互助会のよう」 三菱ＵＦＪ銀行執行役員京都支店長の柳瀬忠弘さん · 【京都中央信用金庫】特殊詐欺被害未然防止で、岩倉支店・東山 ...",
-   "published": "2026-12-25T21:12:14Z",
-   "source": "kyoto-np.co.jp",
-   "topics": [
-    "三菱UFJ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 13
-  },
-  {
-   "title": "AIと人間社会の大転換点、シンギュラリティの2026年を振り返る - JBpress",
-   "url": "https://jbpress.ismedia.jp/articles/-/98707?page=3",
-   "snippet": "4月：アンソロピック社が「Claude Mythos Preview」の一般公開を控える. アンソロピック社は、ソフトウエアの脆弱性を見つける能力が極めて高い新モデル ...",
-   "published": "2026-12-25T21:05:07Z",
-   "source": "jbpress.ismedia.jp",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 14
-  },
-  {
-   "title": "社員のクチコミでわかった「人間関係の良さを感じる」企業ランキング【若手・ベテラン各上位50 ...",
-   "url": "https://diamond.jp/articles/-/405152",
-   "snippet": "みずほ銀行の50代後半、アソシエイト級の年収は？【1万件の口コミ情報データ】 · 総予測2027. 【27年の航空業界】国内線「大再編」時代が到来！出資規制撤廃で ...",
-   "published": "2026-12-25T21:02:39Z",
-   "source": "diamond.jp",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": true,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 15
-  },
-  {
-   "title": "今週末に見たい展覧会ベスト12。ユアサエボシ、草間彌生から新春特集展示 - 美術手帖",
-   "url": "https://bijutsutecho.com/magazine/news/exhibition/33522/pictures/9",
-   "snippet": "『こぐまちゃんのみずあそび』中面（1971）（わかやまけん・こぐま社）",
-   "published": "2026-12-25T20:53:14Z",
-   "source": "bijutsutecho.com",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "also": [
-    "bijutsutecho.com"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 16
-  },
-  {
-   "title": "ついにApple Watch版ChatGPTが登場。ただし、使える機能は限定的 (ギズモード・ジャパン)",
-   "url": "https://newspicks.com/news/18192056/",
-   "snippet": "285. Picks. Claudeの公式Apple Watchアプリがリリース！全プラン対応、音声入力・スピーカー返答が基本. ゴリミー. ・. 2026/12/01. 43. Picks. ChatGPT Plus ...",
-   "published": "2026-12-25T20:48:43Z",
-   "source": "newspicks.com",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": true,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 17
-  },
-  {
-   "title": "みずほ銀行の50代後半、アソシエイト級の年収は？【1万件の口コミ情報データ】",
-   "url": "https://diamond.jp/articles/-/404138",
-   "snippet": "三井住友信託銀行の40代前半、上席調査役級の年収は · 銀行の給料ランキング【主要10社】3位三菱UFJ銀行、2位三井住友銀行、1位は？「3％以上のベア」を公表 ...",
-   "published": "2026-12-25T20:47:30Z",
-   "source": "diamond.jp",
-   "topics": [
-    "三菱UFJ銀行",
-    "三井住友銀行",
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": true,
-   "also": [
-    "diamond.jp",
-    "diamond.jp"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 18
-  },
-  {
-   "title": "【北朝鮮ハッカー集団か】国会関係者・記者ら信用させ…サイバー攻撃相次ぐ - YouTube",
-   "url": "https://www.youtube.com/watch?v=PFTraF8ogjs",
-   "snippet": "【超緊急】三井住友銀行アプリで不正出金！顔認証や限度額引き下げも効果無し！カードローンでさらに損害拡大. 後藤PC塾:プロが伝えるパソコン教室. New. 292K ...",
-   "published": "2026-12-25T20:45:35Z",
-   "source": "youtube.com",
-   "topics": [
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 19
-  },
-  {
-   "title": "『Mastercard限定 海外利用ポイント2.2倍キャンペーン』を実施します！｜Infoseekニュース",
-   "url": "https://news.infoseek.co.jp/article/prtimes_000000056_000077359/",
-   "snippet": "1. 概要キャンペーン期間中、Mastercardのマークがついたビューカードで海外加盟店を利用した場合、通常の2.2倍となる1.1％のJRE POINTが還元されます。 ※「1.1% ...",
-   "published": "2026-12-25T20:18:40Z",
-   "source": "news.infoseek.co.jp",
-   "topics": [
-    "JRE POINT"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 20
-  },
-  {
-   "title": "「株価、もう少し下げたら買い」はNG!?…投資初心者が知っておきたい、利益を左右する意外な ...",
-   "url": "https://gentosha-go.com/articles/-/85247",
-   "snippet": "1981年東京大学法学部卒、日本興業銀行（現みずほ銀行）入行。主に経済調査関連の仕事に従事したのち、2005年に退職して久留米大学へ。2022年4月に定年退職 ...",
-   "published": "2026-12-25T20:17:06Z",
-   "source": "gentosha-go.com",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 21
-  },
-  {
-   "title": "Umios、High Liner Foods買収にみずほ銀行から最大1600億円 12月30日に契約予定",
-   "url": "https://news.yahoo.co.jp/articles/561751545d9aea2c22a5293f4a186ebc36b3cd78",
-   "snippet": "Umiosは12月25日、High Liner Foods Incorporatedの発行済株式100％を取得して完全子会社化するための資金を調達するため、みずほ銀行と財務上の特約が付い ...",
-   "published": "2026-12-25T20:10:28Z",
-   "source": "news.yahoo.co.jp",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 22
-  },
-  {
-   "title": "2027 年1 月1 日付 新経営体制に関するお知らせ｜Infoseekニュース",
-   "url": "https://news.infoseek.co.jp/article/prtimes_000000518_000030413/",
-   "snippet": "アクセンチュア、データブリックスとの日本での協業体制を強化. PR TIMES(2026年12月12日 8時 ...",
-   "published": "2026-12-25T20:05:36Z",
-   "source": "news.infoseek.co.jp",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 23
-  },
-  {
-   "title": "JRE BANKの4割引、東京―山形は片道6870円 日帰りならキュンパスと比較 - Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/expert/articles/0e938f7af677ce6bb7297db7c9b89d4b4ace7b73",
-   "snippet": "JRE BANKは、楽天銀行がJR東日本・ビューカードと提供するネット銀行サービスです。普通預金や振込などに使える口座に、JR東日本の鉄道特典が付いています。特典 ...",
-   "published": "2026-12-25T19:36:08Z",
-   "source": "news.yahoo.co.jp",
-   "topics": [
-    "JRE POINT"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 24
-  },
-  {
-   "title": "宮崎知事選、期日前投票が２割増 投票率は前回超え焦点 - Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/d152229431788ecbbb66e5fb0b21d08628288634",
-   "snippet": "関連リンク. 草間彌生さん作品展示 宮崎市「アートフェア」概要発表 · 【知事選2026 12.27】元職、現職 一騎打ち 選挙情勢詳報 · 宮崎県知事選のX投稿３万件 元 ...",
-   "published": "2026-12-25T18:57:56Z",
-   "source": "news.yahoo.co.jp",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 25
-  },
-  {
-   "title": "[AI-Driven] Claude 3D Builds: If you speed up supply, how much more can you produce?",
-   "url": "https://www.youtube.com/watch?v=zu_zlMsmoSc",
-   "snippet": "... Claude #製造業 #シミュレーション #3DBuilds #Shorts 【免責事項】 ※ 本動画は、公開情報、制作者の実務経験およびAIツールの検証結果をもとに、TENEXUSが ...",
-   "published": "2026-12-25T18:55:09Z",
-   "source": "youtube.com",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 26
-  },
-  {
-   "title": "【あの人に会いたい】追悼2026の出演者一覧・再放送はいつ？美輪明宏・草間彌生らの足跡",
-   "url": "https://shigeyuki.net/information/?p=6141",
-   "snippet": "美輪明宏さん、草間彌生さん、倉本聰さん、張本勲さん、岸惠子さんなど、歌や芸術、文学、スポーツの世界に大きな足跡を残した人たちが取り上げられます。12月31 ...",
-   "published": "2026-12-25T18:47:44Z",
-   "source": "shigeyuki.net",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 27
-  },
-  {
-   "title": "[オリコンＨＤ 2498.T] 財務上の特約が付されたコミットメントライン契約に基づく借入の実施 ...",
-   "url": "https://finance.biggo.jp/news/jpx_tdnet_140120261223501473",
-   "snippet": "本借入の内容. （1）借入実施年月日 2026年12月30日. （2）相手方の属性. 株式会社三井住友銀行をアレンジャーとするシンジケート団. （3）債務の元本の額及び ...",
-   "published": "2026-12-25T18:45:59Z",
-   "source": "finance.biggo.jp",
-   "topics": [
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 28
-  },
-  {
-   "title": "ビックカメラ、d払いで＋5％還元 店舗とネットで各2000ポイント、最大4000ポイント",
-   "url": "https://www.poitan.jp/archives/198612",
-   "snippet": "関連記事 · PontaポイントからJALのマイルの交換レート20％アップキャンペーン · 楽天ペイ「超トク還元祭」開催 毎日5万人に当たるくじや1万8000ポイント還元も ...",
-   "published": "2026-12-25T18:45:43Z",
-   "source": "poitan.jp",
-   "topics": [
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 29
-  },
-  {
-   "title": "『Mastercard限定 海外利用ポイント2.2倍キャンペーン』を実施します！ - 時事通信",
-   "url": "https://www.jiji.com/jc/article?k=000000056.000077359&g=prt",
-   "snippet": "※ 海外加盟店のご利用金額1,000円（税込）につき、JRE POINTが11ポイント貯まります。 2. キャンペーン期間 2026年12月6日(日) ～ 終了日未定 3. ポイント付与 ...",
-   "published": "2026-12-25T18:43:26Z",
-   "source": "jiji.com",
-   "topics": [
-    "JRE POINT"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "also": [
-    "prtimes.com"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 20
-  },
-  {
-   "title": "金融庁の令和9年度予算364億円を解説｜サイバー対策と地域金融",
-   "url": "https://digital-supporter.net/mirai-ai/yosan2027/naikaku-kinyuuchou.html",
-   "snippet": "金融庁の令和9年度予算案は364億円で、前年度当初より94.7億円増えます。金融分野のサイバーセキュリティ対策などに51.0億円、地域金融力の強化に16.0億円、 ...",
-   "published": "2026-12-25T18:03:48Z",
-   "source": "digital-supporter.net",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 30
-  },
-  {
-   "title": "「50年ローン×フル変動」の20～30代ピンチ？日銀利上げで住宅ローン事情激変…返せない ...",
-   "url": "https://news.livedoor.com/article/detail/33152134/",
-   "snippet": "これを受けて銀行も動き出している。三菱UFJ銀行とみずほ銀行は住宅ローンの変動金利の基準となる短期プライムレートを2027年2月1日から0.25ポイント ...",
-   "published": "2026-12-25T17:51:34Z",
-   "source": "news.livedoor.com",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 31
-  },
-  {
-   "title": "残高325億円の円建てステーブルコインJPYSC、1月6日に外部ウォレットとの入出庫を解禁",
-   "url": "https://www.sbbit.jp/article/fj/189701",
-   "snippet": "金融庁に新ポスト誕生で…ガラッと変わる“監督体制”の全貌. Googleで見つけやすく. Google preferred source. 評価 ...",
-   "published": "2026-12-25T17:49:36Z",
-   "source": "sbbit.jp",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 32
-  },
-  {
-   "title": "【独自】三菱ＵＦＪ銀、改善命令「解除」＝顧客情報の違法共有―銀証「壁」緩和に追い風・金融庁",
-   "url": "https://article.auone.jp/12a5c321-9f12-4ab1-a97f-ff6426ebe0c7",
-   "snippet": "三菱ＵＦＪ銀行の店舗三菱ＵＦＪフィナンシャル・グループ傘下の三菱ＵＦＪ銀行と証券会社２社が顧客の非公開情報を違法に共有していた問題を巡り、金融庁 ...",
-   "published": "2026-12-25T17:28:23Z",
-   "source": "article.auone.jp",
-   "topics": [
-    "三菱UFJ銀行",
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "also": [
-    "jiji.com",
-    "jiji.com",
-    "excite.co.jp"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 33
-  },
-  {
-   "title": "CFP･三井化学等11者、使用済み容器包装プラを食品容器包装に循環へ。ケミカルリサイクル（油 ...",
-   "url": "https://greenproduction.co.jp/archives/41109",
-   "snippet": "... みずほ銀行、三井化学㈱、㈱リサイクルエナジー。 本取り組みは、㈱CFP（広島県福山市）のケミカルリサイクル（油化）を軸に、容器包装プラスチックの ...",
-   "published": "2026-12-25T17:26:37Z",
-   "source": "greenproduction.co.jp",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 34
-  },
-  {
-   "title": "宝くじ 第7144回ナンバーズ3、4 当選番号 - 佐賀新聞",
-   "url": "https://www.saga-s.co.jp/articles/-/1858488",
-   "snippet": "... 532口◇販売実績額8341万3000円□念のため、みずほ銀行 当せん番号案内（ナンバーズ3）でもご確認ください。",
-   "published": "2026-12-25T17:20:16Z",
-   "source": "saga-s.co.jp",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 35
-  },
-  {
-   "title": "金融庁 on X: \"#金融庁 は、「財務諸表等の用語、様式及び作成方法に関する規則及び連結財務 ...",
-   "url": "https://x.com/fsa_JAPAN/status/2136372540302078432",
-   "snippet": "金融庁 は、「財務諸表等の用語、様式及び作成方法に関する規則及び連結財務諸表の用語、様式及び作成方法に関する規則の一部を改正する内閣府令」等 ...",
-   "published": "2026-12-25T17:13:05Z",
-   "source": "x.com",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 36
-  },
-  {
-   "title": "「おまえをぶっ潰してやる」…罵声・小競り合い相次ぐトランプ氏側近",
-   "url": "https://www.chosun.com/jp/international-jp/2026/12/26/SX5V5TT2R5G2RBN37K2EQT3SGQ/",
-   "snippet": "... 金融庁（FHFA）長官。／ロイター・AP＝聯合ニュース. ジョン・ラトクリフ米中央情報局（CIA）長官（61）とビル・プルティ連邦住宅金融庁（FHFA）長官（38）が ...",
-   "published": "2026-12-25T17:10:01Z",
-   "source": "chosun.com",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 37
-  },
-  {
-   "title": "全社上方修正！三菱UFJなど人気「銀行株5社」を最新決算と利回りでS〜Cランク格付け ...",
-   "url": "https://www.youtube.com/watch?v=X7BDonF2Cwo",
-   "snippet": "全員が2027年3月期の通期業績予想を上方修正している大人気「銀行株5社」（三井住友フィナンシャルグループ・三菱UFJフィナンシャル・グループ・みずほ ...",
-   "published": "2026-12-25T17:07:02Z",
-   "source": "youtube.com",
-   "topics": [
-    "三菱UFJ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 38
-  },
-  {
-   "title": "三菱UFJカードでGoogle Playの上位ステータス獲得、3月末まで - オトクレ",
-   "url": "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/mufg-card-google-play-points-status-match-mar-2027.html",
-   "snippet": "三菱UFJフィナンシャル・グループ、三菱UFJ銀行、三菱UFJニコスは2026年12月25日、三菱UFJカード会員向けの「Google Play Points ステータスマッチ」 ...",
-   "published": "2026-12-25T17:03:20Z",
-   "source": "xn--u9jugla0b3c4ai9yif2582a27xa.jp",
-   "topics": [
-    "三菱UFJ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 39
-  },
-  {
-   "title": "JALの資産運用、NISA保有者は月1万円の投信購入で毎月1 LSP - オトクレ",
-   "url": "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/jal-asset-management-nisa-monthly-lsp.html",
-   "snippet": "ANA JCB ワイドゴールドカード マイルとポイントが両方貯まる！海外 ... ソラチカゴールドカード徹底解説2027 東京メトロでANAマイルが貯まる！最強 ...",
-   "published": "2026-12-25T17:02:14Z",
-   "source": "xn--u9jugla0b3c4ai9yif2582a27xa.jp",
-   "topics": [
-    "ANA マイル",
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "also": [
-    "xn--u9jugla0b3c4ai9yif2582a27xa.jp"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 40
-  },
-  {
-   "title": "ゆうちょ銀行、国際送金サイトを24日から停止 送金側で約4万5千人分漏えいの可能性",
-   "url": "https://www.sbbit.jp/article/fj/189706",
-   "snippet": "金融セキュリティのおすすめコンテンツ · 13行の銀行アプリが停止… · 金融庁AIサイバー対策の「7つの重点領域」、金融機関がまず着手すべきこと · AI攻撃でパッチの ...",
-   "published": "2026-12-25T16:51:23Z",
-   "source": "sbbit.jp",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 41
-  },
-  {
-   "title": "[AI-Powered] See what's possible with Claude 3D Builds: Manufacturing floor simulation.",
-   "url": "https://www.youtube.com/watch?v=rW8ulE1CUB8",
-   "snippet": "... Claude #製造業 #シーケンス制御 #3DBuilds #Shorts. ... [AI-Powered] See what's possible with Claude 3D Builds: Manufacturing floor simulation.",
-   "published": "2026-12-25T16:40:39Z",
-   "source": "youtube.com",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 26
-  },
-  {
-   "title": "NISAの投資枠、1月1日から新しい年の分に 年「360万円」まで、2026年に売った分の枠も戻る",
-   "url": "https://finance.limo.media/articles/1516",
-   "snippet": "... 金融庁「NISAを知る」、金融庁「NISA特設ウェブサイト よくある質問」をもとにLIMO＆ファイナンス編集部作成. 記事を読む. 2027年1月1日から、NISAで使えるの ...",
-   "published": "2026-12-25T16:39:52Z",
-   "source": "finance.limo.media",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "also": [
-    "finance.limo.media"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 42
-  },
-  {
-   "title": "暗号資産デリバティブの証拠金利息を非課税へ、特例をさらに3年延長 - BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/a6d70f1e-320e-4549-8234-e26379b58f2e",
-   "snippet": "日本金融庁は12月に公表した2027年度税制改革資料の中で、海外金融機関が受け取る証拠金利息の非課税特例を暗号資産デリバティブ取引にも拡大し、特例期限 ...",
-   "published": "2026-12-25T16:39:45Z",
-   "source": "finance.biggo.jp",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 43
-  },
-  {
-   "title": "古いiPhoneで銀行アプリが相次ぎ使えなくなる理由。SBI証券もiOS 18.7.7未満を終了",
-   "url": "https://www.smartwatchlife.jp/111307/",
-   "snippet": "SBI証券が12月25日からiOS 18.7.7未満でアプリを使えなくしました。三井住友銀行・みずほ銀行・ドコモSMTBネット銀行なども12月に相次いで古いiOSを対象外 ...",
-   "published": "2026-12-25T16:32:27Z",
-   "source": "smartwatchlife.jp",
-   "topics": [
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 44
-  },
-  {
-   "title": "【お知らせ】年末年始におけるご注意【ウィンチケット競輪】",
-   "url": "https://www.winticket.jp/keirin/topics/1zDoQznjhiVJCScxbvS9M",
-   "snippet": "※みずほ銀行・地方銀行・労働金庫・信用組合などで即時精算設定をしている場合、2026年12月31日（木）〜2027年1月4日（月）にかけて、各日23:30〜翌4:00に ...",
-   "published": "2026-12-25T16:30:51Z",
-   "source": "winticket.jp",
-   "topics": [
-    "みずほ銀行",
-    "三井住友銀行",
-    "三菱UFJ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "also": [
-    "winticket.jp",
-    "winticket.jp"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 45
-  },
-  {
-   "title": "来年にはMacBook Proで「Claude Fable 5」レベルのAIモデルが動いている可能性（アスキー）",
-   "url": "https://news.yahoo.co.jp/articles/c4248f9dee9eb912a8558862ece96720bd3e29c6",
-   "snippet": "Epoch AIは12月22日、ノートPCに収まるオープンウェイトAIモデルが、最先端モデルと同等のスコアに平均11.2ヵ月遅れで到達したとする分析を公開した。",
-   "published": "2026-12-25T16:27:53Z",
-   "source": "news.yahoo.co.jp",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 8
-  },
-  {
-   "title": "Claude Opus 5.6は何が変わった？ 見本なしで144ピースのパズルに挑戦 - YouTube",
-   "url": "https://www.youtube.com/watch?v=3zfUuTm5jAU",
-   "snippet": "同じパズル、同じ制限時間。完成図を見せずに、新旧のClaudeが5回ずつ挑戦したら？ Anthropicの実験を上下に並べて比較しました。 本編はこのショートの関連 ...",
-   "published": "2026-12-25T16:25:27Z",
-   "source": "youtube.com",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 46
-  },
-  {
-   "title": "【地経学インテリジェンス】防衛力の“強化”が 平和への寄与!? - テレ東BIZ",
-   "url": "https://txbiz.tv-tokyo.co.jp/intelligence/vod/post_355128",
-   "snippet": "2026.07.02 · 三菱UFJ銀行 営業組織にAI活用 UPWARDと提携 · Newsモーニングサテライト（モーサテ） · pic_343893 · 00:39. 2026.07.02 · 三菱UFJ銀行 営業組織 ...",
-   "published": "2026-12-25T16:24:18Z",
-   "source": "txbiz.tv-tokyo.co.jp",
-   "topics": [
-    "三菱UFJ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 47
-  },
-  {
-   "title": "ニッポン・アクティブ・バリュー・ファンド（NIPPON ACTIVE VALUE FUND | M＆A Online",
-   "url": "https://maonline.jp/kabuhoyu/sh-s100zp2u",
-   "snippet": "株式会社みずほ銀行とみずほ信託銀行株式会社他1者が帝国通信工業（株）＜6763＞株式の変更報告書を提出（保有減少）. 2026-08-07. 株式会社みずほ銀行が ...",
-   "published": "2026-12-25T16:20:49Z",
-   "source": "maonline.jp",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 48
-  },
-  {
-   "title": "システム対応中で口座連携が正常に行えていない金融関連サービスの一覧（2026年12月25日 18 ...",
-   "url": "https://support.me.moneyforward.com/hc/ja/articles/900003514266-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%AF%BE%E5%BF%9C%E4%B8%AD%E3%81%A7%E5%8F%A3%E5%BA%A7%E9%80%A3%E6%90%BA%E3%81%8C%E6%AD%A3%E5%B8%B8%E3%81%AB%E8%A1%8C%E3%81%88%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E9%87%91%E8%9E%8D%E9%96%A2%E9%80%A3%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E4%B8%80%E8%A6%A7-2026%E5%B9%B412%E6%9C%8825%E6%97%A5-18%E6%99%8240%E5%88%86-%E7%8F%BE%E5%9C%A8",
-   "snippet": "ドコモＳＭＴＢネット銀行 ※詳細はこちらをご確認ください; 【法人】 ... 『GitHub』への不正アクセス発生および銀行口座連携機能の一時停止に関する ...",
-   "published": "2026-12-25T16:18:48Z",
-   "source": "support.me.moneyforward.com",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 49
-  },
-  {
-   "title": "フレンドとの対戦も可能―「Claude Opus 5.6」の底知れぬゲーム制作力（Game Spark）",
-   "url": "https://news.yahoo.co.jp/articles/bf87b4e25b54619f43e5db9b0522debd9f57a40c",
-   "snippet": "AI関連のサービスを手がけるHiggsfieldは2026年12月25日、AnthropicのAIモデル「Claude Opus 5.6」と自社の「Higgsfield MCP」を用いて、3vs3の.",
-   "published": "2026-12-25T16:16:26Z",
-   "source": "news.yahoo.co.jp",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 50
-  },
-  {
-   "title": "新刊・博物館・美術館・まち歩き情報 on X: \"今年8月、97歳の生涯を閉じた前衛芸術家・草間彌生 ...",
-   "url": "https://x.com/rekishi_info/status/2136447736694407239",
-   "snippet": "【土曜日のテレビ】 新・美の巨人たち～ (TV TOKYO 22:00〜) 『草間彌生97歳の生涯！伝説の始まり…最後に残したことばとは？×松田ゆう姫』 ＜Art Traveler＞ ...",
-   "published": "2026-12-25T16:14:18Z",
-   "source": "x.com",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 51
-  },
-  {
-   "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録している ...",
-   "url": "https://article.auone.jp/d89aa21e-dd58-410e-bb76-9841f8651852",
-   "snippet": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。",
-   "published": "2026-12-25T16:08:03Z",
-   "source": "article.auone.jp",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 52
-  },
-  {
-   "title": "FANユニフォームデザイングッズ オンライン受注販売のお知らせ - アルバルク東京",
-   "url": "https://www.alvark-tokyo.jp/news/detail/goods/id=24884",
-   "snippet": "株式会社三井住友銀行 · サントリー株式会社 · 三井物産株式会社 · 損害保険ジャパン株式会社 · パナソニック㈱ エレクトリックワークス社 · 東洋製罐グループ ...",
-   "published": "2026-12-25T16:07:50Z",
-   "source": "alvark-tokyo.jp",
-   "topics": [
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 53
-  },
-  {
-   "title": "画像・写真：高市財政、「責任」置き去り ２７年度予算案：時事ドットコム",
-   "url": "https://www.jiji.com/jc/article?k=2026122500232&g=pol&p=20261225ds66&rel=pv",
-   "snippet": "... みずほ銀行チーフマーケット・エコノミスト 唐鎌大輔. 求人情報(PR). ピッコロ講師 シニア向けレッスン 池袋スタジオ/2nd Community株式会社 東京都 固定報酬 ...",
-   "published": "2026-12-25T15:57:05Z",
-   "source": "jiji.com",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 54
-  },
-  {
-   "title": "NBIホールディングス、京都市中心部のホテル「KABIN」5物件を一括取得 将来のREIT組入れ候補に",
-   "url": "https://www.traicy.com/posts/20261225401876/",
-   "snippet": "ファイナンシャルアドバイザーは昭和リース、レンダーは三井住友銀行、北國銀行、名古屋銀行が務める。ホテルの運営会社はWAYFARER。 取得したのは、KABIN ...",
-   "published": "2026-12-25T15:47:45Z",
-   "source": "traicy.com",
-   "topics": [
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 55
-  },
-  {
-   "title": "画像・写真：金融庁、「検査企画官」新設：時事ドットコム",
-   "url": "https://www.jiji.com/jc/article?k=2026122500599&g=eco&p=20261225ds69&rel=pv",
-   "snippet": "金融庁＝東京都千代田区. 金融庁＝東京都千代田区 · この写真の記事に戻る · 経済. 最終更新: 2026年12月25日15時31分. 関連記事.",
-   "published": "2026-12-25T15:44:10Z",
-   "source": "jiji.com",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 54
-  },
-  {
-   "title": "Windows 11の標準アプリをAIで再構築、Claude CodeとCopilotを活用 - マイナビニュース",
-   "url": "https://news.mynavi.jp/techplus/article/20261225-5600841/",
-   "snippet": "Microsoftの説明によると、新しいフォトアプリのギャラリー機能(以下、ギャラリー)の開発では、初期段階でAnthropicのClaude Codeを採用し、2026年5月からGitHub ...",
-   "published": "2026-12-25T15:42:54Z",
-   "source": "news.mynavi.jp",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 56
-  },
-  {
-   "title": "金融庁、三菱UFJへの改善命令を解除 24年の銀証の情報共有規制違反 - 日本経済新聞",
-   "url": "https://www.nikkei.com/article/DGXZQOUB25AR60V21C26A2000000/",
-   "snippet": "金融庁が三菱UFJフィナンシャル・グループ（MUFG）傘下の銀行と証券会社に対して出していた行政処分を解いたことが25日、わかった。三菱UFJ銀行、三菱UFJ ...",
-   "published": "2026-12-25T15:39:30Z",
-   "source": "nikkei.com",
-   "topics": [
-    "三菱UFJ銀行",
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": true,
-   "also": [
-    "nikkei.com"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 33
-  },
-  {
-   "title": "今週のWeb制作トレンド：近畿大学のジェットコースター動画／SKAELがChatGPT・Claudeと ...",
-   "url": "https://webdesigning.book.mynavi.jp/article/40000/",
-   "snippet": "12月17日から23日に公開した記事から3本を紹介。近畿大学のジェットコースター動画広報担当者に聞く／SKAELがChatGPT・Claudeと連携サイト／Wix Studio Two ...",
-   "published": "2026-12-25T15:39:12Z",
-   "source": "webdesigning.book.mynavi.jp",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 57
-  },
-  {
-   "title": "「金融庁の１年（2025事務年度版）」の公表について（金融庁）",
-   "url": "https://kaikeinews.hatenablog.com/entry/2026/12/26/003420",
-   "snippet": "「2025年７月１日から2026年６月30日までの金融庁の活動について記載しています。」 証券取引等監視委員会や公認会計士・監査審査会の活動については、別途公表 ...",
-   "published": "2026-12-25T15:38:27Z",
-   "source": "kaikeinews.hatenablog.com",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 58
-  },
-  {
-   "title": "巨大な赤いマニ石と対比するように草間さんの無数の金属球。 これらが並ぶ台場公園の光景が目 ...",
-   "url": "https://www.instagram.com/p/DhYBhpXGcxI/",
-   "snippet": "チベット地域に伝わる「マニ石」を巨大化したバルーン作品。 カラフルなブロックのような作品は、シーツの柄を拡大して再構成したものだそう。 草間彌生《 ...",
-   "published": "2026-12-25T15:30:52Z",
-   "source": "instagram.com",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 59
-  },
-  {
-   "title": "フィジカルAIと知能ロボットで産業の自動化を進めるMujin、シリーズDエクステンションラウンド ...",
-   "url": "https://lp.startup-db.com/media/articles/20261221-1225",
-   "snippet": "... みずほ銀行、三井住友信託銀行、横浜銀行、千葉興業銀行、京都銀行、広島銀行、三十三銀行、常陽銀行、京葉銀行、デンソー、ヒューリック、みずほ ...",
-   "published": "2026-12-25T15:13:24Z",
-   "source": "lp.startup-db.com",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 60
-  },
-  {
-   "title": "ダイヤモンドエレクトリック、コミットメントライン契約を更新、極度額12,000百万円 - フィスコ",
-   "url": "https://web.fisco.jp/FiscoPFApl/NewsDetailWeb?nwsId=0009354120261225282",
-   "snippet": "契約金融機関は、三井住友銀行のほか、三菱UFJ銀行、りそな銀行、鳥取銀行、みずほ銀行、商工組合中央金庫、紀陽銀行の7機関となっている。 《PS》. 6699.",
-   "published": "2026-12-25T15:13:02Z",
-   "source": "web.fisco.jp",
-   "topics": [
-    "みずほ銀行",
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "also": [
-    "web.fisco.jp"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 61
-  },
-  {
-   "title": "ClaudeがAndroidやiPhone向けのカスタムウィジェット生成に対応 AIへの指示だけで作成可能に",
-   "url": "https://sumahodigest.com/?p=79399",
-   "snippet": "Anthropicは、AIアシスタント「Claude」に、iPhoneやAndroidスマートフォン向けのカスタムウィジェットを生成する機能を追加しました。ユーザーが自然言語で ...",
-   "published": "2026-12-25T15:10:44Z",
-   "source": "sumahodigest.com",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 62
-  },
-  {
-   "title": "No Image Gen? Claude Hand-Typed Pixel Art in JavaScript [lpre] [Work-Stream Clip] #AI",
-   "url": "https://www.youtube.com/watch?v=SLTVoziVvyE",
-   "snippet": "No Image Gen? Claude Hand-Typed Pixel Art in JavaScript [lpre] [Work-Stream Clip] #AI. @lpre_ys 11 likes 612 views 6h ago. more. Subscribe ...",
-   "published": "2026-12-25T15:06:58Z",
-   "source": "youtube.com",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 63
-  },
-  {
-   "title": "クオールHD---三井住友銀行と10億円のサステナビリティ・リンク・ローン契約を締結",
-   "url": "https://diamond.jp/zai/articles/-/1077567",
-   "snippet": "融資金額は10億円、契約期間は5年で、実行日は2026年12月25日。同ローンは、借り手のサステナビリティ戦略と整合した目標（SPTs）を設定し、その達成状況と貸出 ...",
-   "published": "2026-12-25T15:06:44Z",
-   "source": "diamond.jp",
-   "topics": [
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": true,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 64
-  },
-  {
-   "title": "クオールホールディングス---三井住友銀行と10億円のサステナビリティ・リンク・ローン契約を締結",
-   "url": "https://jp.investing.com/news/stock-market-news/article-1799020",
-   "snippet": "クオールホールディングス---三井住友銀行と10億円のサステナビリティ・リンク・ローン契約を締結. 執筆 Fisco · 株式. 公開 2026年12月25日 17: ...",
-   "published": "2026-12-25T15:06:17Z",
-   "source": "jp.investing.com",
-   "topics": [
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "also": [
-    "minkabu.jp",
-    "finance.yahoo.co.jp",
-    "s.kabutan.jp"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 64
-  },
-  {
-   "title": "三井住友信託銀、子ども向け銀行員教室 格差解消へ「冒険バンク」に参画 | ニッキンONLINE",
-   "url": "https://www.nikkinonline.com/article/451189",
-   "snippet": "三井住友信託銀行は12月25日、クリスマスの子ども向け企画を大阪市の住友ビルで開催。小学生5人と保護者らが参加した。 同行は、認定NPO法人フローレンスが ...",
-   "published": "2026-12-25T15:01:17Z",
-   "source": "nikkinonline.com",
-   "topics": [
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 65
-  },
-  {
-   "title": "金融庁 on X: \"店頭FX業者の決済リスク管理強化に向けた規制導入について、今般、政策評価法に ...",
-   "url": "https://x.com/fsa_JAPAN/status/2136356915185848326",
-   "snippet": "#金融庁 ▽詳細は以下をご覧ください。 Card image. fsa.go.jp. 規制の政策評価（ＲＩＡ）令和８年度 ...",
-   "published": "2026-12-25T14:56:30Z",
-   "source": "x.com",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 58
-  },
-  {
-   "title": "シンジケートローン契約締結に関するお知らせ｜Infoseekニュース",
-   "url": "https://news.infoseek.co.jp/article/prtimes_000000119_000093374/",
-   "snippet": "当社は本日、株式会社みずほ銀行をアレンジャーとする大口融資枠の更新にあたり、極度額150億円のシンジケートローン契.",
-   "published": "2026-12-25T14:54:22Z",
-   "source": "news.infoseek.co.jp",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 23
-  },
-  {
-   "title": "Ｕｍｉｏｓ、水産加工のHigh Liner Foods買収へ上限1600億円の借り入れ計画 - Tokyo Brief",
-   "url": "https://tokyobrief.com/jp/articles/umios-mizuho-160bn-loan-high-liner-foods",
-   "snippet": "水産グループの同社は、みずほ銀行からの調達資金を買収先の既存借入金の返済や買収関連費用にも充当する方針.",
-   "published": "2026-12-25T14:47:47Z",
-   "source": "tokyobrief.com",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 22
-  },
-  {
-   "title": "ベイシス、12億4800万円での防災企業買収に合意 - Tokyo Brief",
-   "url": "https://tokyobrief.com/jp/articles/basis-disaster-prevention-acquisition-price-bank-loans",
-   "snippet": "借り入れ2本、うち1本に財務制限条項. ベイシスは12月25日、みずほ銀行およびりそな銀行と取得資金の借入契約を締結した。借入実行は12月29 ...",
-   "published": "2026-12-25T14:46:07Z",
-   "source": "tokyobrief.com",
-   "topics": [
-    "みずほ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 66
-  },
-  {
-   "title": "青幻舎 on X: \"【2026年刊行書籍プレイバック 】 『草間彌生 1945年から現在』 編集：ドリアン ...",
-   "url": "https://x.com/SEIGENSHA/status/2136416672911122596/photo/6",
-   "snippet": "【2026年刊行書籍プレイバック 】 『草間彌生 1945年から現在』 編集：ドリアン・チョン、吉竹美香2026年8月に97歳で逝去した草間彌生。",
-   "published": "2026-12-25T14:34:22Z",
-   "source": "x.com",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 67
-  },
-  {
-   "title": "生成AIプラットフォーム「Lightblue」、Anthropicの最新モデル「Claude Opus - ニコニコニュース",
-   "url": "https://news.nicovideo.jp/watch/nw20177024?news_ref=tag",
-   "snippet": "提供開始したモデルについて. 「Claude Opus 5.6」は、Anthropic社が2026年12月21日（米国時間）に発表した、同社のOpusシリーズ ...",
-   "published": "2026-12-25T14:29:47Z",
-   "source": "news.nicovideo.jp",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 68
-  },
-  {
-   "title": "クオール 三井住友銀行と「サステナビリティ・リンク・ローン」の融資契約を締結 投稿日時",
-   "url": "https://minkabu.jp/news/4693045",
-   "snippet": "最新投稿日時:2026/12/25 15:30 - 「クオール 三井住友銀行と「サステナビリティ・リンク・ローン」の融資契約を締結」（適時開示）",
-   "published": "2026-12-25T14:26:08Z",
-   "source": "minkabu.jp",
-   "topics": [
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 64
-  },
-  {
-   "title": "三菱UFJカード、Google Play Pointsの上位ランク特典を提供 - Traders Union",
-   "url": "https://tradersunion.com/ja/news/companies/show/4864537-mitsubishi-ufj-card-google-play-points-benefits/",
-   "snippet": "三菱UFJカードが、Google Play Pointsの上位ランク取得に使えるポイントを対象会員に付与。カードを1年以上保有し、三菱UFJ銀行口座を引き落とし口座にして ...",
-   "published": "2026-12-25T14:24:01Z",
-   "source": "tradersunion.com",
-   "topics": [
-    "三菱UFJ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 39
-  },
-  {
-   "title": "自由なキャリア｜案件・単価・勤務地（リモート）の選択制/リッツホールディングス株式会社の ...",
-   "url": "https://www.bizreach.jp/jobs/12382508/",
-   "snippet": "【年収900〜2000万円コンサルタント】アクセンチュア出身の経営陣と描く、自由なキャリア｜案件・単価・勤務地（リモート）の選択制/リッツホールディングス ...",
-   "published": "2026-12-25T14:12:58Z",
-   "source": "bizreach.jp",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 69
-  },
-  {
-   "title": "金融庁 on X: \"令和９年度予算、機構・定員（案）について公表しました。 詳細は以下をご覧 ...",
-   "url": "https://x.com/fsa_JAPAN/status/2136326870455177285",
-   "snippet": "令和９年度予算、機構・定員（案）について公表しました。 ▽詳細は以下をご覧ください。＃金融庁fsa.go.jp/common/budget/…",
-   "published": "2026-12-25T14:04:28Z",
-   "source": "x.com",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 58
-  },
-  {
-   "title": "2027年のドル円相場見通し【三井住友DSアセットマネジメント・チーフマーケット ...",
-   "url": "https://gentosha-go.com/articles/-/85323",
-   "snippet": "市川 雅浩. 三井住友DSアセットマネジメント株式会社 チーフマーケットストラテジスト. 旧東京銀行（現、三菱UFJ銀行）で為替トレーディング業務、市場調査 ...",
-   "published": "2026-12-25T14:03:15Z",
-   "source": "gentosha-go.com",
-   "topics": [
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
    "group": 70
   },
   {
-   "title": "わっぺん on X: \"#ANAPocket で、バッジ獲得！ ∟2026/12 マンスリーバッジ アプリはこちらから ...",
-   "url": "https://t.co/q1ZTEg5m2Q",
-   "snippet": "ANAPocket で、バッジ獲得！ ∟2026/12 マンスリーバッジアプリはこちらから▶︎ana.ms/3Wi326l #ANA #マイル #ポイント #移動 #健康 #ポイ活 #歩いて ...",
-   "published": "2026-12-25T14:00:59Z",
-   "source": "t.co",
-   "topics": [
-    "ANA マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 71
-  },
-  {
-   "title": "京都KABIN5物件212室をNBIのファンドが取得｜価格は非開示 - HotelBank (ホテルバンク)",
-   "url": "https://hotelbank.jp/investment/kyoto-kabin-5-hotels-212-rooms-nbi-fund-acquisition-required-adr-2026/",
-   "snippet": "匿名組合出資には東急不動産、JA三井リース建物、昭和リース、肥銀リースが加わり、三井住友銀行・北國銀行・名古屋銀行がノンリコースローンを出す。取得 ...",
-   "published": "2026-12-25T13:57:55Z",
-   "source": "hotelbank.jp",
-   "topics": [
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 72
-  },
-  {
-   "title": "JAL系KANTSUNA、二地域居住の無料セミナー 1月に住まい・複業・子育て等5テーマ",
-   "url": "https://www.aviationwire.jp/archives/357276",
-   "snippet": "日本航空（JAL/JL、9201）が100％出資するKANTSUNA（関係・つながり共創）は ... JALは、対象地域を訪れる際の移動費負担をマイルで軽減する二地域居住 ...",
-   "published": "2026-12-25T13:53:09Z",
-   "source": "aviationwire.jp",
-   "topics": [
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 73
-  },
-  {
-   "title": "北洋銀、対面取引もICチップ読み取り なりすまし防止へ - ニッキンONLINE",
-   "url": "https://www.nikkinonline.com/article/450614",
-   "snippet": "... 金融機関特化型AI研修 本体で利用率1.7倍に伸長. 2026年12月24日 04:50 行政・政策. 金融庁、不正・リスク検知へ着眼点 検査研修資料を地域金融機関と共有.",
-   "published": "2026-12-25T13:50:11Z",
-   "source": "nikkinonline.com",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 74
-  },
-  {
-   "title": "Claudeガチ勢が全員使ってる神機能7選 #Claude #ClaudeAI #AIツール #sns - YouTube",
-   "url": "https://www.youtube.com/watch?v=uwuj8Msta08",
-   "snippet": "tsumu_ai_shorts ←最新AIノウハウはプ◯フからClaudeガチ勢が使っている7つの機能を、それぞれ一言で。 【神機能7選】 1.Superpowers：うまい人の仕事の ...",
-   "published": "2026-12-25T13:44:45Z",
-   "source": "youtube.com",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 75
-  },
-  {
-   "title": "大学10兆円マネー争奪戦！京大・筑波・上智が相次ぎCIOを設置し資産運用を積極化",
-   "url": "https://diamond.jp/articles/-/406902",
-   "snippet": "中国銀行がトマト銀行株の大量保有報告書を異例の「219日遅れ」で提出した理由、別の地銀でも判明した“提出漏れ疑惑”と金融庁の見解は？ ＃52. 肥後銀行が約9 ...",
-   "published": "2026-12-25T13:38:51Z",
-   "source": "diamond.jp",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": true,
-   "first_seen": "2026-12-25T00:47:03.903797+00:00",
-   "group": 76
-  },
-  {
-   "title": "JALの資産運用、NISAの投信取引でLSP付与開始（SBI証券/JAL/JALペイメント・ポート）",
-   "url": "https://paymentnavi.com/paymentnews/188981.html",
-   "snippet": "同プログラムでは、従来の「マイル」に加えJALの航空機搭乗やライフスタイルサービスの利用で積み上がる生涯実績ポイント「LSP」を毎月の継続的な資産運用と連動 ...",
-   "published": "2026-12-25T13:36:32Z",
-   "source": "paymentnavi.com",
-   "topics": [
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 40
-  },
-  {
-   "title": "単価は2年で1000分の1、法人向けAIは本当にドル箱か？利用量が増えても企業が支払いを ...",
-   "url": "https://newspicks.com/news/18193033/",
-   "snippet": "学生が最もよく使う生成AI、「ChatGPT一強」続く GeminiやClaudeの利用率は？ CNET Japan. ・. 2026/11/29. 33. Picks. DeepL翻訳、CopilotやChatGPT、Claude ...",
-   "published": "2026-12-25T13:27:51Z",
-   "source": "newspicks.com",
-   "topics": [
-    "Claude"
-   ],
-   "categories": [
-    "AI"
-   ],
-   "paywall": true,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 77
-  },
-  {
-   "title": "【独自】三菱UFJ銀、改善命令「解除」 顧客情報の違法共有 銀証「壁」緩和に追い風・金融庁",
-   "url": "https://news.yahoo.co.jp/articles/d90e712e484031b33b644f87ad5534e44abac358",
-   "snippet": "三菱UFJフィナンシャル・グループ傘下の三菱UFJ銀行と証券会社2社が顧客の非公開情報を違法に共有していた問題を巡り、金融庁が3社に対して発出した業務改善 ...",
-   "published": "2026-12-25T13:11:45Z",
-   "source": "news.yahoo.co.jp",
-   "topics": [
-    "三菱UFJ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 33
-  },
-  {
-   "title": "竹内健登＠ホワイトアカデミー on X: \"「お勧めしない」とは一言も言っていません ...",
-   "url": "https://x.com/Kent_Takeuchi11/status/2136423061209612757",
-   "snippet": "「お勧めしない」とは一言も言っていません。「アクセンチュアとベイカレントならアクセンチュアの方がお勧め」と言っただけです。 #mond_Kent_Takeuchi11.",
-   "published": "2026-12-25T13:08:41Z",
-   "source": "x.com",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 78
-  },
-  {
-   "title": "JAL、『孤独のグルメ』と約2年ぶりのコラボ企画を実施 オリジナル動画公開や航空券が当たる ...",
-   "url": "https://sky-budget.com/2026/12/25/jal-launches-a-new-collaboration-with-the-solitary-gourmet-kodoku-no-gourmet-the-first-in-about-two-years/",
-   "snippet": "Photo : JAL. JALカード、最大30万マイルが当たる抽選も 「ダブル Life Status ポイント キャンペーン」を2027年1月より開始 · ワンワールド、ラウンジ利用の ...",
-   "published": "2026-12-25T12:58:36Z",
-   "source": "sky-budget.com",
-   "topics": [
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 79
-  },
-  {
-   "title": "「新世界スクエア」クリスマス映像 その2️⃣ シマエナガがカワイイ #ANA #マイル #ソウル ...",
-   "url": "https://t.co/B7xc34k2ob",
-   "snippet": "「新世界スクエア」クリスマス映像 その2️⃣ シマエナガがカワイイ #ANA #マイル#ソウル#韓国旅行#特典航空券#新世界百貨店.",
-   "published": "2026-12-25T12:52:22Z",
-   "source": "t.co",
-   "topics": [
-    "ANA マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 80
-  },
-  {
-   "title": "Kiyomizu on X: \"@VISMARA_KEIKO 本当に面白い‼︎ 草間彌生さんがこの世界の巨匠の一員 ...",
-   "url": "https://x.com/th_kiyomizu/status/2136325142662054055",
-   "snippet": "可愛いこれ。よく画家の特徴をつかんでいる。 ... 2026年、今年亡くなられた方ですもんね 作品はさらに希少性が上昇します。 1 ...",
-   "published": "2026-12-25T12:43:59Z",
-   "source": "x.com",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 81
-  },
-  {
-   "title": "金融庁、三菱UFJ銀の改善命令解除 銀証の情報共有違反 - ニッキンONLINE",
-   "url": "https://www.nikkinonline.com/article/451312",
-   "snippet": "金融庁が12月25日、三菱UFJフィナンシャル・グループ（MUFG）傘下の銀行と証券会社に対する業務改善命令を解除したことがわかった。三菱UFJ銀行は上場企業の ...",
-   "published": "2026-12-25T12:39:57Z",
-   "source": "nikkinonline.com",
-   "topics": [
-    "三菱UFJ銀行",
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "also": [
-    "nikkinonline.com"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 33
-  },
-  {
-   "title": "日本の翻訳会社MetaRealが「業務禁止令」を導入、AIに任せないと評価減点 - BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/f9fa0513-f9b2-490f-bbdf-2af16b415425",
-   "snippet": "今年3月、世界規模の経営コンサルティング会社アクセンチュアのCEOは、AIの活用が従業員の昇進に必要な条件になったと述べた。カナダの電子商取引 ...",
-   "published": "2026-12-25T12:39:34Z",
-   "source": "finance.biggo.jp",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 82
-  },
-  {
-   "title": "JALの資産運用、NISA口座の投資信託取引で毎月Life Statusポイントが貯まるプログラムを2027 ...",
-   "url": "https://sky-budget.com/2026/12/25/jal-news-dec2026-3/",
-   "snippet": "「JALの資産運用」は2024年5月に提供が開始され、これまで投資信託の保有残高に応じてマイルが貯まる「投信マイレージ」や「JAL NEOBANK」との連携などが ...",
-   "published": "2026-12-25T12:38:37Z",
-   "source": "sky-budget.com",
-   "topics": [
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 40
-  },
-  {
-   "title": "肥後銀行が約9年ぶりの頭取交代！九州FGの“社長と頭取分離”で注目される",
-   "url": "https://diamond.jp/articles/-/406907",
-   "snippet": "中国銀行がトマト銀行株の大量保有報告書を異例の「219日遅れ」で提出した理由、別の地銀でも判明した“提出漏れ疑惑”と金融庁の見解は？ 2026年12月25日. 金融 ...",
-   "published": "2026-12-25T12:30:46Z",
-   "source": "diamond.jp",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": true,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 83
-  },
-  {
-   "title": "香港株190億ドルの自社株買いでも下落止まらず！テンセントは約4割暴落 - VOCO News",
-   "url": "https://news.vocofm.com/ja/%E4%B8%AD%E5%9C%8B%E6%96%B0%E8%81%9E/225375/",
-   "snippet": "その中で、WeChatを運営する中国のソーシャルメディア大手テンセント・ホールディングスが324億香港ドルを投じ、首位となった。次いでプルデンシャル生命保険が ...",
-   "published": "2026-12-25T12:29:57Z",
-   "source": "news.vocofm.com",
-   "topics": [
-    "プルデンシャル生命"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 84
-  },
-  {
-   "title": "JR東日本「たびキュン 早割パス」2027年版発表！ えきねっと限定＆JRE POINT連携 ... - DXマガジン",
-   "url": "https://dxmagazine.jp/news/2669ko946/",
-   "snippet": "... JRE POINT18,000ポイントを贈るキャンペーンも実施します。 ... 事前に「えきねっと」の会員登録とJRE POINT会員番号の連携が必要で、エントリーは不要です。",
-   "published": "2026-12-25T12:24:03Z",
-   "source": "dxmagazine.jp",
+   "title": "家族4人の新幹線代が「9万4000円」もお得に！ポイ活歴20年の芸人が実践する“ポイントの賢い ...",
+   "url": "https://news.livedoor.com/article/detail/33161273/?p=2",
+   "snippet": "今年を振り返ると、東京ポイントを活用した19,800円分の買い物、JRE POINTを使った家族旅行、ネット回線の乗り換えによる4万ポイント、電力会社の切り替え ...",
+   "published": "2026-12-26T16:16:18Z",
+   "source": "news.livedoor.com",
    "topics": [
     "JRE POINT"
    ],
@@ -1696,79 +1195,19 @@
     "ポイント・マイル"
    ],
    "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 85
+   "also": [
+    "topics.smt.docomo.ne.jp",
+    "news.yahoo.co.jp"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 71
   },
   {
-   "title": "インドネシア金融庁と中銀が防御強化を指示、OCBC・BCA・Bank Saquが年末取引限度額を一斉 ...",
-   "url": "https://finance.biggo.jp/news/8d145e77-4aed-450c-8054-5330dfaff14a",
-   "snippet": "インドネシア金融庁（OJK）がクリスマス・年末年始の休暇期間中のサイバーセキュリティ強化を銀行に促す通達を発出したことを受け、複数の銀行が2027年1月5 ...",
-   "published": "2026-12-25T11:59:33Z",
-   "source": "finance.biggo.jp",
-   "topics": [
-    "金融庁"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 86
-  },
-  {
-   "title": "JAL、熊川財団と若手の海外挑戦を支援 | ツーリズムメディアサービス（TMS）",
-   "url": "https://tms-media.jp/posts/103149/",
-   "snippet": "今回の提携では、JALのマイルを特別な体験に交換できる「マイルde体験」を活用した利用者参加型の支援プログラムも用意する。JALマイレージバンク会員向けの ...",
-   "published": "2026-12-25T11:51:51Z",
-   "source": "tms-media.jp",
-   "topics": [
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 87
-  },
-  {
-   "title": "[Ｒ－ＡＰＩ 3279.T] 資金の借入れに関するお知らせ - BigGo ファイナンス",
-   "url": "https://finance.biggo.jp/news/jpx_tdnet_140120261224503152",
-   "snippet": "三井住友信託銀行株式会社株式会社みずほ銀行株式会社三菱UFJ銀行株式会社三井住友銀行, 35.10億円, 基準金利に0.265%を加えた利率(注2), 2027年1月12日, 2033年 ...",
-   "published": "2026-12-25T11:43:00Z",
-   "source": "finance.biggo.jp",
-   "topics": [
-    "三井住友銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 88
-  },
-  {
-   "title": "岐阜暴威氏、キオクシア株を全損切り 707万円の損失 - X",
-   "url": "https://x.com/i/jf/stories/article/id/2136013562778898737",
-   "snippet": "... を相談投稿しストーカー疑惑で議論. News · 1.1K posts · プルデンシャル生命保険、新規営業自粛を180日間延長し被害申告約700件に増加. News · 2.8K posts.",
-   "published": "2026-12-25T11:32:22Z",
-   "source": "x.com",
-   "topics": [
-    "プルデンシャル生命"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 89
-  },
-  {
-   "title": "独自：三菱ＵＦＪ銀、改善命令「解除」（時事通信） - ｄメニューニュース",
-   "url": "https://topics.smt.docomo.ne.jp/article/jiji/business/jiji-20261225Y408",
-   "snippet": "三菱ＵＦＪフィナンシャル・グループ〈８３０６〉傘下の三菱ＵＦＪ銀行と証券会社２社が顧客の非公開情報を違法に共有していた問題を巡り、金融庁が３社に ...",
-   "published": "2026-12-25T11:24:06Z",
-   "source": "topics.smt.docomo.ne.jp",
+   "title": "〈社説〉27年度予算案後先を考えぬ楽観と膨張 - 47NEWS",
+   "url": "https://www.47news.jp/15437453.html",
+   "snippet": "政府が2027年度予算案を決めた。「責任ある積極財政」を掲げる高市早苗政権が初めて概算要求段階から手掛けた予算だ。防衛費や経済成長に向けた投資の拡大 ...",
+   "published": "2026-12-26T16:13:38Z",
+   "source": "47news.jp",
    "topics": [
     "三菱UFJ銀行"
    ],
@@ -1776,15 +1215,31 @@
     "金融"
    ],
    "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 33
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 72
   },
   {
-   "title": "長野・東御市で取り組む地域振興 次世代へつなぐ持続可能なゆったりとした暮らし ＃４",
-   "url": "https://news.yahoo.co.jp/articles/41200914e1d11ee2d254bbe56e66a104308e5647/images/004",
-   "snippet": "【草間彌生さん追悼】「網の目は私にとって宇宙」幻覚や不安と闘い作品に昇華してきた前衛芸術家 故郷・松本市美術館へ贈る巨大彫刻制作の舞台裏と独自の ...",
-   "published": "2026-12-25T11:14:34Z",
-   "source": "news.yahoo.co.jp",
+   "title": "NISAで売った枠、年内に戻す案は見送り｜1800万円上限も据え置き - CRYPTO TIMES",
+   "url": "https://crypto-times.jp/news-nisa-quota-reuse-shelved/",
+   "snippet": "この案は金融庁が2年続けて要望していたものです。しかし大綱のNISAの項目に、枠の復活に触れた記述はありませんでした。1人あたり1,800万円の非課税保有 ...",
+   "published": "2026-12-26T16:04:31Z",
+   "source": "crypto-times.jp",
+   "topics": [
+    "金融庁"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 73
+  },
+  {
+   "title": "≒草間彌生 わたし大好き あかつきシアター 1月22日（金）～28日（木） / X",
+   "url": "https://x.com/akatsukitheater/status/2136667064760971586/video/1",
+   "snippet": "Show translation. ≒草間彌生 わたし大好き あかつきシアター1月22日（金）～28日（木）. 3:35 AM · Dec 26, 2026·. 160. Views. 1 repost, 4 likes, 1 ...",
+   "published": "2026-12-26T15:59:47Z",
+   "source": "x.com",
    "topics": [
     "草間彌生"
    ],
@@ -1792,17 +1247,559 @@
     "アート"
    ],
    "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 74
+  },
+  {
+   "title": "新美の巨人たち【草間彌生９７歳の生涯！伝説の始まり…最後に残したことばとは？】",
+   "url": "https://streamjp.net/product/%E6%96%B0%E7%BE%8E%E3%81%AE%E5%B7%A8%E4%BA%BA%E3%81%9F%E3%81%A1%E3%80%90%E8%8D%89%E9%96%93%E5%BD%8C%E7%94%9F%EF%BC%99%EF%BC%97%E6%AD%B3%E3%81%AE%E7%94%9F%E6%B6%AF%EF%BC%81%E4%BC%9D%E8%AA%AC%E3%81%AE/",
+   "snippet": "新美の巨人たち【草間彌生９７歳の生涯！伝説の始まり…最後に残したことばとは？】 ; 商品コード: 1258050545 ; シリーズ ID: 02013 ; 放送日: 2026-12-26",
+   "published": "2026-12-26T15:45:53Z",
+   "source": "streamjp.net",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 75
+  },
+  {
+   "title": "冬のごちそうは、やっぱり蟹！WHATAWON「北海道市場」の33品が楽天市場に登場。オープン ...",
+   "url": "https://news.infoseek.co.jp/article/prtimes_000000987_000096544/",
+   "snippet": "... 料理にもおすすめです。 蟹好きにはたまらない！さまざまな味わい方も ... 5つ星ホテル・ミシュラン星付きレストラン出身の“スーパー巨漢シェフ”が ...",
+   "published": "2026-12-26T15:39:06Z",
+   "source": "news.infoseek.co.jp",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 76
+  },
+  {
+   "title": "日本人は大好きだけど「韓国人は食べません」食文化のギャップを解説 - ライブドアニュース",
+   "url": "https://news.livedoor.com/topics/detail/33159760/",
+   "snippet": "YouTubeチャンネル「韓国 JIN」が日本人に人気の韓国料理の実態を語った ... 恋人との ...",
+   "published": "2026-12-26T15:21:33Z",
+   "source": "news.livedoor.com",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 77
+  },
+  {
+   "title": "草間彌生氏を意識して作ったうずらの卵のレジンアクセサリー。 #新美の巨人 | TikTok",
+   "url": "https://www.tiktok.com/@ryokukasei/video/7723607937406586130",
+   "snippet": "草間彌生氏を意識して作ったうずらの卵のレジンアクセサリー。 緑花星 (@ryokukasei)のTikTok (ティックトック) 動画。",
+   "published": "2026-12-26T15:16:29Z",
+   "source": "tiktok.com",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 78
+  },
+  {
+   "title": "草間彌生の原点 現代芸術の中心に | 新美の巨人たち 2026/12/26(土)22:15のニュース",
+   "url": "https://datazoo.jp/n/%E8%8D%89%E9%96%93%E5%BD%8C%E7%94%9F%E3%81%AE%E5%8E%9F%E7%82%B9+%E7%8F%BE%E4%BB%A3%E8%8A%B8%E8%A1%93%E3%81%AE%E4%B8%AD%E5%BF%83%E3%81%AB/25742779",
+   "snippet": "草間彌生の表現を高く評価したのはアンディ・ウォーホル。大衆社会や消費文明へ、シルクスクリーンの繰り返しで批判。ポップアートというジャンルを切り拓いた。",
+   "published": "2026-12-26T15:12:23Z",
+   "source": "datazoo.jp",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 46
+  },
+  {
+   "title": "【claudeに入れるべき神機能7選】 - YouTube",
+   "url": "https://www.youtube.com/watch?v=fTP153K_vhM",
+   "snippet": "【claudeに入れるべき神機能7選】. @寝る前に聞くAIラジオ 8 likes 756 views 5h ago. more. Subscribe. Comments. Comment.",
+   "published": "2026-12-26T15:10:53Z",
+   "source": "youtube.com",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 79
+  },
+  {
+   "title": "ClaudeとMCPで知っておきたい仕組み5選 - YouTube",
+   "url": "https://www.youtube.com/watch?v=DM77vb2rKjA",
+   "snippet": "Claude Whiteboards・Claude Codeの利用料の見方・LLMオブザーバビリティ・MCPのElicitation・ツールの説明文。知っておきたい仕組みを5つまとめました。",
+   "published": "2026-12-26T15:10:17Z",
+   "source": "youtube.com",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 80
+  },
+  {
+   "title": "〈雅叙園東京 LXRホテルズ&リゾーツ〉で、日本の美意識に触れ、心を解きほぐす時間を！",
+   "url": "https://news.yahoo.co.jp/articles/4989a788ca3c2195b2069dafe1222460216667d3/images/002",
+   "snippet": "今度のコースもミシュランシェフの腕が鳴る！ 新年早々、まだまだ 冬の美味しいものを食べたい！ イタリアのかかと、プーリアの海と太陽が育んだワイン ...",
+   "published": "2026-12-26T15:06:07Z",
+   "source": "news.yahoo.co.jp",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "also": [
+    "news.yahoo.co.jp"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 81
+  },
+  {
+   "title": "エディターが推す、2027年に行きたいデザインスポット8選 - DECOR - ELLE",
+   "url": "https://www.elle.com/jp/decor/decor-interior-design/g74737839/design-spot-2027-2612/",
+   "snippet": "畑や草地を歩くうちに、ふいに草間彌生やオラファー・エリアソンといった名だたるアーティストたちの作品に出合えます。その意外性が楽しく、いつかまた訪れ ...",
+   "published": "2026-12-26T15:05:52Z",
+   "source": "elle.com",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 82
+  },
+  {
+   "title": "「#草間彌生様」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
+   "url": "https://search.yahoo.co.jp/realtime/search?p=%23%E8%8D%89%E9%96%93%E5%BD%8C%E7%94%9F%E6%A7%98",
+   "snippet": "テレビで草間彌生様の人生を流してくださっている。 知っているけど改めてわかりやすくストーリーのように観られて幸せ…♡ ありがとうございます。",
+   "published": "2026-12-26T15:05:12Z",
+   "source": "search.yahoo.co.jp",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 49
+  },
+  {
+   "title": "楽天ペイ、iPhoneで残高の出金停止、iOS 26未満はチャージも不可 - オトクレ",
+   "url": "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/rakuten-pay-ios-withdrawal-charge-suspended.html",
+   "snippet": "東京モノレールでJAL・ANAマイル2倍、羽田⇔浜松町のIC乗車で40マイル. 年 ... ANA JCB ワイドゴールドカード マイルとポイントが両方貯まる！海外旅行 ...",
+   "published": "2026-12-26T15:02:34Z",
+   "source": "xn--u9jugla0b3c4ai9yif2582a27xa.jp",
+   "topics": [
+    "ANA マイル"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 83
+  },
+  {
+   "title": "真筆 京極 翔 アートフェア 完売作家 ※奈良美智 草間彌生 高塚省吾 中島健太 【公式通販】",
+   "url": "https://hyaar.com/shops/feature/eohcq65i6q5ru3m",
+   "snippet": "真筆 京極 翔 アートフェア 作家 奈良美智 草間彌生 高塚省吾 中島健太(人物画)｜売買されたオークション情報、yahooの商品情報をアーカイブ公開 - オーク ...",
+   "published": "2026-12-26T15:02:20Z",
+   "source": "hyaar.com",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 84
+  },
+  {
+   "title": "「借金返済に困っていた」入札情報漏えいの宮古島市職員を懲戒免職 - 47NEWS",
+   "url": "https://www.47news.jp/15439875.html",
+   "snippet": "沖縄県宮古島市は２５日付で、市発注のほ場整備事業２件で入札関係情報を漏らしたと認めた市農林水産部の５０代係長級男性職員を懲戒免職とした。",
+   "published": "2026-12-26T15:00:26Z",
+   "source": "47news.jp",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 85
+  },
+  {
+   "title": "東京・早稲田の草間彌生美術館はエレベーターやトイレにも水玉模様が施され - X",
+   "url": "https://x.com/binokyojintachi/status/2136816549629706293",
+   "snippet": "東京・早稲田の草間彌生美術館はエレベーターやトイレにも水玉模様が施され、建物全体で草間さんの世界観を楽しめます。幼少期から幻覚に悩まされ、その体験 ...",
+   "published": "2026-12-26T14:52:30Z",
+   "source": "x.com",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 86
+  },
+  {
+   "title": "What Is the \"Clip Gig\" That Pays You per View, Even with 0 Followers?✂️ #AISideHustle ...",
+   "url": "https://www.youtube.com/watch?v=RKWqOpUcAMk",
+   "snippet": "... Claudeに頼むと、ここまで手伝ってくれます 毎日の予定表を作る 投稿 ... Claude #ショート動画 #AI活用.",
+   "published": "2026-12-26T14:51:18Z",
+   "source": "youtube.com",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 87
+  },
+  {
+   "title": "新美の巨人たち on X: \" 長野県の松本市美術館では同市出身の草間彌生さんの作品を数多く展示 ...",
+   "url": "https://x.com/binokyojintachi/status/2136816803095757114",
+   "snippet": "... 草間彌生さんの作品を数多く展示。松本時代の貴重な初期作品からその創作の変遷をたどることができます。草間さんが生まれ育ち、芸術家としての第一歩を ...",
+   "published": "2026-12-26T14:46:47Z",
+   "source": "x.com",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 88
+  },
+  {
+   "title": "草間彌生97歳の生涯！伝説の始まり…最後に残したことばとは？×松田ゆう姫 ｜バックナンバー",
+   "url": "https://www.tv-tokyo.co.jp/kyojin/backnumber/?trgt=20261226",
+   "snippet": "今年8月、97歳の生涯を閉じた前衛芸術家・草間彌生。草間さんと言えばカラフルな水玉がアイコンですが…その原点の作品は、色彩のないモノトーンの「無限の ...",
+   "published": "2026-12-26T14:46:02Z",
+   "source": "tv-tokyo.co.jp",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 75
+  },
+  {
+   "title": "森香澄：「覚悟が見えないと意味がない」写真集の大胆カットに込めた思い 「アナザースカイ」で ...",
+   "url": "https://mainichikirei.jp/article/20261221dog00m100018000a.html",
+   "snippet": "松田ゆう姫：故・草間彌生さんのアートを巡る 幼少期のトラウマ乗り越えた過去、亡くなる前の会話も明らかに 「新美の巨人たち」で · 長谷川あかり：新語 ...",
+   "published": "2026-12-26T14:42:00Z",
+   "source": "mainichikirei.jp",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 89
+  },
+  {
+   "title": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術 - ｄメニューニュース",
+   "url": "https://topics.smt.docomo.ne.jp/article/itmedia_business/business/itmedia_business-20261208_021?page=2",
+   "snippet": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術（ITmedia ビジネスオンライン） 「AIには、今の業務で課題を持っていることを ...",
+   "published": "2026-12-26T14:33:54Z",
+   "source": "topics.smt.docomo.ne.jp",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "also": [
+    "news.yahoo.co.jp"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
    "group": 90
   },
   {
-   "title": "【悲報】銀行アプリ「iOS 18より古いiPhoneは、もう面倒見んで」→告知からたった2日で始まっ ...",
-   "url": "https://www.youtube.com/watch?v=CP7e-BnR__E",
-   "snippet": "三井住友銀行・みずほ銀行・三菱UFJ銀行などが、iOS 18より古いiPhoneへのアプリの対応をやめ始めた、という報道についてまとめました。 ※三井住友銀行は12 ...",
-   "published": "2026-12-25T11:10:52Z",
+   "title": "12年・800人・内定率75%の転職サポートのプロが、書類から1次・2次・最終面接、オファー面談 ...",
+   "url": "https://note.com/brave_eel9388/n/n45272d0440b1",
+   "snippet": "... アクセンチュアの中途採用を受ける人だけに向けたものです。どの会社でも使える書き方は載せず、「なぜアクセンチュアなのか」に答えるための材料に絞りまし ...",
+   "published": "2026-12-26T14:32:59Z",
+   "source": "note.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 91
+  },
+  {
+   "title": "WebSocket chat: Messages don't reach users on other servers after scaling to two #Shorts",
+   "url": "https://www.youtube.com/watch?v=B3SrqWWQy3k",
+   "snippet": "... Go to channel 不苦労@高配当株FIRE · 【緊急】広告を見ただけで預金が消滅!?三菱UFJ銀行も警告…今すぐやるべき対策5選. 不苦労@高配当株FIRE. New. 114K views.",
+   "published": "2026-12-26T14:19:18Z",
    "source": "youtube.com",
    "topics": [
-    "三菱UFJ銀行",
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 92
+  },
+  {
+   "title": "あす（12月27日）のイベント・催事情報 - デーリー東北",
+   "url": "https://www.daily-tohoku.news/archives/CNTS2026122402755",
+   "snippet": "... 草間彌生氏を偲んで」 （午前９時～午後５時、市現代美術館＝最終日） ▽アーツ・トワダ ウインターイルミネーション （午後４時半～１１時、市現代美術館前 ...",
+   "published": "2026-12-26T14:15:54Z",
+   "source": "daily-tohoku.news",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 93
+  },
+  {
+   "title": "「AIショッピング」三菱UFJ、27年春実験へ NTTデータなど7社で - 日本経済新聞",
+   "url": "https://newspicks.com/news/18200549/",
+   "snippet": "... コメントを見る. アプリをダウンロード. 関連する記事. 【号砲】三菱UFJ vs ネット銀行。「デジタル相続」競争. NewsPicks編集部. ・. 2026/08/30. 634. Picks ...",
+   "published": "2026-12-26T14:08:55Z",
+   "source": "newspicks.com",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 94
+  },
+  {
+   "title": "12月21日から年1.90％に引き上げ。100万円の利息は税引後「1万5141円」、半年で解約すると ...",
+   "url": "https://limo.media/articles/-/154869",
+   "snippet": "年末年始のATM、ゆうちょ銀行は12月31日21時から元日7時まで休止。みずほ銀行は1月2日22時から、三井住友銀行は1月3日「21時まで」. 2026.12.25 09:06 公開 ...",
+   "published": "2026-12-26T14:04:40Z",
+   "source": "limo.media",
+   "topics": [
+    "みずほ銀行",
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "also": [
+    "limo.media"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 95
+  },
+  {
+   "title": "【2026年末～2027年始】東京の展覧会おすすめ3選。会期・休館日・料金も紹介 - Esquire",
+   "url": "https://www.esquire.com/jp/culture/art/a74792941/tokyo-art-exhibitions-winter-2026-2027/",
+   "snippet": "草間 彌生（くさま やよい、) 2002年 8月29 日. 【追悼】水玉は恐怖から逃れる祈り ── 草間彌生が97年の生涯で命を削り描いた「永遠の愛」 · meet your art ...",
+   "published": "2026-12-26T14:04:26Z",
+   "source": "esquire.com",
+   "topics": [
+    "草間彌生"
+   ],
+   "categories": [
+    "アート"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 96
+  },
+  {
+   "title": "夏の食欲をそそる“旨辛×ひんやり”メニュー！横浜「MS. CASABLANCA」にて、南俊郎シェフ監修 ...",
+   "url": "https://prtimes.com/main/html/rd/p/000003126.000001304.html-32",
+   "snippet": "... レストラン「MS. CASABLANCA」から、夏限定の ... 料理長を4年半務める。2016年に南青山に「Mimosa」を独立開業。わずか2年後にミシュラン一つ星を獲得。",
+   "published": "2026-12-26T13:33:03Z",
+   "source": "prtimes.com",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 97
+  },
+  {
+   "title": "iOS 18でも銀行アプリが使えない？ 28日から「18.7.7以上」も。古いiPhoneで今やる事（カーミー）",
+   "url": "https://news.yahoo.co.jp/expert/articles/eac900f3e40f092aafb2d5b80b1a8ea437a9d8b5",
+   "snippet": "「うちの銀行は違うから大丈夫」と思いたいところですが、実はみずほ銀行や三菱UFJ銀行、ゆうちょ銀行なども次々と同じ方向に動いているんですよね。 しかも、 ...",
+   "published": "2026-12-26T13:24:59Z",
+   "source": "news.yahoo.co.jp",
+   "topics": [
+    "みずほ銀行",
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "also": [
+    "news.yahoo.co.jp"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 98
+  },
+  {
+   "title": "おせちの“いわれ”、子どもに話せる？ 意味や由来を「説明できるほどは知らない」45.7％ 子や孫に ...",
+   "url": "https://news.yahoo.co.jp/articles/5ce5bf07470cb44d8fbad00859f08cc8f8bada2b",
+   "snippet": "... 料理人が、家庭で作れるおせちを伝える取り組みもあります。 ミシュランガイド東京2026でひとつ星の日本料理店「てのしま」（東京・南青山）の店主、林亮平 ...",
+   "published": "2026-12-26T13:22:24Z",
+   "source": "news.yahoo.co.jp",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 99
+  },
+  {
+   "title": "Claudeをそのまま使うのは危険 #Claude #AI活用 #AIツール #sns - YouTube",
+   "url": "https://www.youtube.com/watch?v=E5TNB_0-noU",
+   "snippet": "yuri-w3）←最新AIノウハウはプ◯フリンクからClaudeをそのまま使うのはマジで危険なので、スキルを入れずに使うのはヤバいですClaudeは、 ・そのまま使うの ...",
+   "published": "2026-12-26T13:16:52Z",
+   "source": "youtube.com",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 100
+  },
+  {
+   "title": "Disyembre 26, 2026 - YouTube",
+   "url": "https://www.youtube.com/watch?v=rTZyZ9KQ_DE",
+   "snippet": "Go to channel クロムのClaude Code超入門 · 【最新版】Anthropic公式が推奨するClaude Codeを100倍賢くする神機能TOP20！今日から使える神活用法までこの1本 ...",
+   "published": "2026-12-26T13:15:18Z",
+   "source": "youtube.com",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 101
+  },
+  {
+   "title": "【Apple Watch】Series 12とSE2を実機比較！価格差3万円でも上位モデルを選ぶ理由",
+   "url": "https://news.livedoor.com/article/detail/33162828/?from_page=internal",
+   "snippet": "YouTubeチャンネル「おうすけ / パパガジェット」が「【初売り前に見て】Apple Watch Series 12 vs SE 2実機比較！SE 3との差・高い12を選ぶ理由とClaude ...",
+   "published": "2026-12-26T13:07:32Z",
+   "source": "news.livedoor.com",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 102
+  },
+  {
+   "title": "Suica誕生から25年！1枚のペンギンのカードが変えた「移動」と「決済」の日本経済史",
+   "url": "https://news.yahoo.co.jp/articles/e0f69c0fceebb07d6f4456ef41715f3ad93ce1d0?page=3",
+   "snippet": "2017. □【12月5日】SuicaポイントがJRE POINTへ共通化. 2018. □【4月1日】「タッチでGo！新幹線」の開始 □【5月24日】Google PayでのSuicaサービス開始",
+   "published": "2026-12-26T12:56:03Z",
+   "source": "news.yahoo.co.jp",
+   "topics": [
+    "JRE POINT"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 103
+  },
+  {
+   "title": "短期養殖マグロ、飲食店に広がり - 品川経済新聞",
+   "url": "https://shinagawa.keizai.biz/gpnews/1780225/",
+   "snippet": "「Lib」店主の後藤祐輔さん。ミシュラン1つ星を獲得した. 食べる. 北品川にフレンチ「リブ」 恵比寿「アムール」閉店を経てシェフが独立 · 「洋食キッチン碧 ...",
+   "published": "2026-12-26T12:50:39Z",
+   "source": "shinagawa.keizai.biz",
+   "topics": [
+    "ミシュラン"
+   ],
+   "categories": [
+    "グルメ"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 104
+  },
+  {
+   "title": "【12月28日から】古いiPhoneで銀行アプリが使えなくなります…今すぐ確認して - YouTube",
+   "url": "https://www.youtube.com/watch?v=LqmYQJpm8qY",
+   "snippet": "未満） ・三菱UFJ銀行：12月23日から順次、振込などが停止。1月中をめどにアプリも終了予定（iOS 18未満） ・みずほ銀行 ... 銀行 #三菱UFJ銀行 #三井住友銀行 ...",
+   "published": "2026-12-26T12:25:12Z",
+   "source": "youtube.com",
+   "topics": [
+    "みずほ銀行",
     "三井住友銀行"
    ],
    "categories": [
@@ -1812,15 +1809,791 @@
    "also": [
     "youtube.com"
    ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 91
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 98
   },
   {
-   "title": "神戸地区の百貨店、11月の売上高2.7％減 免税制度の変更で 16カ月ぶり前年実績下回る",
-   "url": "https://www.kobe-np.co.jp/news/economy/202612/0021173379.shtml",
-   "snippet": "... 三井住友銀預金抜き取り、新たに被害訴え「知らない間に不正送金」「勝手に ... 銀行アプリから預金抜き取り、専門家「2段階認証も突破の恐れ」 「銀行 ...",
-   "published": "2026-12-25T11:07:35Z",
-   "source": "kobe-np.co.jp",
+   "title": "【もう一度読みたい】なぜ離島路線が “マイル修行” の舞台となったのか 「乗客の半数が空港から出 ...",
+   "url": "https://news.yahoo.co.jp/articles/afd9ee24657fedb57ae5fa12df52c7fde05a8793",
+   "snippet": "そもそも航空各社は、搭乗便で移動した距離に応じたポイントに相当する「マイル」を貯める制度を持っている。 またJALには「ライフステータスポイント」という、 ...",
+   "published": "2026-12-26T12:24:24Z",
+   "source": "news.yahoo.co.jp",
+   "topics": [
+    "JAL マイル"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 105
+  },
+  {
+   "title": "iPhoneが広告を表示しただけで不正プログラムに感染する可能性！ 三菱UFJ銀行と全銀協が注意喚起",
+   "url": "https://www.smartwatchlife.jp/110164/",
+   "snippet": "なお、iPhone X以前のモデルは、今回のアップデートの対象に入っていません。 三井住友銀行は12月23日から、銀行アプリでiOS 18未満のiPhoneのサポートを順次 ...",
+   "published": "2026-12-26T12:11:43Z",
+   "source": "smartwatchlife.jp",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 106
+  },
+  {
+   "title": "27日開幕 大会4連覇や通算100勝かけ熱戦 - HANAZONO LIVE 全国高校ラグビー大会 | MBS",
+   "url": "https://www.mbs.jp/rugby/topics/?tournament=106&r=nc&a=20261226k0000m050159000c",
+   "snippet": "第106回 全国高校ラグビー大会. 特別協賛. KOBELCO. 高校ラグビーパートナー. 三井住友銀行. 全国高校ラグビー大会オフィシャルパートナー. 大阪ソーダ · POCARI ...",
+   "published": "2026-12-26T12:06:21Z",
+   "source": "mbs.jp",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 107
+  },
+  {
+   "title": "メガバンクの平均年収、前の期からの伸びが最も大きいのはどこ？1位は三井住友銀行の約 934万 ...",
+   "url": "https://news.yahoo.co.jp/articles/eebcc182b1ac7388438264e400f156d3cc3f89c0/images/000",
+   "snippet": "メガバンクの平均年収、前の期からの伸びが最も大きいのはどこ？1位は三井住友銀行の約934万円、3行を有価証券報告書で比較. 写真の記事を読む ...",
+   "published": "2026-12-26T12:04:26Z",
+   "source": "news.yahoo.co.jp",
+   "topics": [
+    "三井住友銀行",
+    "三菱UFJ銀行",
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "also": [
+    "news.yahoo.co.jp",
+    "news.yahoo.co.jp",
+    "news.yahoo.co.jp"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 108
+  },
+  {
+   "title": "三井住友銀行×Oliveで3,000円相当Vポイント！ 資産運用スタートとあわせて狙いたいお得 ...",
+   "url": "https://dxmagazine.jp/news/2669ko971111/",
+   "snippet": "株式会社三井住友銀行と株式会社Oliveコンサルティングは、2026年12月11日から2027年3月10日23時59分まで、Olive資産運用サービスの新規申込みなどを対象と ...",
+   "published": "2026-12-26T12:02:31Z",
+   "source": "dxmagazine.jp",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 109
+  },
+  {
+   "title": "楽天ペイ、iPhoneで銀行への出金と請求を停止 iOS 26未満はチャージも不可 - innovaTopia",
+   "url": "https://innovatopia.jp/cyber-security/cyber-security-news/124158/",
+   "snippet": "三菱UFJ銀行で制限される取引と引き続き使える機能、停止と推奨版の引き上げというPayPay銀行とPayPayの案内の違いを整理している。 【編集部後記】. 「最新 ...",
+   "published": "2026-12-26T12:00:53Z",
+   "source": "innovatopia.jp",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 83
+  },
+  {
+   "title": "住宅ローン“5年ルール＆125％ルール”金利上昇の落とし穴「利払い総額はガンと増える ...",
+   "url": "https://news.yahoo.co.jp/articles/bb426b1594886de12395353ccfe507dafd4d4986",
+   "snippet": "12月18日、政策金利の引き上げが発表され、三菱UFJ銀行とみずほ銀行は住宅ローンの変動金利の基準となる短期プライムレートの引き上げを発表。",
+   "published": "2026-12-26T11:46:04Z",
+   "source": "news.yahoo.co.jp",
+   "topics": [
+    "三菱UFJ銀行",
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "also": [
+    "news.yahoo.co.jp"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 110
+  },
+  {
+   "title": "メガバンクの平均年収ランキング2026｜三井住友銀行が約934万円で首位、三菱UFJ・みずほと ...",
+   "url": "https://limo.media/articles/-/155540",
+   "snippet": "メガバンクの平均年収はいくらなのでしょうか。2026年3月期の有価証券報告書をもとに、三井住友銀行・三菱UFJ銀行・みずほ銀行を比較します。持株会社と銀行 ...",
+   "published": "2026-12-26T11:34:52Z",
+   "source": "limo.media",
+   "topics": [
+    "三菱UFJ銀行",
+    "みずほ銀行",
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "also": [
+    "limo.media",
+    "limo.media"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 108
+  },
+  {
+   "title": "「玄関にクワガタ」は強盗の合図？知っておきたい最新「犯罪マーキング」事情⋯狙われるのは ...",
+   "url": "https://jbpress.ismedia.jp/articles/-/98741?page=2",
+   "snippet": "三井住友銀行 金融犯罪対策部長が登壇！「有効性検証」による対策高度化の実践を解説. JBpressセミナー事務局. Sponsored. facebook · twitter · RSS · 会社案内 ...",
+   "published": "2026-12-26T11:28:13Z",
+   "source": "jbpress.ismedia.jp",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 111
+  },
+  {
+   "title": "新卒でIT派遣されてる知人が「アクセンチュア？下請けのITの人たちか！」と言っててその認知は ...",
+   "url": "https://togetter.com/li/2789971?page=2",
+   "snippet": "@dropna_nan アクセンチュアではないが事業会社に行くと確かに『コンサル』というより『ベンダー』に見えてくる。 そしてエンジニアだった頃はコンサルがえらく ...",
+   "published": "2026-12-26T11:08:52Z",
+   "source": "togetter.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": false,
+   "also": [
+    "togetter.com"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 112
+  },
+  {
+   "title": "teppay、JR東日本ホテルズで2万円払うと2,000ポイント - オトクレ",
+   "url": "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/teppay-jre-hotels-2000-points-jan-2027.html",
+   "snippet": "JALマイル、特典航空券のマイル数や仕組みが変更に。メリットはある？",
+   "published": "2026-12-26T11:04:15Z",
+   "source": "xn--u9jugla0b3c4ai9yif2582a27xa.jp",
+   "topics": [
+    "JAL マイル"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 113
+  },
+  {
+   "title": "横浜国際プールで女子バスケを観戦。Wリーグから考える地域スポーツの未来 - 選挙ドットコム",
+   "url": "https://go2senkyo.com/seijika/200846/posts/1624524",
+   "snippet": "今回観戦したのは、SMBC TOKYO SOLUA（以下、ソルーア）と広島イーグレッツの試合です。ソルーアは3ポイントシュートを決められる選手が何人もいて、外から ...",
+   "published": "2026-12-26T10:42:00Z",
+   "source": "go2senkyo.com",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 114
+  },
+  {
+   "title": "【1日密着】新卒採用イベントの常識を変える・元アクセンチュア女性人事の最新戦略を全公開",
+   "url": "https://www.youtube.com/watch?v=mcuta8ct5kw",
+   "snippet": "... アクセンチュア → 2023年にUniboostを設立。 累計1000名以上のキャリア相談に乗ってきました。 X：https://x.com/ok_noz Instagram：https://www.instagram ...",
+   "published": "2026-12-26T10:39:33Z",
+   "source": "youtube.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 115
+  },
+  {
+   "title": "【業務自動化】Claudeを極限まで使い倒し寝ている間もAIを働かせる4つの設定 - t.co / X",
+   "url": "https://t.co/ARx772pK6X",
+   "snippet": "Claudeを単なるチャットツールから、自律的に動く優秀なパートナーへと進化させる設定・活用法を解説します。 ▽LINE登録特典「Claude Code はじめの ...",
+   "published": "2026-12-26T10:39:13Z",
+   "source": "t.co",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 116
+  },
+  {
+   "title": "初めてPayPay銀行を引き落とし口座に設定すると500ポイント 1万円以上の利用が条件 - Infoseek",
+   "url": "https://news.infoseek.co.jp/article/poitan_199368/",
+   "snippet": "みずほ銀行、年末年始の口座開設ニーズに応える「総額1億円相当山分け！新規口座開設キャンペーン」実施！ PR TIMES(2026年12月21日 11時15分).",
+   "published": "2026-12-26T10:38:20Z",
+   "source": "news.infoseek.co.jp",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 117
+  },
+  {
+   "title": "競輪、サイバー攻撃後に一部開催再開へ KEIRIN.JPの公式投票は停止、精算や預金振替にも影響",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/jka-keirin-cyberattack-partial-resumption-ctc-suspension-20261225/",
+   "snippet": "みずほ銀行を利用する電話投票制度の顧客は、以下の処理が未完了です。 12月23日のミッドナイトレースの決済; 12月23日21時以降の預金振替; 12月24日の預金の ...",
+   "published": "2026-12-26T10:29:19Z",
+   "source": "rocket-boys.co.jp",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 118
+  },
+  {
+   "title": "金融系アプリで古いiOSの利用制限が加速 銀行に続きSBI証券やd払い、楽天ペイにも",
+   "url": "https://www.poitan.jp/archives/199345",
+   "snippet": "SMBC日興証券も12月25日（金）17時頃に3アプリのiOS 18未満のサポートを終了する予定と案内。三菱UFJ eスマート証券は同日夕方以降、4アプリでiOS 18以上を必要 ...",
+   "published": "2026-12-26T10:25:56Z",
+   "source": "poitan.jp",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 119
+  },
+  {
+   "title": "【大量採用!?】アクセンチュアの転職難易度と選考対策を解説 - YouTube",
+   "url": "https://www.youtube.com/watch?v=-n5dcDGgkUQ",
+   "snippet": "... アクセンチュア) 早稲田大学を卒業後、富士通にてシステム開発業務を経験。 その後、アクセンチュア、ベイカレント、ベンチャーを通じてコンサルティング ...",
+   "published": "2026-12-26T10:14:18Z",
+   "source": "youtube.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 120
+  },
+  {
+   "title": "【凄い】ついにAI同士が予定調整…「Muse」で年末年始のアレコレを楽にする使い方13選",
+   "url": "https://www.sbbit.jp/article/cont1/189696",
+   "snippet": "執筆・講演・メディア連載などでも活躍中。著書に『AIエージェント仕事術』『Claude仕事術 仕事時間は1/100に成果は200%になる』（ともにSBクリエイティブ）、『 ...",
+   "published": "2026-12-26T10:12:53Z",
+   "source": "sbbit.jp",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 121
+  },
+  {
+   "title": "【AIで変わるIT業界の勢力図】アクセンチュア・NTTデータ・Microsoft・OpenAI - YouTube",
+   "url": "https://www.youtube.com/watch?v=b9B2YORAzbs",
+   "snippet": "【AIで変わるIT業界の勢力図】アクセンチュア・NTTデータ・Microsoft・OpenAI、2035年に最も稼ぐのは誰か？ @企業戦略バトル No likes No views 12 min ago.",
+   "published": "2026-12-26T10:12:30Z",
+   "source": "youtube.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 122
+  },
+  {
+   "title": "JALマイレージパーク、最大9倍のショップが12/25から入替。 ・トレンドマイクロ",
+   "url": "https://t.co/AW4AxrfeYS",
+   "snippet": "JALマイレージパーク、最大9倍のショップが12/25から入替。 ・トレンドマイクロ／ノートン 9倍 〜3/31 ・資生堂・Samsung 6倍・ショップジャパン 5倍・ ...",
+   "published": "2026-12-26T10:03:50Z",
+   "source": "t.co",
+   "topics": [
+    "JAL マイル"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 123
+  },
+  {
+   "title": "ワークマンがTVアニメ版「薬屋のひとりごと」とのコラボウォレットショルダーを発売 - ITmedia",
+   "url": "https://www.itmedia.co.jp/mobile/spv/2612/26/news014.html",
+   "snippet": "三菱UFJ銀行、スマホの不正プログラム感染へ注意喚起 口座から不正送金の恐れ. 3. ドコモ5G SAの3連続障害で浮き彫りになった完全仮想化の運用課題 「宝の ...",
+   "published": "2026-12-26T10:03:25Z",
+   "source": "itmedia.co.jp",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 124
+  },
+  {
+   "title": "呼ぶと来てくれる推しキャラAI【ローカルLLM・プロンプト付き】 - YouTube - t.co / X",
+   "url": "https://t.co/qLn1bq9ZrX",
+   "snippet": "... Claude Code（Fable 5.2 が基本） ... ▽リンク（公式） ・Claude の料金：https://claude.com/pri... ・Claude の ...",
+   "published": "2026-12-26T09:49:14Z",
+   "source": "t.co",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 125
+  },
+  {
+   "title": "エラー運賃とは 極端に安い国際線航空券が取り消される理由、ANAの約款に加わった条項と過去 ...",
+   "url": "https://mediadogs.jp/2026/12/26/error-fare-airline-ticket/",
+   "snippet": "ANAとカンタス航空の約款にある取り消しの条項と、払い戻しになったANA ... ANA減額マイルキャンペーン2026年はいつ？4月国内線・国際線対象路線まとめ.",
+   "published": "2026-12-26T09:47:14Z",
+   "source": "mediadogs.jp",
+   "topics": [
+    "ANA マイル"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 126
+  },
+  {
+   "title": "I Had 3 Top AIs Predict the Arima Kinen【ChatGPT, Claude, Gemini】 - YouTube",
+   "url": "https://www.youtube.com/watch?v=i99ue96Jt6c",
+   "snippet": "ChatGPT・Claude・Geminiに有馬記念を予想させ、それぞれ5000円分の馬券を購入。買い目はChatGPTが8点、Claudeが13点、Geminiが12点。",
+   "published": "2026-12-26T09:44:14Z",
+   "source": "youtube.com",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 127
+  },
+  {
+   "title": "Claude Code の公式講演、1年半たっても使える？ #shorts - YouTube",
+   "url": "https://youtu.be/mKJEiV_5cs4",
+   "snippet": "この動画の情報は2026年12月26日時点のものです。 SNSで話題の「Claude Code」28分の講演は、2025年5月の Anthropic の公式の講演です。",
+   "published": "2026-12-26T09:44:07Z",
+   "source": "youtu.be",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 54
+  },
+  {
+   "title": "CO2排出量の可視化・削減サービスプラットフォーム「e-dash」と神戸商工会議所が業務提携",
+   "url": "https://prtimes.com/main/html/rd/p/000000253.000095916.html",
+   "snippet": "プレスリリース. もっと見る · 「e-dash Carbon Offset」にて、みずほ銀行保有のJ-クレジットの取り扱いを開始. 2026年12月22日 21時00分. e-dash、大阪府内の ...",
+   "published": "2026-12-26T09:32:44Z",
+   "source": "prtimes.com",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 128
+  },
+  {
+   "title": "「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発 ...",
+   "url": "https://article.auone.jp/4effd09e-e7f4-4050-82b3-c186c8efe093",
+   "snippet": "... Claude Opusに渡すプロンプトを考え始めたとのことです。 こうして、ゲームの仕組みを説明し、さらにいくつかの変更を加えた結果、xQc氏はAnthropicのClaude ...",
+   "published": "2026-12-26T09:17:59Z",
+   "source": "article.auone.jp",
+   "topics": [
+    "Claude"
+   ],
+   "categories": [
+    "AI"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 129
+  },
+  {
+   "title": "三菱UFJ株は買い時か？日銀が利上げしても銀行株が下がる3つの理由",
+   "url": "https://tsubame104.com/archives/100475",
+   "snippet": "日銀は12月に今年3回目の利上げを決めましたが、三菱UFJなど銀行株は高値から約2割下がったままです。下落の3つの理由と、景気に左右される銀行株の特性を ...",
+   "published": "2026-12-26T09:17:26Z",
+   "source": "tsubame104.com",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 130
+  },
+  {
+   "title": "アクセンチュア 健康保険組合 ディズニー. 東京ディズニーリゾート・コーポレートプログラム",
+   "url": "https://anzcqfakbxjm.cv/ipdowzoszgzukapbtzsbewdxs",
+   "snippet": "Accenture Japan | アクセンチュア・ジャパン. 医療費が高額になったとき | 健保の給付 | アクセンチュ …. 東京ディズニーリゾート・コーポレートプログラム ...",
+   "published": "2026-12-26T09:10:08Z",
+   "source": "anzcqfakbxjm.cv",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 131
+  },
+  {
+   "title": "宮原@ITコンサル on X: \"別にチュアの味方ではないが、 アクセンチュアってITの人達はそれなり ...",
+   "url": "https://x.com/Director_level1/status/2136670507760296420",
+   "snippet": "別にチュアの味方ではないが、 アクセンチュアってITの人達はそれなりだけど、戦略やコンサルは恐ろしく優秀なんだけどね。恐らくその人達と関わる事がない ...",
+   "published": "2026-12-26T09:02:11Z",
+   "source": "x.com",
+   "topics": [
+    "アクセンチュア"
+   ],
+   "categories": [
+    "企業"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 132
+  },
+  {
+   "title": "有識者が選ぶ｢ベスト経済書2026｣【1位】 金融政策や中央銀行について体系的に学べる大著",
+   "url": "https://toyokeizai.net/articles/-/967843?display=b",
+   "snippet": "... みずほ銀行 チーフマーケット・エコノミスト）、木内登英（野村総合研究所 ... #みずほ銀行 · #野村総合研究所 · #大和総研 · #三菱ＵＦＪリサーチ＆ ...",
+   "published": "2026-12-26T07:55:45Z",
+   "source": "toyokeizai.net",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": true,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 133
+  },
+  {
+   "title": "プラチナ/ゴールド進呈！三菱UFJカード「Google Play Points」連携開始 - Jetstream BLOG",
+   "url": "https://jetstream.blog/2026/12/26/mufg-card-google-play-points-status-match-20261225/",
+   "snippet": "株式会社三菱 UFJ フィナンシャル・グループ、株式会社三菱 UFJ 銀行、三菱 UFJ ニコス株式会社の 3 社、「三菱 UFJ カード」会員向けの「Google Play ...",
+   "published": "2026-12-26T07:26:52Z",
+   "source": "jetstream.blog",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 134
+  },
+  {
+   "title": "日本コムシンク、高浜町のSDGs推進事業で「actcoin」の累計獲得数が2000万コインを突破",
+   "url": "https://sdgs.kotora.jp/news/news-5476/",
+   "snippet": "alt=\"【三菱UFJ銀行特集インタビュー】“銀行らしくない！？”新設部署を大解剖！社会起業家集団「サステナブルビジネス部」の魅力とは？\"> 2025.08.26. 【三菱 ...",
+   "published": "2026-12-26T07:18:34Z",
+   "source": "sdgs.kotora.jp",
+   "topics": [
+    "三菱UFJ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 135
+  },
+  {
+   "title": "帰りの便に…」 満席続きの宮古ー多良間便、住民生活に支障でポイント2倍対象から外す 収束なる ...",
+   "url": "https://news.yahoo.co.jp/articles/afd9ee24657fedb57ae5fa12df52c7fde05a8793?page=3",
+   "snippet": "... JALグループはいくつかの対応を取っている。 - 臨時便の設定 - ポイント2倍キャンペーンの対象外に - 予約取り消し手数料の免除、協力者に500マイルを進呈",
+   "published": "2026-12-26T06:42:08Z",
+   "source": "news.yahoo.co.jp",
+   "topics": [
+    "JAL マイル"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 136
+  },
+  {
+   "title": "個人情報大漏えいの2026年。情報社会に暮らす私たちにできること【小寺信良のくらしDX】",
+   "url": "https://www.watch.impress.co.jp/docs/series/kodera/2167659.html",
+   "snippet": "12月に入って、三井住友銀行、三菱UFJ銀行、みずほ銀行のメガバンク3社は、iOS 18未満の端末について、アプリのサポート終了や取引制限を順次実施すると発表した ...",
+   "published": "2026-12-26T06:18:55Z",
+   "source": "watch.impress.co.jp",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 137
+  },
+  {
+   "title": "日銀、中央銀行マネーのオンチェーン対応へ接続実験の結果を公表 実装の時期は未定",
+   "url": "https://innovatopia.jp/blockchain/blockchain-news/124142/",
+   "snippet": "資料によると、主な協力先は三菱UFJ銀行、みずほ銀行、三井住友銀行、野村證券、野村総合研究所、BOOSTRYです。取り上げた使い方は参加先の想定に基づくもの ...",
+   "published": "2026-12-26T05:42:04Z",
+   "source": "innovatopia.jp",
+   "topics": [
+    "みずほ銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 138
+  },
+  {
+   "title": "ゆうちょ銀行 不正アクセス 氏名や口座番号など流出か（2026年12月26日） - YouTube",
+   "url": "https://www.youtube.com/watch?v=_x1YelpyelI",
+   "snippet": "【超緊急】三井住友銀行アプリで不正出金！顔認証や限度額引き下げも効果無し！カードローンでさらに損害拡大. 後藤PC塾:プロが伝えるパソコン教室. New. 297K ...",
+   "published": "2026-12-26T05:33:25Z",
+   "source": "youtube.com",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 139
+  },
+  {
+   "title": "ANA海外ツアーで約2.5万人の情報漏えい、AMCパスワードは変更済み - オトクレ",
+   "url": "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/ana-travelers-overseas-tour-leak-amc-password-reset.html",
+   "snippet": "ANAマイレージクラブには、用途の異なる2種類のパスワードがある。今回漏えいしたのはAMCパスワードのほうで、マイル交換などに使うWebパスワードとは別のものだ ...",
+   "published": "2026-12-26T05:03:04Z",
+   "source": "xn--u9jugla0b3c4ai9yif2582a27xa.jp",
+   "topics": [
+    "ANA マイル"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 140
+  },
+  {
+   "title": "日本銀行が三大銀行と共にブロックチェーンによる中央銀行通貨のトークン化をテストしています。",
+   "url": "https://www.chaincatcher.com/ja/article/2315530",
+   "snippet": "日本銀行は三菱UFJ銀行、みずほ銀行および三井住友銀行と共にブロックチェーン決済テストを実施しました。テストはサンドボックス環境で模擬されたトークン ...",
+   "published": "2026-12-26T04:47:02Z",
+   "source": "chaincatcher.com",
+   "topics": [
+    "みずほ銀行",
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "also": [
+    "chaincatcher.com"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 141
+  },
+  {
+   "title": "ねこじゃらし on X: \"#ANAPocket で、チェックイン！ ∟【全国】12球団本拠地球場に ... - t.co / X",
+   "url": "https://t.co/U3f1IdczF8",
+   "snippet": "∟【全国】12球団本拠地球場にチェックインしよう！ ∟【神奈川】横浜スタジアム（DeNA） アプリはこちらから▶︎ana.ms/45U0iyX #ANA #マイル ... ana.ms ...",
+   "published": "2026-12-26T04:25:57Z",
+   "source": "t.co",
+   "topics": [
+    "ANA マイル"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 142
+  },
+  {
+   "title": "[6871.T] シンジケーション方式実行可能期間付タームローン契約の変更（期間延長・増額 ...",
+   "url": "https://finance.biggo.jp/news/ir_6871.T_20261225_b075884c3952",
+   "snippet": "コミットメント期限, 2027年1月29日, 2030年1月31日 ; トランシェB · 12億円, 契約解除 ; 参加予定金融機関, 株式会社三菱UFJ銀行、株式会社三井住友銀行、株式会社 ...",
+   "published": "2026-12-26T03:09:38Z",
+   "source": "finance.biggo.jp",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 143
+  },
+  {
+   "title": "三井住友信託銀行が住宅ローン返済ルールを2027年以降に大幅見直し - Dosya Haber",
+   "url": "https://dosyahaber.com/post/2027-49232a9f-17537384625203",
+   "snippet": "三井住友信託銀行は2027年以降、住宅ローンの5年ルールと125％ルールを廃止し、毎月反映型へ移行する見直しを実施します。",
+   "published": "2026-12-26T03:05:32Z",
+   "source": "dosyahaber.com",
+   "topics": [
+    "三井住友銀行"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 144
+  },
+  {
+   "title": "JRE POINTカード新規発行・紛失再発行等の取扱い終了および会員規約改定のお知らせ",
+   "url": "https://www.jrepoint.jp/information/jrepoint-office/20261225001",
+   "snippet": "このたびJRE POINTでは、デジタルサービスの充実によるお客さまの利便性向上と、プラスチック使用量の削減による環境負荷の低減を目的として、2027年2月28日（日 ...",
+   "published": "2026-12-26T02:42:41Z",
+   "source": "jrepoint.jp",
+   "topics": [
+    "JRE POINT"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 145
+  },
+  {
+   "title": "煩悩のままに on X: \"#ANAPocket ガチャで当たりました！ ∟Proマイルガチャ アプリはこちらから ...",
+   "url": "https://t.co/0amoHtT4mF",
+   "snippet": "ANAPocket ガチャで当たりました！ ∟Proマイルガチャアプリはこちらから▶︎ana.ms/3zAJzVe #ANA #マイル #ポイント #移動 #健康 #ポイ活 #歩いてポイント.",
+   "published": "2026-12-26T02:27:04Z",
+   "source": "t.co",
+   "topics": [
+    "ANA マイル"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 146
+  },
+  {
+   "title": "三菱UFJ銀、改善命令「解除」（時事通信） - Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/3a85f0875d8562bec1a353c94c70896769241b22",
+   "snippet": "プルデンシャル生命に業務停止命令へ 顧客からの金銭詐取問題―金融庁 · 私用スマホ、持ち込み厳禁 西日本シティ銀行、行員の不適切投稿受け. 最終更新: 12/25 ...",
+   "published": "2026-12-26T02:15:59Z",
+   "source": "news.yahoo.co.jp",
+   "topics": [
+    "プルデンシャル生命"
+   ],
+   "categories": [
+    "金融"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-26T00:35:43.040984+00:00",
+   "group": 68
+  },
+  {
+   "title": "【鎌倉市】Discoat petit アトレ大船店が2027年1月24日をもって閉店 | 湘南人",
+   "url": "https://shonanjin.com/news/discoat-petit-atre-ofuna-store-will-close-on-january-24-2027/",
+   "snippet": "取扱内容：レディスカジュアル、シューズ、バッグ、帽子、小物（インブランド：umm.／Noka／Enlude）. ポイント・サービス：JRE POINT対象、ラッピング対応.",
+   "published": "2026-12-26T02:07:49Z",
+   "source": "shonanjin.com",
+   "topics": [
+    "JRE POINT"
+   ],
+   "categories": [
+    "ポイント・マイル"
+   ],
+   "paywall": false,
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 147
+  },
+  {
+   "title": "システム対応中で口座連携が正常に行えていない金融関連サービスの一覧（2026年12月25日 18 ...",
+   "url": "https://support.me.moneyforward.com/hc/ja/articles/900003514266-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%AF%BE%E5%BF%9C%E4%B8%AD%E3%81%A7%E5%8F%A3%E5%BA%A7%E9%80%A3%E6%90%BA%E3%81%8C%E6%AD%A3%E5%B8%B8%E3%81%AB%E8%A1%8C%E3%81%88%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E9%87%91%E8%9E%8D%E9%96%A2%E9%80%A3%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E4%B8%80%E8%A6%A7-2026%E5%B9%B412%E6%9C%8825%E6%97%A5-18%E6%99%8240%E5%88%86-%E7%8F%BE%E5%9C%A8",
+   "snippet": "ドコモＳＭＴＢネット銀行 ※詳細はこちらをご確認ください; 【法人】 ... 『GitHub』への不正アクセス発生および銀行口座連携機能の一時停止に関する ...",
+   "published": "2026-12-26T01:21:30Z",
+   "source": "support.me.moneyforward.com",
    "topics": [
     "三井住友銀行"
    ],
@@ -1829,929 +2602,36 @@
    ],
    "paywall": false,
    "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 92
+   "group": 148
   },
   {
-   "title": "三菱UFJ銀、改善命令「解除」（時事通信） - Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/3a85f0875d8562bec1a353c94c70896769241b22",
-   "snippet": "三菱UFJフィナンシャル・グループ <8306> 傘下の三菱UFJ銀行と証券会社2社が顧客の非公開情報を違法に共有していた問題を巡り、金融庁が3社に対して発出した ...",
-   "published": "2026-12-25T11:05:33Z",
-   "source": "news.yahoo.co.jp",
-   "topics": [
-    "三菱UFJ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 33
-  },
-  {
-   "title": "12月17日 | 林家楽一の写メ日記^;_;^ - t.co / X",
-   "url": "https://t.co/xPNsqwWneR",
-   "snippet": "香川県直島町. ベネッセハウス. パークホール. 大竹伸朗. 杉本博司. 草間彌生. 2026/12/17 15:12; -; comments(0); -; hasamihasami.",
-   "published": "2026-12-25T10:40:40Z",
-   "source": "t.co",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 93
-  },
-  {
-   "title": "独自】三菱ＵＦＪ銀、改善命令「解除」 顧客情報の違法共有―金融庁 - 時事通信",
-   "url": "https://www.jiji.com/jc/article?k=2026122500848&g=eco&p=20261225ds81&rel=pv",
-   "snippet": "三菱ＵＦＪ銀行の店舗. 三菱ＵＦＪ銀行の店舗. この写真の記事に戻る · 経済. 最終更新: 2026年12月25日18時51分. 関連記事. 前田建設の ...",
-   "published": "2026-12-25T10:19:29Z",
-   "source": "jiji.com",
-   "topics": [
-    "三菱UFJ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "also": [
-    "news.infoseek.co.jp"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 33
-  },
-  {
-   "title": "[日マイクロニクス 6871.T] シンジケーション方式実行可能期間付タームローン契約の変更（期間 ...",
-   "url": "https://finance.biggo.jp/news/jpx_tdnet_140120261225503888",
-   "snippet": "本件による2026年12月期の連結業績への影響はありません。 重要要素. 株式会社日本マイクロニクス · 長谷川正義 · 片山ゆき · 株式会社三菱UFJ銀行",
-   "published": "2026-12-25T10:17:17Z",
-   "source": "finance.biggo.jp",
-   "topics": [
-    "三菱UFJ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 94
-  },
-  {
-   "title": "JAL、ドラマ「孤独のグルメ」とコラボ 国内線ファーストクラスラウンジを舞台にしたオリジナル ...",
-   "url": "https://www.traicy.com/posts/20261225401855/",
-   "snippet": "日本航空（JAL） ... マイル · 鉄道 · 旅行会社 · ホテル · バス · 旅行情報 · リリース. /. 航空. JAL、ドラマ ...",
-   "published": "2026-12-25T10:16:36Z",
-   "source": "traicy.com",
-   "topics": [
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 95
-  },
-  {
-   "title": "【独自】三菱UFJ銀、改善命令「解除」 顧客情報の違法共有 金融庁 (時事通信) - Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/d90e712e484031b33b644f87ad5534e44abac358/images/000",
-   "snippet": "プルデンシャル生命に業務停止命令へ 顧客からの金銭詐取問題―金融庁 · 「銀証連携」強化へ検討開始 今年度、情報共有規制を緩和―政府. 12/25(金) 18:42配信.",
-   "published": "2026-12-25T10:15:30Z",
-   "source": "news.yahoo.co.jp",
-   "topics": [
-    "プルデンシャル生命"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 33
-  },
-  {
-   "title": "2027年のおすすめ展覧会36選［全国］マリメッコからやなぎみわ、落合陽一、オリヴァー・ビアまで",
-   "url": "https://news.yahoo.co.jp/articles/fd9e210487faa15f08f38eeb90a66df05ac3ff74?page=6",
-   "snippet": "印象派から20世紀の巨匠たちによる作品に加え、ゲルハルト・リヒターのガラスや鏡を用いた近作、草間彌生（1929〜2026）の没入型インスタレーションなど、約 ...",
-   "published": "2026-12-25T10:14:19Z",
-   "source": "news.yahoo.co.jp",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 96
-  },
-  {
-   "title": "【クリスマス今夜限定特別価格】草間彌生 がま口財布 キーホルダー 2点セット - メルカリ",
-   "url": "https://jp.mercari.com/item/m84667216212",
-   "snippet": "草間彌生のアートワークを象徴するドット柄のかぼちゃをモチーフにした、がま口財布とキーホルダーのセットです。 - アーティスト: 草間彌生- モチーフ: ...",
-   "published": "2026-12-25T10:12:03Z",
-   "source": "jp.mercari.com",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 97
-  },
-  {
-   "title": "医療福祉専門クリエイター on X: \"わー！！ 草間彌生さんの作品が宮崎に！！ ひとの人生から ...",
-   "url": "https://x.com/hare_no_illust/status/2136029933042593947",
-   "snippet": "草間彌生さんの作品が宮崎に！！ ひとの人生から学べることはたくさんある✨ アート鑑賞もクリエイターは仕事のうち . @mrtnewsnext. ＭＲＴニュース.",
-   "published": "2026-12-25T10:06:51Z",
-   "source": "x.com",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 98
-  },
-  {
-   "title": "【クリエイターの仕事術】イメージの認識ズレや資料づくりの手間を解消! アイデアを形にする生成 ...",
-   "url": "https://news.mynavi.jp/kikaku/20261225-5560513/",
-   "snippet": "アクセンチュア デザイナー。Adobe Community Expert。印刷会社でチラシなどのDTPデザインを経験した後、カナダを拠点に30カ国以上を旅する。帰国後は株式 ...",
-   "published": "2026-12-25T09:45:01Z",
-   "source": "news.mynavi.jp",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 99
-  },
-  {
-   "title": "【速報】【独自】金融庁は顧客情報の違法共有で三菱ＵＦＪ銀行など３社に出した業務改善命令を ...",
-   "url": "https://www.jiji.com/jc/article?k=2026122500843&g=flash",
-   "snippet": "【速報】【独自】金融庁は顧客情報の違法共有で三菱ＵＦＪ銀行など３社に出した業務改善命令を解除した. 2026年12月25日18時32分 配信.",
-   "published": "2026-12-25T09:36:57Z",
-   "source": "jiji.com",
-   "topics": [
-    "三菱UFJ銀行"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 33
-  },
-  {
-   "title": "ALGSチャンピオンシップ協賛記念限定グッズプレゼントキャンペーン実施のお知らせ",
-   "url": "https://news.toremaga.com/computer/PC/4430237.html",
-   "snippet": "同じソニー銀行の7月1日付の告知では、外貨送金に関連して現金やANAマイルを提供する企画が案内されていた。今回は金融サービスの利用を中心に説明した発表 ...",
-   "published": "2026-12-25T09:26:53Z",
-   "source": "news.toremaga.com",
-   "topics": [
-    "ANA マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 100
-  },
-  {
-   "title": "大卒の進路決定率88.7％、5年連続上昇…旺文社分析 2枚目の写真・画像 | リセマム",
-   "url": "https://s.resemom.jp/article/img/2026/12/25/88821/406272.html",
-   "snippet": "... 同志社大、就職先1位はアクセンチュア…就職率99.4％【大学就職先2026】. 2026.12.7 Mon 10:15 · ランキングをもっと見る.",
-   "published": "2026-12-25T09:17:33Z",
-   "source": "s.resemom.jp",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 101
-  },
-  {
-   "title": "「草間彌生 ヴィトン」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
-   "url": "https://search.yahoo.co.jp/realtime/search?ei=UTF-8&p=%E8%8D%89%E9%96%93%E5%BD%8C%E7%94%9F%20%E3%83%B4%E3%82%A3%E3%83%88%E3%83%B3&md=l&rkf=1",
-   "snippet": "偉大なアーティスト 草間彌生のレガシーを讃えて──メゾンが振り返る、2012年、2023年の2度にわたるコラボレーションやインスタレーション。",
-   "published": "2026-12-25T09:06:18Z",
-   "source": "search.yahoo.co.jp",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 102
-  },
-  {
-   "title": "アドバンスクリエイト人事（２５日） - 時事通信ニュース",
-   "url": "https://sp.m.jiji.com/article/show/3940109",
-   "snippet": "25 16:13 プルデンシャル生命保険人事. 最新ニュース. 日高将史に５年間の出場停止処分＝下部ツアーでスコア改ざん―男子ゴルフ · 阿武町誤送金、来年２月弁論 ...",
-   "published": "2026-12-25T08:58:51Z",
-   "source": "sp.m.jiji.com",
-   "topics": [
-    "プルデンシャル生命"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 103
-  },
-  {
-   "title": "鹿島が不動テトラにＴＯＢ、連結子会社化へ 買付価格は前日終値の2倍 - NewsPicks",
-   "url": "https://newspicks.com/news/18193840/",
-   "snippet": "・. 2026/12/20. 5. Picks. GSX、アクセンチュアによるTOB成立 1,081億円規模. ScanNetSecurity. ・. 2026/12/16. 4. Picks. 不動テトラ - 2027年３月期第１ ...",
-   "published": "2026-12-25T08:57:31Z",
-   "source": "newspicks.com",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": true,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 104
-  },
-  {
-   "title": "NHK宮崎 on X: \"草間彌生さんらの作品展示「ART MIYAZAKI」開催へ https://t.co/h9YLJ4iqCb https ...",
-   "url": "https://x.com/nhk_miyazaki/status/2136299791378534536",
-   "snippet": "草間彌生さんらの作品展示「ART MIYAZAKI」開催へ news.web.nhk/newsweb/na/nd-… news.web.nhk/newsweb/na/nd-…",
-   "published": "2026-12-25T08:39:27Z",
-   "source": "x.com",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 105
-  },
-  {
-   "title": "コレクション企画展示「室内の光」（同時開催／「小磯良平作品選Ⅳ」） - 美術展ナビ",
-   "url": "https://artexhibition.jp/exhibitions/20261219-AEJ3065962/",
-   "snippet": "【新美の巨人たち】 草間彌生97歳の生涯！伝説の始まり…最後に残したことばとは? 26日夜放送 テレビ東京. 2026.12.25. NEW 写真・画像. 【磯田道史の歴史をゆく】 ...",
-   "published": "2026-12-25T08:35:59Z",
-   "source": "artexhibition.jp",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 106
-  },
-  {
-   "title": "ワイズマート公式 - t.co / X",
-   "url": "https://t.co/1BhwYdSy0n",
-   "snippet": "＼ ケーキやチキン、スパークリングワインなどごちそうが勢ぞろい なんと、JRE POINTも2倍！ ワイズちゃんもビックリ！ ✨ 雨に濡れずにケーキやチキンが ...",
-   "published": "2026-12-25T08:35:21Z",
-   "source": "t.co",
-   "topics": [
-    "JRE POINT"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 107
-  },
-  {
-   "title": "SE） ・画面共有禁止GDの勝ち方 ・ケース面接4ステップの型 ・内定者Mくんの突破ストーリー ... - X",
-   "url": "https://x.com/htoshi370/status/2136356306546245703",
-   "snippet": "【アクセンチュア｜本選考攻略法を公開】 「本選考は1/29締切だからまだ余裕」 ↑こう思ってる28卒、危険です。 ・画面共有＆ドキュメント禁止のGD ...",
-   "published": "2026-12-25T08:13:25Z",
-   "source": "x.com",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 108
-  },
-  {
-   "title": "徳本＠元アクセンチュアのPMO on X: \"昔は、「休まず働ける人が強い」と思っていました。 でも",
-   "url": "https://x.com/tokumoto_PMO/status/2136234715778834600",
-   "snippet": "昔は、「休まず働ける人が強い」と思っていました。 でも、長く仕事を続けて分かったのは、本当に強い人は、必要な時にきちんと休める人だということです。",
-   "published": "2026-12-25T08:07:00Z",
-   "source": "x.com",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 109
-  },
-  {
-   "title": "つくる女性の100年 - 美術展ナビ",
-   "url": "https://artexhibition.jp/exhibitions/20261219-AEJ3065952/",
-   "snippet": "【新美の巨人たち】 草間彌生97歳の生涯！伝説の始まり…最後に残したことばとは? 26日夜放送 テレビ東京. 2026.12.25. NEW 写真・画像 · 【磯田道史の歴史をゆく】 ...",
-   "published": "2026-12-25T08:05:49Z",
-   "source": "artexhibition.jp",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 110
-  },
-  {
-   "title": "JRE POINTキャンペーン | えび ステ - ABS秋田放送",
-   "url": "https://www.akita-abs.co.jp/blog/abst/archives/10730",
-   "snippet": "酒井はい！今週は、モバイルSuicaのコード決済サービス「teppay」と月末のお買いものでおトクにポイントがもらえるJRE POINTキャンペーンをご紹介します！",
-   "published": "2026-12-25T08:02:29Z",
-   "source": "akita-abs.co.jp",
-   "topics": [
-    "JRE POINT"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 85
-  },
-  {
-   "title": "外務省人事（２５日） - 時事通信ニュース",
-   "url": "https://sp.m.jiji.com/article/show/3939976",
-   "snippet": "25 16:13 プルデンシャル生命保険人事 · 2026.12.25 16:12 ジブラルタ生命保険人事（３１日） · 2026.12.25 16:11 プルデンシャル・ホールディング・オブ ...",
-   "published": "2026-12-25T07:48:42Z",
-   "source": "sp.m.jiji.com",
-   "topics": [
-    "プルデンシャル生命"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 111
-  },
-  {
-   "title": "プルデンシャル生命保険人事 - 時事通信ニュース",
-   "url": "https://sp.m.jiji.com/article/show/3939975",
-   "snippet": "執行役員（役員室マネージャー〈社長付〉）大塚さち子▽執行役員Ｈｅａｄ ｏｆ Ｓａｌｅｓ Ｏｖｅｒｓｉｇｈｔ（千賀浩執行役員常務付マネージャー）小玉 ...",
-   "published": "2026-12-25T07:48:42Z",
-   "source": "sp.m.jiji.com",
-   "topics": [
-    "プルデンシャル生命"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 112
-  },
-  {
-   "title": "ジブラルタ生命保険人事（３１日） - 時事通信ニュース",
-   "url": "https://sp.m.jiji.com/article/show/3939970",
-   "snippet": "25 16:13 プルデンシャル生命保険人事 · 2026.12.25 16:11 プルデンシャル・ホールディング・オブ・ジャパン人事. 最新ニュース. 茂木氏、１月中旬の訪米調整 ...",
-   "published": "2026-12-25T07:48:42Z",
-   "source": "sp.m.jiji.com",
-   "topics": [
-    "プルデンシャル生命"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 112
-  },
-  {
-   "title": "実力というより前職の...」｜アクセンチュアのオファー内容（ITエンジニア・現職） - OpenMoney",
-   "url": "https://openmoney.jp/career_path_reports/GqhGJ8/offer_content",
-   "snippet": "アクセンチュアの転職オファー内容の投稿1件の全文を掲載中。ITエンジニアが2026年10月に回答したものです。コンサルティングファーム・シンクタンク業界で ...",
-   "published": "2026-12-25T07:17:38Z",
-   "source": "openmoney.jp",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 113
-  },
-  {
-   "title": "戦略コンサルタント - 神奈川県 - アクセンチュア株式会社 - アイルビー",
-   "url": "https://illbee.jp/%E6%B1%82%E4%BA%BA%E8%A9%B3%E7%B4%B0/77ecdf53-bd4f-4677-a6e4-239a3a55767c",
-   "snippet": "戦略コンサルタント | 戦略コンサルタント - 神奈川県 - アクセンチュア株式会社の転職・求人情報詳細ページです。アイルビーでは、AIがあなたにピッタリの ...",
-   "published": "2026-12-25T06:45:43Z",
-   "source": "illbee.jp",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 114
-  },
-  {
-   "title": "ニデック永守氏「全員やめてくれや」 プルデンシャルは営業現場が暴走 - 日本経済新聞",
-   "url": "https://www.nikkei.com/article/DGXZQOUF0529M0V01C26A1000000/",
-   "snippet": "2026年は有力企業の不祥事が相次ぎ発覚した。ニデックは減損損失の先送りといった会計不正が、プルデンシャル生命保険では申告ベースで60億円超の金銭詐取が発覚 ...",
-   "published": "2026-12-25T05:01:07Z",
-   "source": "nikkei.com",
-   "topics": [
-    "プルデンシャル生命"
-   ],
-   "categories": [
-    "金融"
-   ],
-   "paywall": true,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 112
-  },
-  {
-   "title": "NCB Lab. | FinTech解説 on X: \"アクセンチュアの調査で、高度なAIを導入した大企業は世界・日本 ...",
-   "url": "https://x.com/ncb_since1989/status/2136288325950378443/photo/1",
-   "snippet": "アクセンチュアの調査で、高度なAIを導入した大企業は世界・日本ともに95%。 安全な活用に必要な対策とガバナンスを整えた企業は、世界で10%、日本で8%に ...",
-   "published": "2026-12-25T04:29:33Z",
-   "source": "x.com",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 115
-  },
-  {
-   "title": "特別展「横尾忠則 生老病死・異」東京国立博物館で、“全ポスターが集結”する連続展第1弾",
-   "url": "https://www.fashion-press.net/news/155176",
-   "snippet": "... 草間彌生など約50名 · ○ アート 351 2026.12.10. 「関西の展覧会」2026年開催情報一覧、大阪・京都など ...",
-   "published": "2026-12-25T04:19:21Z",
-   "source": "fashion-press.net",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 116
-  },
-  {
-   "title": "【100万修行達成】三井住友ゴールドの次に作るべき高還元クレカ10選 - ライブドアニュース",
-   "url": "https://news.livedoor.com/article/detail/33152346/",
-   "snippet": "Vポイントをマイルへ！ANAカード. 9枚目は、「ANA Mastercard」と「ANA JCB CARD FIRST」だ。三井住友カードで貯めたVポイント ...",
-   "published": "2026-12-25T04:14:35Z",
-   "source": "news.livedoor.com",
-   "topics": [
-    "ANA マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 117
-  },
-  {
-   "title": "張本勲さん、江夏豊さん、村上龍さん・・・【2026年に亡くなった著名人②】 - ライブドアニュース",
-   "url": "https://news.livedoor.com/article/detail/33152375/?from_page=internal",
-   "snippet": "前衛芸術家の草間彌生さんが8月14日に東京都内の病院で亡くなった。97歳だった。 代表的なモチーフである「かぼちゃ」は、水玉や網目模様で描かれ、多数の絵画や ...",
-   "published": "2026-12-25T04:12:20Z",
-   "source": "news.livedoor.com",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 118
-  },
-  {
-   "title": "張本勲さん江夏豊さん村上龍さん 時代を彩った人々の旅立ち - ライブドアニュース - Livedoor",
-   "url": "https://news.livedoor.com/topics/detail/33152375/",
-   "snippet": "2026年に亡くなった著名人として、草間彌生さんや張本勲さんらを紹介する記事。草間さんは97歳、張本さんは86歳、倉本聰さんは91歳、村上龍さんは74歳で死去 ...",
-   "published": "2026-12-25T03:57:14Z",
-   "source": "news.livedoor.com",
-   "topics": [
-    "草間彌生"
-   ],
-   "categories": [
-    "アート"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 118
-  },
-  {
-   "title": "アクセンチュア、「サイバーセキュリティの現状2026」を発表 - コンサルのあんなこと、こんなこと",
-   "url": "https://consul.global/news/news44290/",
-   "snippet": "AI導入企業は95％、対策が整う企業は世界で10％・日本で8％にとどまる. アクセンチュア（Accenture）は、大企業のAI活用とサイバーセキュリティに関する調査 ...",
-   "published": "2026-12-25T03:31:41Z",
-   "source": "consul.global",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 119
-  },
-  {
-   "title": "27年初回搭乗で5000 FLY ONポイント JALカード会員向け（Aviation Wire） - Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/0e2a330c1a506c34f3a3624a3e761d04fc1e28f9",
-   "snippet": "対象運賃はJALマイレージバンク（JMB）のマイル積算対象運賃で、キャンペーンへの登録が必要となる。登録期間は2026年12月23日から2027年12月31日までで、搭乗後 ...",
-   "published": "2026-12-25T02:41:18Z",
-   "source": "news.yahoo.co.jp",
-   "topics": [
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 120
-  },
-  {
-   "title": "2026年大会の様子を写真で振り返ります 選手たちの熱いプレーはもちろん、様々なイベントなど ...",
-   "url": "https://www.instagram.com/p/DhWp6dQHwFr/",
-   "snippet": "... アクセンチュア レディスオープン」もぜひご期待ください！ #JLPGA #富士フイルム・アクセンチュアレディスオープン#Fujifilm #Accenture」 - 2026年12月24 ...",
-   "published": "2026-12-25T02:10:35Z",
-   "source": "instagram.com",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 121
-  },
-  {
-   "title": "【松山→羽田】JAL 737-800(2機目)離陸(12月19日) - YouTube",
-   "url": "https://www.youtube.com/watch?v=tkFA1NlpxA8",
-   "snippet": "【松山→羽田】JAL 737-800(2機目)離陸(12月19日). @ただの愛媛県民 2 ... 【マイラー絶望】ANA・JALマイルの栄光と衰退【特典航空券もラウンジも使えない】.",
-   "published": "2026-12-25T01:53:35Z",
-   "source": "youtube.com",
-   "topics": [
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 122
-  },
-  {
-   "title": "【アクセンチュア 常務】現役役員に聞く！未経験転職から常務までの軌跡とは ... - YouTube",
-   "url": "https://m.youtube.com/shorts/jqbdPQcY9xc",
-   "snippet": "アクセンチュアソング日本統括選抜の背景と採用状況まで徹底インタビュー【コンサル転職／大企業転職／総合コンサル／マーケティング】.",
-   "published": "2026-12-25T01:45:15Z",
-   "source": "m.youtube.com",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 123
-  },
-  {
-   "title": "さらに進化して再び！ゲーム実況者きりやん、育てた野菜と地元農産物でスイーツプロデュース ...",
-   "url": "https://www.agrinews.co.jp/news/prtimes/427556",
-   "snippet": "Cassolo料理長・佐藤誠シェフのプロフィール. 佐藤 誠中目黒にある有機 ... ミシュランガイド掲載店の料理人が引き出す、新潟米の個性。都内5店舗で実施 ...",
-   "published": "2026-12-25T01:03:58Z",
-   "source": "agrinews.co.jp",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 124
-  },
-  {
-   "title": "年末年始の旅行前に要確認！ プライオリティ・パスは自動更新されないカードも（菊地崇仁）",
-   "url": "https://www.poitan.jp/archives/199039",
-   "snippet": "ANA、フィリピン ... ANA、約2 ...",
-   "published": "2026-12-25T00:23:42Z",
-   "source": "poitan.jp",
-   "topics": [
-    "ANA マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-25T00:47:03.903797+00:00",
-   "group": 125
-  },
-  {
-   "title": "ANA子会社、海外ツアーで個人情報漏えい 不正アクセスで2万4800人 - Aviation Wire",
-   "url": "https://www.aviationwire.jp/archives/357240",
-   "snippet": "氏名やパスポート番号、航空券番号などが漏えいし、ANAマイレージクラブ（AMC）会員については、電話での問い合わせに使用する暗号化されたパスワードも含まれ ...",
-   "published": "2026-12-25T00:22:55Z",
-   "source": "aviationwire.jp",
-   "topics": [
-    "ANA マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 126
-  },
-  {
-   "title": "けい on X: \"JAL Wellness & Travelでマイル獲得 ✈️ https://t.co/JdpeKKbnEO #JALウェルネス部 ...",
-   "url": "https://t.co/233ywr3onf",
-   "snippet": "JAL Wellness & Travelでマイル獲得 ✈️ jal.co.jp/jp/ja/jmb/well… #JALウェルネス部#JALウェルネスでマイ活#歩いてマイルがたまる.",
-   "published": "2026-12-25T00:17:15Z",
-   "source": "t.co",
-   "topics": [
-    "JAL マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 127
-  },
-  {
-   "title": "CSRI17号株式会社と株式会社三井E&Sが株式会社加地テック＜6391＞株式の大量保有報告書を提出",
-   "url": "https://topics.smt.docomo.ne.jp/article/maonline/business/maonline-sh-s100zqmb",
-   "snippet": "アクセンチュア株式会社と株式会社ビジネスブレイン太田昭和他1者がグローバルセキュリティエキスパート株式会社＜4417＞株式の大量保有報告書を提出 · HHH1 ...",
-   "published": "2026-12-25T00:07:50Z",
+   "title": "鉄道会社のポイントをクレカやキャッシュカードでしっかりためよう（日刊ゲンダイDIGITAL）",
+   "url": "https://topics.smt.docomo.ne.jp/amp/article/nikkangendai/life/nikkangendai-1275389",
+   "snippet": "日頃使っている交通系ICカードの「Suica」を、まずはJRE POINTに登録しておきたい。そのSuicaでJR東日本の在来線の運賃を支払ったり、エキナカの対象店で買い物 ...",
+   "published": "2026-12-26T01:16:25Z",
    "source": "topics.smt.docomo.ne.jp",
    "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 128
-  },
-  {
-   "title": "【実践大家コラム】プラチナチケット 70万安！80万安！200万安！これも投資 - 楽待",
-   "url": "https://www.rakumachi.jp/news/practical/412812",
-   "snippet": "現金の支出は、2名でビジネスクラス4便分、何とたったの12,900円です。 以下が実際の予約内容です。 ビジネスクラス・片道・2名分 使用ANAマイル：63,000マイル",
-   "published": "2026-12-25T00:04:31Z",
-   "source": "rakumachi.jp",
-   "topics": [
-    "ANA マイル"
+    "JRE POINT",
+    "JAL マイル"
    ],
    "categories": [
     "ポイント・マイル"
    ],
    "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 129
+   "also": [
+    "topics.smt.docomo.ne.jp",
+    "topics.smt.docomo.ne.jp",
+    "topics.smt.docomo.ne.jp"
+   ],
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 149
   },
   {
-   "title": "Anthropicが法規制と監査を主導、AIアクセス階層化へ移行か - Dosya Haber",
-   "url": "https://dosyahaber.com/post/anthropicai-4cc8f961-17537384623420",
-   "snippet": "さらにアクセンチュアと提携し、独立評価チーム設立に向けて5年間で10億ドル（約1620億円）以上を投資する計画です。12月18日にはAI研究開発でのClaude利用 ...",
-   "published": "2026-12-24T23:58:42Z",
-   "source": "dosyahaber.com",
-   "topics": [
-    "アクセンチュア"
-   ],
-   "categories": [
-    "企業"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 130
-  },
-  {
-   "title": "ANA、降雪で特別対応拡大12月25日〜26日の東北・山陰発着便など - Ameba News",
-   "url": "https://news.ameba.jp/entry/20261225-40393507/",
-   "snippet": "... マイル抽選で26,000マイル進呈も. 12月22日(火) 18:55 Traicy. 太平洋フェリー、2027年1月7日乗船分から旅客・車両運賃を値上げ. 12月22日(火) 18:45 Traicy ...",
-   "published": "2026-12-24T23:51:07Z",
-   "source": "news.ameba.jp",
-   "topics": [
-    "ANA マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 131
-  },
-  {
-   "title": "GACKT「奇跡です」『芸能人格付けチェック！2027お正月スペシャル』のチェック項目解禁 ...",
-   "url": "https://abc-magazine.asahi.co.jp/post-95975/",
-   "snippet": "... シェフ（？）、浜田雅功が登場！ ミシュランガイドで６年連続１つ星評価の中華の名店、ロケ弁の定番としても知られるデリバリーテイクアウト専門店のシェフ ...",
-   "published": "2026-12-24T23:48:46Z",
-   "source": "abc-magazine.asahi.co.jp",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 132
-  },
-  {
-   "title": "フエの料理とミシュランの「夢」。 - Vietnam.vn",
-   "url": "https://www.vietnam.vn/ja/am-thuc-hue-va-giac-mo-michelin",
-   "snippet": "... レストランまで、多様で豊かな食文化を誇っているにもかかわらず、いまだにミシュランガイドに掲載されていない。実際、飲食店がミシュランの評価を得ると ...",
-   "published": "2026-12-24T23:45:30Z",
-   "source": "vietnam.vn",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 133
-  },
-  {
-   "title": "ミシュランガイド 東京・京都・大阪の先行公開24軒｜東京14軒・京都5軒・大阪5軒の注目店",
-   "url": "https://news.livedoor.com/article/detail/33142283/",
-   "snippet": "... ミシュランガイドレストランセレモニー東京・関西2027」. 2027年は ... シェフは農具の役割を料理哲学に投影し、自身を鋤に置き換えてフランス料理 ...",
-   "published": "2026-12-24T23:13:03Z",
-   "source": "news.livedoor.com",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 134
-  },
-  {
-   "title": "朝ごはんの店もミシュランに 東京・京都・大阪の24軒を先行紹介 (FINDERS) - Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/9bddb611a11ffc5176caf0f56cee1cf40cd12f27/images/000",
-   "snippet": "ミシュランガイドが「ミシュランガイドレストランセレモニー東京・関西2027」に先駆け、. タイ料理「タレーリン」の料理。カレーに合わせるご飯を一組ごと.",
-   "published": "2026-12-24T22:59:31Z",
-   "source": "news.yahoo.co.jp",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 134
-  },
-  {
-   "title": "ANA、約2万4800名の個人情報が漏えい マイレージクラブ会員のAMCパスワードもリセット",
-   "url": "https://www.poitan.jp/archives/199221",
-   "snippet": "漏えいしたAMCパスワードは、ANAの予約・案内センターやANAマイレージクラブ・サービスセンターなどへの電話での問い合わせ時に利用する4桁の数字だ。 ANAの ...",
-   "published": "2026-12-24T22:45:59Z",
+   "title": "三菱UFJカード、Google Play Pointsのステータスマッチを開始 プラチナ会員は4000ポイント獲得",
+   "url": "https://www.poitan.jp/archives/199253",
+   "snippet": "JAL Pay、外貨への事前両替で1000円につき7マイル 30万円の両替・決済で最大1万1100マイルも. 2026/12 ...",
+   "published": "2026-12-26T00:21:08Z",
    "source": "poitan.jp",
-   "topics": [
-    "ANA マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 135
-  },
-  {
-   "title": "ザ・リッツ・カールトン京都で、同じ卓を囲む四日間 - THE RAKE JAPAN",
-   "url": "https://therakejapan.com/articles/48653/",
-   "snippet": "イタリア料理「ラ・ロカンダ」には、ザ・リッツ・カールトン香港のミシュラン星付き「トスカ・ディ・アンジェロ」から、シチリア生まれのアンジェロ・アリアーノ ...",
-   "published": "2026-12-24T22:40:55Z",
-   "source": "therakejapan.com",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 136
-  },
-  {
-   "title": "オリコンニュース - FM NACK5 79.5MHz（エフエムナックファイブ）",
-   "url": "https://www.nack5.co.jp/oricon/2502214/",
-   "snippet": "... シェフ（？）、浜田雅功が登場！ミシュランガイドで６年連続１つ星評価の中華の名店、ロケ弁の定番としても知られるデリバリーテイクアウト専門店のシェフ ...",
-   "published": "2026-12-24T22:04:25Z",
-   "source": "nack5.co.jp",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 20
-  },
-  {
-   "title": "GACKTも浜田雅功も驚きを隠せない…一体何が起きた？ 『芸能人格付けチェック！2027お正月 ...",
-   "url": "https://eigachannel.jp/drama/266298/",
-   "snippet": "ミシュランガイドで6年連続1つ星の評価を受けた中華料理店と、ロケ弁の定番としても知られるデリバリー・テイクアウト専門店のシェフに対し、浜田は“絶対アカン ...",
-   "published": "2026-12-24T22:02:10Z",
-   "source": "eigachannel.jp",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 132
-  },
-  {
-   "title": "カンナ ユリ on X: \"来年1/4（月）からのオープニングトークは、ミシュランガイドソウル＆釜山 ...",
-   "url": "https://x.com/Kanna_Yuri/status/2136106370160271681",
-   "snippet": "... ミシュランガイドソウル＆釜山2027新規掲載店4つ！ ミシュランガイドソウル＆釜山2027に新たに掲載される4店をご紹介。料理の特徴、お店のこだわりなどを ...",
-   "published": "2026-12-24T21:32:21Z",
-   "source": "x.com",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 137
-  },
-  {
-   "title": "「ラ ターブル ドゥ ジョエル・ロブション」に関するプレスリリース一覧 - PR TIMES",
-   "url": "https://prtimes.com/topics/keywords/%E3%83%A9%20%E3%82%BF%E3%83%BC%E3%83%96%E3%83%AB%20%E3%83%89%E3%82%A5%20%E3%82%B8%E3%83%A7%E3%82%A8%E3%83%AB%E3%83%BB%E3%83%AD%E3%83%96%E3%82%B7%E3%83%A7%E3%83%B3",
-   "snippet": "「ガストロノミー “ジョエル・ロブション”」 が『ミシュランガイド東京2023』にて16年連続で三つ星の最高評価を獲得. 株式会社フォーシーズ.",
-   "published": "2026-12-24T20:55:57Z",
-   "source": "prtimes.com",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 138
-  },
-  {
-   "title": "くまくま on X: \"JAL Wellness & Travelでマイル獲得 ✈️ https://t.co/ADw3UFXJOT #JAL ...",
-   "url": "https://t.co/6FIGJpQ46U",
-   "snippet": "JAL Wellness & Travelでマイル獲得 ✈️ jal.co.jp/jp/ja/jmb/well… #JALウェルネス部#JALウェルネスでマイ活#歩いてマイルがたまるまあ、良いね.",
-   "published": "2026-12-24T20:47:08Z",
-   "source": "t.co",
    "topics": [
     "JAL マイル"
    ],
@@ -2759,233 +2639,86 @@
     "ポイント・マイル"
    ],
    "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 127
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 134
   },
   {
-   "title": "老舗の名物、2026年の人気ランキングが発表に。 | Gourmet | Safari Online",
-   "url": "https://safarilounge.jp/online/gourmet/detail.php?id=21114",
-   "snippet": "ふと無性に食べたくなる、昔ながらの味。仕事の合間にコーヒーと一緒に楽しんだり、休日の朝にゆっくり味わったり。そんな日常のひとときに思い浮かぶのが、 ...",
-   "published": "2026-12-24T20:26:34Z",
-   "source": "safarilounge.jp",
+   "title": "プルデンシャル契約９割減 ４～６月、営業自粛響く：山陽新聞デジタル｜さんデジ",
+   "url": "https://www.sanyonews.jp/article/1979165?kw=26",
+   "snippet": "プルデンシャル生命保険は２７日、２０２６年４～６月期決算を発表し、新規の保険契約件数が前年同期比で９０・７％減少したと明らかにした。不...",
+   "published": "2026-12-26T00:11:22Z",
+   "source": "sanyonews.jp",
    "topics": [
-    "ミシュラン"
+    "プルデンシャル生命"
    ],
    "categories": [
-    "グルメ"
+    "金融"
    ],
    "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 139
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 150
   },
   {
-   "title": "ミシュランガイド掲載店の料理人が引き出す、新潟米の個性。都内5店舗で ... - ライブドアニュース",
-   "url": "https://news.livedoor.com/pr_topics/detail/33145944/",
-   "snippet": "新潟県が都内のミシュラン掲載5店と連携し、2026年11月に新潟米フェアを実施した。赤坂 渡なべはコシヒカリ、他4店は新之助を使い、米の甘みや粒感を料理で ...",
-   "published": "2026-12-24T20:06:21Z",
-   "source": "news.livedoor.com",
+   "title": "もじゃ子 多分3月仙コミ on X: \"JREポイント上級者には、「対象のホテルメトロポリタン内 ...",
+   "url": "https://t.co/XbHxEEaoVg",
+   "snippet": "JREポイント上級者には、「対象のホテルメトロポリタン内レストランでペアランチ」がプレゼント されるのよ 幸い池袋が予約取れたので楽しんで来たの ...",
+   "published": "2026-12-25T18:05:08Z",
+   "source": "t.co",
    "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "also": [
-    "sankei.com"
-   ],
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 133
-  },
-  {
-   "title": "【タイムアウトマーケット大阪】 2027年の幕開けを彩る、食とお酒の新企画 「OTSUMAMI CLUB ...",
-   "url": "https://newscast.jp/smart/news/7904939",
-   "snippet": "... シェフに就任。9年連続ミシュラン三つ星の評価を支えた。2016年に浅草で「ナベノイズム」を開業し、フランス料理と江戸・東京の食文化を融合した独自の料理 ...",
-   "published": "2026-12-24T19:51:05Z",
-   "source": "newscast.jp",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 140
-  },
-  {
-   "title": "ANAトラベラーズ海外ツアーにサイバー攻撃、約2万4800人の個人情報漏洩 パスポート番号や ...",
-   "url": "https://rocket-boys.co.jp/security-measures-lab/ana-x-travelers-overseas-tour-data-breach-24800-20261224/",
-   "snippet": "このうちANAマイレージクラブ会員の約1万4,800人については、電話による問い合わせ時に用いる4桁のAMCパスワードも暗号化された状態で流出しました。 同社は対象 ...",
-   "published": "2026-12-24T18:59:22Z",
-   "source": "rocket-boys.co.jp",
-   "topics": [
-    "ANA マイル"
+    "JRE POINT"
    ],
    "categories": [
     "ポイント・マイル"
    ],
    "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 126
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 151
   },
   {
-   "title": "ANA海外ツアー顧客2万4800人分の個人情報流出、パスポート番号やマイル情報も",
-   "url": "https://finance.biggo.jp/news/77ffaecc-2319-4875-805c-56666c96ee9a",
-   "snippet": "対象者のうち「ANAマイレージクラブ」会員約1万4800人については、顧客番号や問い合わせに使うパスワードも流出している。同社は現在、ANAトラベラーズ海外 ...",
-   "published": "2026-12-24T18:58:33Z",
-   "source": "finance.biggo.jp",
+   "title": "ワイズマート公式 on X: \"／ お仕事お疲れ様です！ ＼ #西船橋駅 コンコースの クリスマス販売 ...",
+   "url": "https://t.co/CBkCj9dsZ8",
+   "snippet": "JRE POINT 2倍で雨に濡れずに買えるので、お帰りの際はぜひお立ち寄り ... ＼ ケーキやチキン、スパークリングワインなどごちそうが勢ぞろい なんと、JRE POINT ...",
+   "published": "2026-12-25T14:32:17Z",
+   "source": "t.co",
    "topics": [
-    "ANA マイル"
+    "JRE POINT"
    ],
    "categories": [
     "ポイント・マイル"
    ],
    "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 126
-  },
-  {
-   "title": "大阪高島屋が新春福袋 鉄道貸し切りやえと「未」にちなんだ体験型など | au Webポータル",
-   "url": "https://article.auone.jp/07f62cef-9200-47a0-a8ca-9520e33d6d98",
-   "snippet": "... ミシュランガイド掲載の焼き鳥店「wabiya」（京都市下京区）のカウンター8席を貸し切り、ひつじ年にちなんだコースや羊乳ペコリーノを使ったデザートを ...",
-   "published": "2026-12-24T18:54:39Z",
-   "source": "article.auone.jp",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 141
-  },
-  {
-   "title": "クリスマス宝くじ1等計1400億円 スペインの人口3万人の町が大興奮 - KFB福島放送",
-   "url": "https://www.kfb.co.jp/news/article/17160659",
-   "snippet": "2050枚のうち2020枚がアランダ・デ・ドゥエロで販売されました。 この町にあるミシュランの工場の労働組合が、従業員などのために1450枚のくじを予約していまし ...",
-   "published": "2026-12-24T17:54:39Z",
-   "source": "kfb.co.jp",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 142
-  },
-  {
-   "title": "ANA Xの海外ツアーシステムに不正アクセス 約2万4800人の予約情報の一部が漏洩 - 旅行新聞",
-   "url": "https://www.ryoko-net.co.jp/?p=177579",
-   "snippet": "漏洩した個人情報は、ANAマイレージクラブ会員ではない約1万人が氏名と生年月日、性別、住所、電話番号、メールアドレス、パスポート番号、航空券番号、旅程。",
-   "published": "2026-12-24T17:45:25Z",
-   "source": "ryoko-net.co.jp",
-   "topics": [
-    "ANA マイル"
-   ],
-   "categories": [
-    "ポイント・マイル"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 126
-  },
-  {
-   "title": "シリーズ累計販売台数10万台突破の真空保存容器「OoBLE rice stocker」が、神戸市のふるさと ...",
-   "url": "https://www.jiji.com/jc/article?k=000000024.000082268&g=prt",
-   "snippet": "OoBLEでは、ミシュランガイドで星を獲得した実績のある店舗の料理人とのタイアップ企画を実施。公式サイトに掲載しているインタビューでは、食のプロならではの ...",
-   "published": "2026-12-24T16:40:07Z",
-   "source": "jiji.com",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 143
-  },
-  {
-   "title": "各回40席限定！ タイ初出店に先駆け「麦苗」の深谷シェフがバンコクで特別コースを披露。",
-   "url": "https://x-bomberth.com/20261225muginae/",
-   "snippet": "ミシュランガイド東京のビブグルマンに9年連続で選出された人気ラーメン店「Homemade Ramen 麦苗（むぎなえ）」が、2027年3月、バンコクのサイアムパラゴン ...",
-   "published": "2026-12-24T16:29:25Z",
-   "source": "x-bomberth.com",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 144
-  },
-  {
-   "title": "ウォルドーフ・アストリア大阪 寿司「月見」の料理長に中谷 良一が就任 - osaka style",
-   "url": "https://osaka.style/news/prtimes/81708/",
-   "snippet": "当ホテルのシェフたちによるジャンルを越えた饗宴から、国内外のスターシェフ ... ミシュラン星を有するダイニングや上質な客室アメニティを通じて、その ...",
-   "published": "2026-12-24T16:04:46Z",
-   "source": "osaka.style",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 145
-  },
-  {
-   "title": "ミシュラン一つ星「エスサワダ」澤田シェフのフードコートブランド 「大阪中華さわだ飯店 ...",
-   "url": "http://blog.livedoor.jp/dalesmivis/archives/1083820320.html",
-   "snippet": "場所は「アーバンドッグ ららぽーと豊洲」1Fのフードコート内。 FullSizeRender フードコートでも料理は本格派で、麻婆豆腐に麺類、チャーハン、サイドメニュー ...",
-   "published": "2026-12-24T14:53:22Z",
-   "source": "blog.livedoor.jp",
-   "topics": [
-    "ミシュラン"
-   ],
-   "categories": [
-    "グルメ"
-   ],
-   "paywall": false,
-   "first_seen": "2026-12-26T00:35:43.040984+00:00",
-   "group": 146
+   "first_seen": "2026-12-27T00:05:29.226911+00:00",
+   "group": 152
   }
  ],
  "summaries": {
   "金融": {
-   "text": "国交省による住宅ローンの対策パッケージ順次実施や、三菱UFJ銀行とみずほ銀行による短期プライムレート引き上げなど金利関連の動きが報じられています。また、金融庁による令和9年度予算案の公表や三菱UFJ銀行に対する改善命令の解除といった行政側の動きも伝えられています。さらに、各銀行による融資・資金調達の実施や、古いOSにおける銀行アプリの利用停止対応なども進められています。",
-   "at": "2026-12-26T00:35:43.040984+00:00"
+   "text": "日銀の利上げや50年住宅ローンへの金融庁の注視、三菱UFJ銀行などの預金金利や住宅ローン金利の引き上げに関する動きが報じられています。さらに、金融庁によるNISA口座数の公表や金融機関のモニタリングに関する話題のほか、銀行での不正送金対策や詐欺防止の事例も伝えられています。",
+   "at": "2026-12-27T00:05:29.226911+00:00"
   },
   "企業": {
-   "text": "アクセンチュアに対抗するマッキンゼーのAI戦略や、他社との提携強化、TOBの成立といった同社を巡る動きが報じられています。また、大企業のAI導入状況とセキュリティガバナンスの遅れを示したアクセンチュアの調査結果や、Anthropicとの巨額提携計画が伝えられています。さらに、同社の採用や元社員に関する話題など、コンサルティング業界の動向が幅広く取り上げられています。",
-   "at": "2026-12-26T00:35:43.040984+00:00"
+   "text": "アクセンチュアのCEOが、AIはITサービスの「死」ではなく企業変革の起爆剤であると強調したことが広く報じられています。あわせて、同社への転職対策や採用戦略、IT業界における位置づけなどに関する話題も取り上げられています。",
+   "at": "2026-12-27T00:05:29.226911+00:00"
   },
   "アート": {
-   "text": "2026年8月に97歳で逝去した前衛芸術家の草間彌生氏を追悼する特集番組や書籍、各種メディアの振り返り企画が多数報じられています。また、宮崎市のアートフェアや全国の2027年おすすめ展覧会など、同氏の作品展示に関する情報が紹介されています。あわせて、今年亡くなった著名人の足跡をたどる企画や関連グッズの話題なども取り上げられています。",
-   "at": "2026-12-26T00:35:43.040984+00:00"
+   "text": "97歳で亡くなった前衛芸術家の草間彌生さんについて、美術館館長がその素顔や孤独を語る記事や、生涯と作品の変遷を振り返るテレビ番組などが話題となっています。また、各地の美術館での作品展示や関連イベントの開催情報なども取り上げられています。",
+   "at": "2026-12-27T00:05:29.226911+00:00"
   },
   "AI": {
-   "text": "Anthropicの最新モデル「Claude Opus 5.6」の機能やゲーム制作への応用、他社モデルとのベンチマーク比較などが注目を集めています。Microsoftのアプリ開発におけるClaude Codeの採用や、スマートフォン向けウィジェット生成機能の追加など実用化の進展も伝えられています。加えて、米当局による主要AIモデルのテスト結果や、今後のPCにおける高度なモデル稼働予測なども報じられています。",
-   "at": "2026-12-26T00:35:43.040984+00:00"
+   "text": "AnthropicがAIモデル「Claude Opus 5.6」および「Claude Sonnet 5.6」を発表したことや、MetaのAIエージェントの連携などが報じられています。あわせて、「Claude Code」の活用術や業務効率化に関する情報、中国企業によるAnthropic関連資源の取得制限なども伝えられています。",
+   "at": "2026-12-27T00:05:29.226911+00:00"
   },
   "ポイント・マイル": {
-   "text": "JAL Payの外貨両替やNISA口座での投信取引に伴うマイル・ポイント付与など、JAL関連の各種キャンペーンが発表されています。また、ビューカードの海外利用によるJRE POINT還元や鉄道特典付きネット銀行など、鉄道系ポイントの活用に関する話題が紹介されています。一方で、ANA子会社での不正アクセスによる個人情報漏えいやAMCパスワードのリセットといった問題も報じられています。",
-   "at": "2026-12-26T00:35:43.040984+00:00"
+   "text": "JR東日本のキャンペーンやJRE POINTカードの新規発行・再発行の終了予定など、鉄道関連のポイントサービスに関する話題が報じられています。また、JALやANAのマイルに関するキャンペーンや仕組み変更のほか、離島路線でのポイント対象外措置やツアーでのパスワード情報漏洩といった動向も伝えられています。",
+   "at": "2026-12-27T00:05:29.226911+00:00"
   },
   "グルメ": {
-   "text": "「ミシュランガイド東京・関西2027」の開催に先駆け、東京・京都・大阪の注目店舗24軒が先行公開されたことが報じられています。また、お正月特番の格付け企画にミシュラン星付き中華料理店のシェフが登場する話題が注目されています。さらに、ミシュラン掲載店と連携した新潟米のフェアや人気店のタイ出店など、掲載店舗や料理人による新たな取り組みも伝えられています。",
-   "at": "2026-12-26T00:35:43.040984+00:00"
+   "text": "ベトナムやカナダ、東京・虎ノ門など国内外のミシュラン星付きレストランや、有名シェフが手掛ける料理・ブランチに関する情報が多数紹介されています。また、ラーメンの評価や注目店の動向、年末年始向けの手土産やおせちに関する話題も取り上げられています。",
+   "at": "2026-12-27T00:05:29.226911+00:00"
   },
   "ワイン": {
-   "text": "北海道仁木町でワインパーティが開催される予定であるほか、東京・自由が丘での北海道や長野のワイン試飲会情報が紹介されています。さらに、札幌市では宮本ヴィンヤードを迎えたメーカーズディナーの開催が告知されています。",
-   "at": "2026-12-24T00:51:03.753679+00:00"
+   "text": "北海道・小樽において、北海道ワインのフリーフローやクラシカルなホテルのバータイムを楽しめるご褒美旅のプランが紹介されています。あわせて、近隣にある余市のワイナリーなどにも触れられています。",
+   "at": "2026-12-27T00:05:29.226911+00:00"
   }
  }
 }
